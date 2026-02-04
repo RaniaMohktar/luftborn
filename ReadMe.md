@@ -1,4 +1,5 @@
 eBay Search
+
 Overview
 This project is a web test automation solution implemented using Playwright to automate and validate the search flows on the eBay website.
 The solution was designed to be simple, maintainable, and scalable, while following automation best practices such as the Page Object Model (POM) and data-driven testing.
