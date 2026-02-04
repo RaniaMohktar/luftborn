@@ -1,0 +1,3080 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - img
+  - banner [ref=e4]:
+    - link "Skip to main content" [ref=e6] [cursor=pointer]:
+      - /url: "#mainContent"
+    - navigation [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e10]:
+          - text: Hi!
+          - link "Sign in" [ref=e11] [cursor=pointer]:
+            - /url: https://signin.ebay.com/ws/eBayISAPI.dll?SignIn&sgfl=gh&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40%26_trksid%3Dm570.l1313
+          - generic [ref=e12]:
+            - text: or
+            - link "register" [ref=e13] [cursor=pointer]:
+              - /url: https://signup.ebay.com/pa/crte?ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40%26_trksid%3Dm570.l1313
+        - link "Daily Deals" [ref=e15] [cursor=pointer]:
+          - /url: https://www.ebay.com/deals
+        - link "Brand Outlet" [ref=e17] [cursor=pointer]:
+          - /url: https://www.ebay.com/b/Brand-Outlet/bn_7115532402
+        - link "Gift Cards" [ref=e19] [cursor=pointer]:
+          - /url: https://www.ebay.com/giftcards
+        - link "Help & Contact" [ref=e21] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/home
+      - generic [ref=e22]:
+        - button "Ship to" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Ship to
+        - link "Sell" [ref=e27] [cursor=pointer]:
+          - /url: https://www.ebay.com/sl/sell
+        - generic [ref=e28]:
+          - link "Watchlist" [ref=e29] [cursor=pointer]:
+            - /url: https://www.ebay.com/mye/myebay/watchlist
+            - generic [ref=e30]: Watchlist
+            - img
+          - button "Expand Watch List" [ref=e31]
+        - generic [ref=e32]:
+          - link "My eBay" [ref=e33] [cursor=pointer]:
+            - /url: https://www.ebay.com/mys/home?source=GBH
+            - generic [ref=e34]: My eBay
+            - img
+          - button "Expand My eBay" [ref=e35]
+        - button "Expand Notifications" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]: Expand Notifications
+          - img
+        - generic [ref=e41]:
+          - link "Your shopping cart contains 0 items" [ref=e42] [cursor=pointer]:
+            - /url: https://cart.ebay.com
+            - generic "Your shopping cart contains 0 items" [ref=e43]:
+              - img
+          - button "Expand Cart" [ref=e44]
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - link "eBay Home" [ref=e47] [cursor=pointer]:
+          - /url: https://www.ebay.com
+          - img "eBay Home" [ref=e48]
+        - button "Shop by category" [ref=e56] [cursor=pointer]:
+          - generic [ref=e57]: Shop by category
+          - img
+      - generic [ref=e58]:
+        - status [ref=e59]
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - combobox "Search for anything" [ref=e63]: BMW manual
+            - img
+          - combobox "Select a category for search" [ref=e64]:
+            - option "All Categories" [selected]
+            - option "Antiques"
+            - option "Art"
+            - option "Baby"
+            - option "Books & Magazines"
+            - option "Business & Industrial"
+            - option "Cameras & Photo"
+            - option "Cell Phones & Accessories"
+            - option "Clothing, Shoes & Accessories"
+            - option "Coins & Paper Money"
+            - option "Collectibles"
+            - option "Computers/Tablets & Networking"
+            - option "Consumer Electronics"
+            - option "Crafts"
+            - option "Dolls & Bears"
+            - option "Entertainment Memorabilia"
+            - option "Everything Else"
+            - option "Gift Cards & Coupons"
+            - option "Health & Beauty"
+            - option "Home & Garden"
+            - option "Jewelry & Watches"
+            - option "Movies & TV"
+            - option "Music"
+            - option "Musical Instruments & Gear"
+            - option "Pet Supplies"
+            - option "Pottery & Glass"
+            - option "Real Estate"
+            - option "Specialty Services"
+            - option "Sporting Goods"
+            - option "Sports Mem, Cards & Fan Shop"
+            - option "Stamps"
+            - option "Tickets & Experiences"
+            - option "Toys & Hobbies"
+            - option "Travel"
+            - option "Video Games & Consoles"
+        - generic [ref=e65]:
+          - button "Search" [ref=e66] [cursor=pointer]:
+            - generic [ref=e67]: Search
+          - link "Advanced" [ref=e68] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/ebayadvsearch
+  - generic [ref=e69]:
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - text: "Related:"
+        - generic [ref=e72]:
+          - link "bmw manual transmission" [ref=e73] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=bmw+manual+transmission&_sop=12
+          - link "bmw motorcycle manual" [ref=e74] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=bmw+motorcycle+manual&_sop=12
+          - link "bmw e30 manual transmission" [ref=e75] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=bmw+e30+manual+transmission&_sop=12
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - checkbox "Include description" [ref=e79]
+          - generic [ref=e80]:
+            - img
+        - text: Include description
+    - generic [ref=e82]:
+      - heading "Filter" [level=2] [ref=e83]
+      - list [ref=e84]:
+        - listitem [ref=e85]:
+          - list [ref=e86]:
+            - listitem [ref=e87]:
+              - heading "Category" [level=3] [ref=e88]:
+                - button "Category" [expanded] [ref=e89] [cursor=pointer]:
+                  - text: Category
+                  - generic [ref=e90]:
+                    - img
+              - list [ref=e92]:
+                - listitem [ref=e93]:
+                  - generic [ref=e94]:
+                    - generic [ref=e95]: Selected category
+                    - text: All
+                  - list [ref=e96]:
+                    - listitem [ref=e97]:
+                      - link "eBay Motors" [ref=e98] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/6000/i.html?_nkw=BMW+manual&_from=R40
+                      - list [ref=e99]:
+                        - listitem [ref=e100]:
+                          - link "Other BMW Cars & Trucks" [ref=e101] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6056/i.html?_nkw=BMW+manual&_from=R40
+                        - listitem [ref=e102]:
+                          - link "BMW 3-Series" [ref=e103] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6007/i.html?_nkw=BMW+manual&_from=R40
+                        - listitem [ref=e104]:
+                          - link "BMW M3" [ref=e105] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6131/i.html?_nkw=BMW+manual&_from=R40
+                        - listitem [ref=e106]:
+                          - link "BMW M5" [ref=e107] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/133182/i.html?_nkw=BMW+manual&_from=R40
+                        - listitem [ref=e108]:
+                          - link "BMW Z3" [ref=e109] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/36468/i.html?_nkw=BMW+manual&_from=R40
+                        - listitem [ref=e110]:
+                          - button "More of category - eBay Motors" [ref=e112] [cursor=pointer]:
+                            - generic [ref=e113]: More
+                            - generic [ref=e114]:
+                              - img
+                    - listitem [ref=e115]:
+                      - button "Show more - All" [ref=e117] [cursor=pointer]:
+                        - generic [ref=e118]: Show More
+                        - generic [ref=e119]:
+                          - img
+            - listitem [ref=e120]:
+              - button "Update your location Shipping to Egypt" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]: Update your location
+                - img
+                - text: Shipping to
+                - generic [ref=e131]: Egypt
+            - listitem [ref=e132]:
+              - heading "Shipping and pickup" [level=3] [ref=e133]:
+                - button "Shipping and pickup" [expanded] [ref=e134] [cursor=pointer]:
+                  - text: Shipping and pickup
+                  - generic [ref=e135]:
+                    - img
+              - list [ref=e137]:
+                - listitem [ref=e138]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - checkbox
+                        - generic:
+                          - img
+                      - generic:
+                        - generic:
+                          - generic: Arrives in 2-4 days
+                - listitem [ref=e139]:
+                  - link "Free International Shipping" [ref=e141] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_FS=1
+                    - generic [ref=e142]:
+                      - generic [ref=e143]:
+                        - checkbox [ref=e144]
+                        - generic [ref=e145]:
+                          - img
+                      - generic [ref=e148]: Free International Shipping
+                - listitem [ref=e151]:
+                  - generic [ref=e153] [cursor=pointer]:
+                    - generic [ref=e154]:
+                      - checkbox [ref=e155]
+                      - generic [ref=e156]:
+                        - img
+                    - button "Local Pickup" [ref=e157]:
+                      - generic [ref=e159]: Local Pickup
+            - listitem [ref=e160]:
+              - list [ref=e161]:
+                - listitem [ref=e162]:
+                  - heading "Body Type" [level=3] [ref=e163]:
+                    - button "Body Type" [expanded] [ref=e164] [cursor=pointer]:
+                      - text: Body Type
+                      - generic [ref=e165]:
+                        - img
+                  - list [ref=e167]:
+                    - listitem [ref=e168]:
+                      - link "Convertible (15) Items" [ref=e170] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Body%2520Type=Convertible&_dcat=6006
+                        - generic [ref=e171]:
+                          - generic [ref=e172]:
+                            - checkbox [ref=e173]
+                            - generic [ref=e174]:
+                              - img
+                          - generic [ref=e176]:
+                            - generic [ref=e177]:
+                              - text: Convertible
+                              - generic [ref=e178]: (15) Items
+                            - generic [ref=e180]: (15)
+                    - listitem [ref=e181]:
+                      - link "Coupe (7) Items" [ref=e183] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Body%2520Type=Coupe&_dcat=6006
+                        - generic [ref=e184]:
+                          - generic [ref=e185]:
+                            - checkbox [ref=e186]
+                            - generic [ref=e187]:
+                              - img
+                          - generic [ref=e189]:
+                            - generic [ref=e190]:
+                              - text: Coupe
+                              - generic [ref=e191]: (7) Items
+                            - generic [ref=e193]: (7)
+                    - listitem [ref=e194]:
+                      - link "Sedan (5) Items" [ref=e196] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Body%2520Type=Sedan&_dcat=6006
+                        - generic [ref=e197]:
+                          - generic [ref=e198]:
+                            - checkbox [ref=e199]
+                            - generic [ref=e200]:
+                              - img
+                          - generic [ref=e202]:
+                            - generic [ref=e203]:
+                              - text: Sedan
+                              - generic [ref=e204]: (5) Items
+                            - generic [ref=e206]: (5)
+                    - listitem [ref=e207]:
+                      - link "Not Specified (1) Items" [ref=e209] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Body%2520Type=%21&_dcat=6006
+                        - generic [ref=e210]:
+                          - generic [ref=e211]:
+                            - checkbox [ref=e212]
+                            - generic [ref=e213]:
+                              - img
+                          - generic [ref=e215]:
+                            - generic [ref=e216]:
+                              - text: Not Specified
+                              - generic [ref=e217]: (1) Items
+                            - generic [ref=e219]: (1)
+                - listitem [ref=e220]:
+                  - heading "Model Year" [level=3] [ref=e221]:
+                    - button "Model Year" [expanded] [ref=e222] [cursor=pointer]:
+                      - text: Model Year
+                      - generic [ref=e223]:
+                        - img
+                  - generic [ref=e224]:
+                    - list [ref=e225]:
+                      - listitem [ref=e226]:
+                        - link "2022 (1) Items" [ref=e228] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=2022&_dcat=6006
+                          - generic [ref=e229]:
+                            - generic [ref=e230]:
+                              - checkbox [ref=e231]
+                              - generic [ref=e232]:
+                                - img
+                            - generic [ref=e234]:
+                              - generic [ref=e235]:
+                                - text: "2022"
+                                - generic [ref=e236]: (1) Items
+                              - generic [ref=e238]: (1)
+                      - listitem [ref=e239]:
+                        - link "1998 (3) Items" [ref=e241] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=1998&_dcat=6006
+                          - generic [ref=e242]:
+                            - generic [ref=e243]:
+                              - checkbox [ref=e244]
+                              - generic [ref=e245]:
+                                - img
+                            - generic [ref=e247]:
+                              - generic [ref=e248]:
+                                - text: "1998"
+                                - generic [ref=e249]: (3) Items
+                              - generic [ref=e251]: (3)
+                      - listitem [ref=e252]:
+                        - link "2003 (3) Items" [ref=e254] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=2003&_dcat=6006
+                          - generic [ref=e255]:
+                            - generic [ref=e256]:
+                              - checkbox [ref=e257]
+                              - generic [ref=e258]:
+                                - img
+                            - generic [ref=e260]:
+                              - generic [ref=e261]:
+                                - text: "2003"
+                                - generic [ref=e262]: (3) Items
+                              - generic [ref=e264]: (3)
+                      - listitem [ref=e265]:
+                        - link "2005 (3) Items" [ref=e267] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=2005&_dcat=6006
+                          - generic [ref=e268]:
+                            - generic [ref=e269]:
+                              - checkbox [ref=e270]
+                              - generic [ref=e271]:
+                                - img
+                            - generic [ref=e273]:
+                              - generic [ref=e274]:
+                                - text: "2005"
+                                - generic [ref=e275]: (3) Items
+                              - generic [ref=e277]: (3)
+                      - listitem [ref=e278]:
+                        - link "1999 (2) Items" [ref=e280] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=1999&_dcat=6006
+                          - generic [ref=e281]:
+                            - generic [ref=e282]:
+                              - checkbox [ref=e283]
+                              - generic [ref=e284]:
+                                - img
+                            - generic [ref=e286]:
+                              - generic [ref=e287]:
+                                - text: "1999"
+                                - generic [ref=e288]: (2) Items
+                              - generic [ref=e290]: (2)
+                      - listitem [ref=e291]:
+                        - link "2001 (2) Items" [ref=e293] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=2001&_dcat=6006
+                          - generic [ref=e294]:
+                            - generic [ref=e295]:
+                              - checkbox [ref=e296]
+                              - generic [ref=e297]:
+                                - img
+                            - generic [ref=e299]:
+                              - generic [ref=e300]:
+                                - text: "2001"
+                                - generic [ref=e301]: (2) Items
+                              - generic [ref=e303]: (2)
+                      - listitem [ref=e304]:
+                        - link "2018 (1) Items" [ref=e306] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=2018&_dcat=6006
+                          - generic [ref=e307]:
+                            - generic [ref=e308]:
+                              - checkbox [ref=e309]
+                              - generic [ref=e310]:
+                                - img
+                            - generic [ref=e312]:
+                              - generic [ref=e313]:
+                                - text: "2018"
+                                - generic [ref=e314]: (1) Items
+                              - generic [ref=e316]: (1)
+                      - listitem [ref=e317]:
+                        - link "1997 (2) Items" [ref=e319] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model%2520Year=1997&_dcat=6006
+                          - generic [ref=e320]:
+                            - generic [ref=e321]:
+                              - checkbox [ref=e322]
+                              - generic [ref=e323]:
+                                - img
+                            - generic [ref=e325]:
+                              - generic [ref=e326]:
+                                - text: "1997"
+                                - generic [ref=e327]: (2) Items
+                              - generic [ref=e329]: (2)
+                    - button "see all - Model Year - opens dialog" [ref=e332] [cursor=pointer]:
+                      - generic [ref=e333]: see all
+                - listitem [ref=e334]:
+                  - heading "Model" [level=3] [ref=e335]:
+                    - button "Model" [expanded] [ref=e336] [cursor=pointer]:
+                      - text: Model
+                      - generic [ref=e337]:
+                        - img
+                  - generic [ref=e338]:
+                    - list [ref=e339]:
+                      - listitem [ref=e340]:
+                        - link "1-Series (1) Items" [ref=e342] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=1%252DSeries&_dcat=6006
+                          - generic [ref=e343]:
+                            - generic [ref=e344]:
+                              - checkbox [ref=e345]
+                              - generic [ref=e346]:
+                                - img
+                            - generic [ref=e348]:
+                              - generic [ref=e349]:
+                                - text: 1-Series
+                                - generic [ref=e350]: (1) Items
+                              - generic [ref=e352]: (1)
+                      - listitem [ref=e353]:
+                        - link "3-Series (2) Items" [ref=e355] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=3%252DSeries&_dcat=6006
+                          - generic [ref=e356]:
+                            - generic [ref=e357]:
+                              - checkbox [ref=e358]
+                              - generic [ref=e359]:
+                                - img
+                            - generic [ref=e361]:
+                              - generic [ref=e362]:
+                                - text: 3-Series
+                                - generic [ref=e363]: (2) Items
+                              - generic [ref=e365]: (2)
+                      - listitem [ref=e366]:
+                        - link "M3 (8) Items" [ref=e368] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=M3&_dcat=6006
+                          - generic [ref=e369]:
+                            - generic [ref=e370]:
+                              - checkbox [ref=e371]
+                              - generic [ref=e372]:
+                                - img
+                            - generic [ref=e374]:
+                              - generic [ref=e375]:
+                                - text: M3
+                                - generic [ref=e376]: (8) Items
+                              - generic [ref=e378]: (8)
+                      - listitem [ref=e379]:
+                        - link "M4 (1) Items" [ref=e381] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=M4&_dcat=6006
+                          - generic [ref=e382]:
+                            - generic [ref=e383]:
+                              - checkbox [ref=e384]
+                              - generic [ref=e385]:
+                                - img
+                            - generic [ref=e387]:
+                              - generic [ref=e388]:
+                                - text: M4
+                                - generic [ref=e389]: (1) Items
+                              - generic [ref=e391]: (1)
+                      - listitem [ref=e392]:
+                        - link "M5 (2) Items" [ref=e394] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=M5&_dcat=6006
+                          - generic [ref=e395]:
+                            - generic [ref=e396]:
+                              - checkbox [ref=e397]
+                              - generic [ref=e398]:
+                                - img
+                            - generic [ref=e400]:
+                              - generic [ref=e401]:
+                                - text: M5
+                                - generic [ref=e402]: (2) Items
+                              - generic [ref=e404]: (2)
+                      - listitem [ref=e405]:
+                        - link "M Roadster & Coupe (1) Items" [ref=e407] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=M%2520Roadster%2520%2526%2520Coupe&_dcat=6006
+                          - generic [ref=e408]:
+                            - generic [ref=e409]:
+                              - checkbox [ref=e410]
+                              - generic [ref=e411]:
+                                - img
+                            - generic [ref=e413]:
+                              - generic [ref=e414]:
+                                - text: M Roadster & Coupe
+                                - generic [ref=e415]: (1) Items
+                              - generic [ref=e417]: (1)
+                      - listitem [ref=e418]:
+                        - link "Z3 (5) Items" [ref=e420] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=Z3&_dcat=6006
+                          - generic [ref=e421]:
+                            - generic [ref=e422]:
+                              - checkbox [ref=e423]
+                              - generic [ref=e424]:
+                                - img
+                            - generic [ref=e426]:
+                              - generic [ref=e427]:
+                                - text: Z3
+                                - generic [ref=e428]: (5) Items
+                              - generic [ref=e430]: (5)
+                      - listitem [ref=e431]:
+                        - link "Z4 (5) Items" [ref=e433] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Model=Z4&_dcat=6006
+                          - generic [ref=e434]:
+                            - generic [ref=e435]:
+                              - checkbox [ref=e436]
+                              - generic [ref=e437]:
+                                - img
+                            - generic [ref=e439]:
+                              - generic [ref=e440]:
+                                - text: Z4
+                                - generic [ref=e441]: (5) Items
+                              - generic [ref=e443]: (5)
+                    - button "see all - Model - opens dialog" [ref=e446] [cursor=pointer]:
+                      - generic [ref=e447]: see all
+                - listitem [ref=e448]:
+                  - heading "Vehicle Title" [level=3] [ref=e449]:
+                    - button "Vehicle Title" [expanded] [ref=e450] [cursor=pointer]:
+                      - text: Vehicle Title
+                      - generic [ref=e451]:
+                        - img
+                  - list [ref=e453]:
+                    - listitem [ref=e454]:
+                      - link "Clean (22) Items" [ref=e456] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Vehicle%2520Title=Clean&_dcat=6006
+                        - generic [ref=e457]:
+                          - generic [ref=e458]:
+                            - checkbox [ref=e459]
+                            - generic [ref=e460]:
+                              - img
+                          - generic [ref=e462]:
+                            - generic [ref=e463]:
+                              - text: Clean
+                              - generic [ref=e464]: (22) Items
+                            - generic [ref=e466]: (22)
+                    - listitem [ref=e467]:
+                      - link "Rebuilt, Rebuildable & Reconstructed (2) Items" [ref=e469] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Vehicle%2520Title=Rebuilt%252C%2520Rebuildable%2520%2526%2520Reconstructed&_dcat=6006
+                        - generic [ref=e470]:
+                          - generic [ref=e471]:
+                            - checkbox [ref=e472]
+                            - generic [ref=e473]:
+                              - img
+                          - generic [ref=e475]:
+                            - generic [ref=e476]:
+                              - text: Rebuilt, Rebuildable & Reconstructed
+                              - generic [ref=e477]: (2) Items
+                            - generic [ref=e479]: (2)
+                    - listitem [ref=e480]:
+                      - link "Not Specified (4) Items" [ref=e482] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Vehicle%2520Title=%21&_dcat=6006
+                        - generic [ref=e483]:
+                          - generic [ref=e484]:
+                            - checkbox [ref=e485]
+                            - generic [ref=e486]:
+                              - img
+                          - generic [ref=e488]:
+                            - generic [ref=e489]:
+                              - text: Not Specified
+                              - generic [ref=e490]: (4) Items
+                            - generic [ref=e492]: (4)
+                - listitem [ref=e493]:
+                  - heading "Exterior Color" [level=3] [ref=e494]:
+                    - button "Exterior Color" [expanded] [ref=e495] [cursor=pointer]:
+                      - text: Exterior Color
+                      - generic [ref=e496]:
+                        - img
+                  - generic [ref=e497]:
+                    - list [ref=e498]:
+                      - listitem [ref=e499]:
+                        - link "Black (5) Items" [ref=e501] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Black&_dcat=6006
+                          - generic [ref=e502]:
+                            - generic [ref=e503]:
+                              - checkbox [ref=e504]
+                              - generic [ref=e505]:
+                                - img
+                            - generic [ref=e507]:
+                              - generic [ref=e508]:
+                                - text: Black
+                                - generic [ref=e509]: (5) Items
+                              - generic [ref=e511]: (5)
+                      - listitem [ref=e512]:
+                        - link "Blue (1) Items" [ref=e514] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Blue&_dcat=6006
+                          - generic [ref=e515]:
+                            - generic [ref=e516]:
+                              - checkbox [ref=e517]
+                              - generic [ref=e518]:
+                                - img
+                            - generic [ref=e520]:
+                              - generic [ref=e521]:
+                                - text: Blue
+                                - generic [ref=e522]: (1) Items
+                              - generic [ref=e524]: (1)
+                      - listitem [ref=e525]:
+                        - link "Burgundy (1) Items" [ref=e527] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Burgundy&_dcat=6006
+                          - generic [ref=e528]:
+                            - generic [ref=e529]:
+                              - checkbox [ref=e530]
+                              - generic [ref=e531]:
+                                - img
+                            - generic [ref=e533]:
+                              - generic [ref=e534]:
+                                - text: Burgundy
+                                - generic [ref=e535]: (1) Items
+                              - generic [ref=e537]: (1)
+                      - listitem [ref=e538]:
+                        - link "Gray (4) Items" [ref=e540] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Gray&_dcat=6006
+                          - generic [ref=e541]:
+                            - generic [ref=e542]:
+                              - checkbox [ref=e543]
+                              - generic [ref=e544]:
+                                - img
+                            - generic [ref=e546]:
+                              - generic [ref=e547]:
+                                - text: Gray
+                                - generic [ref=e548]: (4) Items
+                              - generic [ref=e550]: (4)
+                      - listitem [ref=e551]:
+                        - link "Green (1) Items" [ref=e553] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Green&_dcat=6006
+                          - generic [ref=e554]:
+                            - generic [ref=e555]:
+                              - checkbox [ref=e556]
+                              - generic [ref=e557]:
+                                - img
+                            - generic [ref=e559]:
+                              - generic [ref=e560]:
+                                - text: Green
+                                - generic [ref=e561]: (1) Items
+                              - generic [ref=e563]: (1)
+                      - listitem [ref=e564]:
+                        - link "Red (4) Items" [ref=e566] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Red&_dcat=6006
+                          - generic [ref=e567]:
+                            - generic [ref=e568]:
+                              - checkbox [ref=e569]
+                              - generic [ref=e570]:
+                                - img
+                            - generic [ref=e572]:
+                              - generic [ref=e573]:
+                                - text: Red
+                                - generic [ref=e574]: (4) Items
+                              - generic [ref=e576]: (4)
+                      - listitem [ref=e577]:
+                        - link "Silver (8) Items" [ref=e579] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=Silver&_dcat=6006
+                          - generic [ref=e580]:
+                            - generic [ref=e581]:
+                              - checkbox [ref=e582]
+                              - generic [ref=e583]:
+                                - img
+                            - generic [ref=e585]:
+                              - generic [ref=e586]:
+                                - text: Silver
+                                - generic [ref=e587]: (8) Items
+                              - generic [ref=e589]: (8)
+                      - listitem [ref=e590]:
+                        - link "White (2) Items" [ref=e592] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&Exterior%2520Color=White&_dcat=6006
+                          - generic [ref=e593]:
+                            - generic [ref=e594]:
+                              - checkbox [ref=e595]
+                              - generic [ref=e596]:
+                                - img
+                            - generic [ref=e598]:
+                              - generic [ref=e599]:
+                                - text: White
+                                - generic [ref=e600]: (2) Items
+                              - generic [ref=e602]: (2)
+                    - button "see all - Exterior Color - opens dialog" [ref=e605] [cursor=pointer]:
+                      - generic [ref=e606]: see all
+                - listitem [ref=e607]:
+                  - heading "Interior Color" [level=3] [ref=e608]:
+                    - button "Interior Color" [ref=e609] [cursor=pointer]:
+                      - text: Interior Color
+                      - generic [ref=e610]:
+                        - img
+                - listitem [ref=e611]:
+                  - heading "Number of Cylinders" [level=3] [ref=e612]:
+                    - button "Number of Cylinders" [ref=e613] [cursor=pointer]:
+                      - text: Number of Cylinders
+                      - generic [ref=e614]:
+                        - img
+                - listitem [ref=e615]:
+                  - heading "Number of Doors" [level=3] [ref=e616]:
+                    - button "Number of Doors" [ref=e617] [cursor=pointer]:
+                      - text: Number of Doors
+                      - generic [ref=e618]:
+                        - img
+                - listitem [ref=e619]:
+                  - heading "Transmission" [level=3] [ref=e620]:
+                    - button "Transmission" [ref=e621] [cursor=pointer]:
+                      - text: Transmission
+                      - generic [ref=e622]:
+                        - img
+            - listitem [ref=e623]:
+              - heading "Price" [level=3] [ref=e624]:
+                - button "Price" [expanded] [ref=e625] [cursor=pointer]:
+                  - text: Price
+                  - generic [ref=e626]:
+                    - img
+              - generic [ref=e628]:
+                - list [ref=e630]:
+                  - listitem [ref=e631]:
+                    - link "Under $19,900.00" [ref=e632] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&_udhi=19%2C900
+                      - generic [ref=e633]:
+                        - generic [ref=e634]:
+                          - checkbox [ref=e635]
+                          - generic [ref=e636]:
+                            - img
+                        - generic [ref=e639]: Under $19,900.00
+                  - listitem [ref=e642]:
+                    - link "$19,900.00 to $34,350.00" [ref=e643] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&_udlo=19%2C900&_udhi=34%2C350
+                      - generic [ref=e644]:
+                        - generic [ref=e645]:
+                          - checkbox [ref=e646]
+                          - generic [ref=e647]:
+                            - img
+                        - generic [ref=e650]: $19,900.00 to $34,350.00
+                  - listitem [ref=e653]:
+                    - link "Over $34,350.00" [ref=e654] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&_udlo=34%2C350
+                      - generic [ref=e655]:
+                        - generic [ref=e656]:
+                          - checkbox [ref=e657]
+                          - generic [ref=e658]:
+                            - img
+                        - generic [ref=e661]: Over $34,350.00
+                - generic [ref=e664]:
+                  - generic [ref=e666]:
+                    - generic [ref=e667]:
+                      - generic [ref=e669]: $
+                      - generic [ref=e671]:
+                        - generic: Min
+                        - textbox "Minimum Value in $" [ref=e673]
+                    - generic [ref=e674]: to
+                    - generic [ref=e675]:
+                      - generic [ref=e677]: $
+                      - generic [ref=e679]:
+                        - generic: Max
+                        - textbox "Maximum Value in $" [ref=e681]
+                    - generic [ref=e682]:
+                      - button "Submit price range" [disabled]:
+                        - img
+                  - alert
+            - listitem [ref=e683]:
+              - heading "Condition" [level=3] [ref=e684]:
+                - button "Condition" [expanded] [ref=e685] [cursor=pointer]:
+                  - text: Condition
+                  - generic [ref=e686]:
+                    - img
+              - generic [ref=e687]:
+                - list [ref=e688]:
+                  - listitem [ref=e689]:
+                    - link "New (93,712) Items" [ref=e691] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_ItemCondition=3
+                      - generic [ref=e692]:
+                        - generic [ref=e693]:
+                          - checkbox [ref=e694]
+                          - generic [ref=e695]:
+                            - img
+                        - generic [ref=e697]:
+                          - generic [ref=e698]:
+                            - text: New
+                            - generic [ref=e699]: (93,712) Items
+                          - generic [ref=e701]: (93,712)
+                  - listitem [ref=e702]:
+                    - link "Used (37,728) Items" [ref=e704] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_ItemCondition=4
+                      - generic [ref=e705]:
+                        - generic [ref=e706]:
+                          - checkbox [ref=e707]
+                          - generic [ref=e708]:
+                            - img
+                        - generic [ref=e710]:
+                          - generic [ref=e711]:
+                            - text: Used
+                            - generic [ref=e712]: (37,728) Items
+                          - generic [ref=e714]: (37,728)
+                  - listitem [ref=e715]:
+                    - link "Not Specified (50) Items" [ref=e717] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_ItemCondition=10
+                      - generic [ref=e718]:
+                        - generic [ref=e719]:
+                          - checkbox [ref=e720]
+                          - generic [ref=e721]:
+                            - img
+                        - generic [ref=e723]:
+                          - generic [ref=e724]:
+                            - text: Not Specified
+                            - generic [ref=e725]: (50) Items
+                          - generic [ref=e727]: (50)
+                - button "see all - Condition - opens dialog" [ref=e730] [cursor=pointer]:
+                  - generic [ref=e731]: see all
+            - listitem [ref=e732]:
+              - heading "Buying Format" [level=3] [ref=e733]:
+                - button "Buying Format" [expanded] [ref=e734] [cursor=pointer]:
+                  - text: Buying Format
+                  - generic [ref=e735]:
+                    - img
+              - list [ref=e737]:
+                - listitem [ref=e738]:
+                  - link "All Listings (131,490) Items Filter Applied" [ref=e740] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc
+                    - generic [ref=e741]:
+                      - generic [ref=e742]:
+                        - generic [ref=e743]:
+                          - radio [checked] [ref=e744]
+                          - generic [ref=e745]:
+                            - img
+                        - generic [ref=e746]:
+                          - text: All Listings
+                          - generic "(131,490) Items" [ref=e747]: (131,490)
+                      - generic [ref=e748]: Filter Applied
+                - listitem [ref=e749]:
+                  - link "Auction (113) Items" [ref=e751] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_Auction=1
+                    - generic [ref=e753]:
+                      - generic [ref=e754]:
+                        - radio [ref=e755]
+                        - generic [ref=e756]:
+                          - img
+                      - generic [ref=e757]:
+                        - text: Auction
+                        - generic "(113) Items" [ref=e758]: (113)
+                - listitem [ref=e759]:
+                  - link "Buy It Now (131,406) Items" [ref=e761] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_BIN=1
+                    - generic [ref=e763]:
+                      - generic [ref=e764]:
+                        - radio [ref=e765]
+                        - generic [ref=e766]:
+                          - img
+                      - generic [ref=e767]:
+                        - text: Buy It Now
+                        - generic "(131,406) Items" [ref=e768]: (131,406)
+                - listitem [ref=e769]:
+                  - link "Accepts Offers (35,436) Items" [ref=e771] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_BO=1
+                    - generic [ref=e773]:
+                      - generic [ref=e774]:
+                        - radio [ref=e775]
+                        - generic [ref=e776]:
+                          - img
+                      - generic [ref=e777]:
+                        - text: Accepts Offers
+                        - generic "(35,436) Items" [ref=e778]: (35,436)
+            - listitem [ref=e779]:
+              - heading "Item Location" [level=3] [ref=e780]:
+                - button "Item Location" [expanded] [ref=e781] [cursor=pointer]:
+                  - text: Item Location
+                  - generic [ref=e782]:
+                    - img
+              - list [ref=e784]:
+                - listitem [ref=e785]:
+                  - link "Default Filter Applied" [ref=e787] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=98
+                    - generic [ref=e788]:
+                      - generic [ref=e789]:
+                        - generic [ref=e790]:
+                          - radio [checked] [ref=e791]
+                          - generic [ref=e792]:
+                            - img
+                        - generic [ref=e793]: Default
+                      - generic [ref=e794]: Filter Applied
+                - listitem [ref=e795]:
+                  - link "US Only" [ref=e797] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=3
+                    - generic [ref=e799]:
+                      - generic [ref=e800]:
+                        - radio [ref=e801]
+                        - generic [ref=e802]:
+                          - img
+                      - generic [ref=e803]: US Only
+                - listitem [ref=e804]:
+                  - link "North America" [ref=e806] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=4
+                    - generic [ref=e808]:
+                      - generic [ref=e809]:
+                        - radio [ref=e810]
+                        - generic [ref=e811]:
+                          - img
+                      - generic [ref=e812]: North America
+                - listitem [ref=e813]:
+                  - link "Europe" [ref=e815] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=5
+                    - generic [ref=e817]:
+                      - generic [ref=e818]:
+                        - radio [ref=e819]
+                        - generic [ref=e820]:
+                          - img
+                      - generic [ref=e821]: Europe
+                - listitem [ref=e822]:
+                  - link "Asia" [ref=e824] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=6
+                    - generic [ref=e826]:
+                      - generic [ref=e827]:
+                        - radio [ref=e828]
+                        - generic [ref=e829]:
+                          - img
+                      - generic [ref=e830]: Asia
+            - listitem [ref=e831]:
+              - heading "Show only" [level=3] [ref=e832]:
+                - button "Show only" [expanded] [ref=e833] [cursor=pointer]:
+                  - text: Show only
+                  - generic [ref=e834]:
+                    - img
+              - generic [ref=e835]:
+                - list [ref=e836]:
+                  - listitem [ref=e837]:
+                    - link "Free Returns" [ref=e839] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_FR=1
+                      - generic [ref=e840]:
+                        - generic [ref=e841]:
+                          - checkbox [ref=e842]
+                          - generic [ref=e843]:
+                            - img
+                        - generic [ref=e846]: Free Returns
+                  - listitem [ref=e849]:
+                    - link "Returns Accepted" [ref=e851] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_RPA=1
+                      - generic [ref=e852]:
+                        - generic [ref=e853]:
+                          - checkbox [ref=e854]
+                          - generic [ref=e855]:
+                            - img
+                        - generic [ref=e858]: Returns Accepted
+                  - listitem [ref=e861]:
+                    - link "Authorized Seller" [ref=e863] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_AS=1
+                      - generic [ref=e864]:
+                        - generic [ref=e865]:
+                          - checkbox [ref=e866]
+                          - generic [ref=e867]:
+                            - img
+                        - generic [ref=e870]: Authorized Seller
+                  - listitem [ref=e873]:
+                    - link "Completed Items" [ref=e875] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_Complete=1
+                      - generic [ref=e876]:
+                        - generic [ref=e877]:
+                          - checkbox [ref=e878]
+                          - generic [ref=e879]:
+                            - img
+                        - generic [ref=e882]: Completed Items
+                  - listitem [ref=e885]:
+                    - link "Sold Items" [ref=e887] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_Sold=1
+                      - generic [ref=e888]:
+                        - generic [ref=e889]:
+                          - checkbox [ref=e890]
+                          - generic [ref=e891]:
+                            - img
+                        - generic [ref=e894]: Sold Items
+                  - listitem [ref=e897]:
+                    - link "Deals & Savings" [ref=e899] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_Savings=1
+                      - generic [ref=e900]:
+                        - generic [ref=e901]:
+                          - checkbox [ref=e902]
+                          - generic [ref=e903]:
+                            - img
+                        - generic [ref=e906]: Deals & Savings
+                - button "see all - Show only - opens dialog" [ref=e911] [cursor=pointer]:
+                  - generic [ref=e912]: see all
+        - listitem [ref=e913]:
+          - button "More filters..." [ref=e915] [cursor=pointer]:
+            - generic [ref=e916]: More filters...
+    - main [ref=e917]:
+      - generic [ref=e919]:
+        - generic [ref=e921]:
+          - heading "57,000+ results for BMW manual" [level=1] [ref=e923]
+          - button "Save this search BMW manual search" [ref=e927] [cursor=pointer]:
+            - generic [ref=e928]:
+              - img
+            - text: Save this search
+        - generic [ref=e929]:
+          - generic [ref=e930]:
+            - list [ref=e933]:
+              - listitem [ref=e934]:
+                - link "All selected" [ref=e935] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_All=1
+                  - generic "All selected" [ref=e936]: All
+              - listitem [ref=e937]:
+                - link "Auction" [ref=e938] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_Auction=1
+                  - generic [ref=e939]: Auction
+              - listitem [ref=e940]:
+                - link "Buy It Now" [ref=e941] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&rt=nc&LH_BIN=1
+                  - generic [ref=e942]: Buy It Now
+            - generic [ref=e943]:
+              - button "Condition" [ref=e945]:
+                - generic [ref=e946]:
+                  - generic [ref=e947]: Condition
+                  - img
+              - button "Item Location" [ref=e949]:
+                - generic [ref=e950]:
+                  - generic [ref=e951]: Item Location
+                  - img
+          - generic [ref=e952]:
+            - button "Sort. Best Match selected." [ref=e956]:
+              - generic [ref=e957]:
+                - generic [ref=e958]: "Sort: Best Match"
+                - img
+            - button "Listing options selector. List View selected." [ref=e962]:
+              - generic [ref=e963]:
+                - img
+                - img
+      - generic [ref=e965]:
+        - listitem [ref=e967]:
+          - generic [ref=e968]:
+            - link [ref=e974] [cursor=pointer]:
+              - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+            - generic [ref=e975]:
+              - generic [ref=e976]:
+                - link [ref=e977] [cursor=pointer]:
+                  - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+                  - heading [level=3] [ref=e978]: Shop on eBay
+                - generic [ref=e980]: Brand New
+              - generic [ref=e982]:
+                - generic [ref=e983]: $20.00
+                - generic [ref=e984]: or Best Offer
+              - generic [ref=e986]: Sponsored
+        - listitem [ref=e988]:
+          - generic [ref=e989]:
+            - link [ref=e995] [cursor=pointer]:
+              - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+            - generic [ref=e996]:
+              - generic [ref=e997]:
+                - link [ref=e998] [cursor=pointer]:
+                  - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+                  - heading [level=3] [ref=e999]: Shop on eBay
+                - generic [ref=e1001]: Brand New
+              - generic [ref=e1003]:
+                - generic [ref=e1004]: $20.00
+                - generic [ref=e1005]: or Best Offer
+              - generic [ref=e1007]: Sponsored
+        - list [ref=e1009]:
+          - listitem [ref=e1010]:
+            - generic [ref=e1011]:
+              - generic [ref=e1013]:
+                - link "BMW X1 2016-2022 Workshop Manuals Repair Service Manual PDF" [ref=e1017] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803653?_skw=BMW+manual&itmmeta=01KG5PXRBD6ED46E9Y78329C0F&hash=item1da45ff505:g:vEoAAeSw3M9ooEjC&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fru9rVKqQMdN9t7hbXHNZFfOV6j%2BbZkXAhH5YLirSpWs3Q5P18kJ7zgcVlp4P0p5BCdEgcDNcw8HhC%2BIed5jeQRNk%2BVSREmY4teIeLnyW0zj6wRrr9aNxj2Eq8n3t1s%2FoU7R%2FheOLncK3gi31999qC7gOdZrTHtygvaPOH6RFHIYuvL0%2F%2BkGtuhdd%2FiCuxPZpk0uQksi3fvUSS7PdHQCncRJTA4%2FpRCmclAmYRZQbypcg%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW X1 2016-2022 Workshop Manuals Repair Service Manual PDF" [ref=e1018]
+                - link "watch BMW X1 2016-2022 Workshop Manuals Repair Service Manual PDF" [ref=e1020] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803653&pt=null&srt=01000b0000005078b318b2d3d47c8bd23f0f52fb6262490c6d03ac10f9709477d0e19f51c4342359d49dad45eb850412d8178e42c798f4012ad478fadcf01d938ea02de05ae38a33c6d99be35701060d0015c8013d66e5&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1021]:
+                    - img
+              - generic [ref=e1022]:
+                - generic [ref=e1023]:
+                  - link "BMW X1 2016-2022 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1024] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803653?_skw=BMW+manual&itmmeta=01KG5PXRBD6ED46E9Y78329C0F&hash=item1da45ff505:g:vEoAAeSw3M9ooEjC&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fru9rVKqQMdN9t7hbXHNZFfOV6j%2BbZkXAhH5YLirSpWs3Q5P18kJ7zgcVlp4P0p5BCdEgcDNcw8HhC%2BIed5jeQRNk%2BVSREmY4teIeLnyW0zj6wRrr9aNxj2Eq8n3t1s%2FoU7R%2FheOLncK3gi31999qC7gOdZrTHtygvaPOH6RFHIYuvL0%2F%2BkGtuhdd%2FiCuxPZpk0uQksi3fvUSS7PdHQCncRJTA4%2FpRCmclAmYRZQbypcg%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW X1 2016-2022 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1025]:
+                      - text: BMW X1 2016-2022 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1026]: Opens in a new window or tab
+                  - generic [ref=e1028]: Brand New
+                - generic [ref=e1029]:
+                  - generic [ref=e1030]:
+                    - generic [ref=e1031]: $7.73
+                    - generic [ref=e1032]: Buy It Now
+                    - generic [ref=e1033]: Free International Shipping
+                    - generic [ref=e1034]: Located in United Kingdom
+                  - generic [ref=e1036]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1037]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1038]: Sponsored
+          - listitem [ref=e1039]:
+            - generic [ref=e1040]:
+              - generic [ref=e1042]:
+                - link "BMW X1 E84 2009-2015 Workshop Manual Service Repair Guide ON CD" [ref=e1046] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/126879357699?_skw=BMW+manual&itmmeta=01KG5PXRBD2ZXJ9R96D9CZNX8F&hash=item1d8a995b03:g:lH4AAeSwaLpo-MAx&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqNMf0XAVn0RZR4kognnydlcB9aVP4A0RnZnMemeh0haptBvziyHEAneNzTOUsIaoOkUR%2BNeqjzV9%2FJ67XYxFWUpSNTM7p8Drc91jHzwgz322c%2Fxcev7Lph4B88QOLIG4sG4dGY6TOd2j0QWa%2BEh6pJDDtJvRwvZwkHS1b93aSFqTOai627ADOWi6SdmTupl1fKlwzLPr0B373E%2BsoFj4UtFHG8RtK%2BLZfmskr8ApeKLOLtpBu3JMUV%2B8vfqYcRGOa0vS5yE62UggHOSahqqrIR%7Ctkp%3ABFBM9oX3toFn
+                  - img "BMW X1 E84 2009-2015 Workshop Manual Service Repair Guide ON CD" [ref=e1047]
+                - link "watch BMW X1 E84 2009-2015 Workshop Manual Service Repair Guide ON CD" [ref=e1049] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=126879357699&pt=null&srt=01000b00000050d01b143b54cbc5a12f971900b6659bff9c375b99d69633023f4645ba44d4c6d53455a4967f78caa4661ab1d3c55afbd221b4b71921b65ce46e4f510ebcb2acd4169080b9000a1beff0bf2f8e00bd70cb&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1050]:
+                    - img
+              - generic [ref=e1051]:
+                - generic [ref=e1052]:
+                  - link "BMW X1 E84 2009-2015 Workshop Manual Service Repair Guide ON CD Opens in a new window or tab" [ref=e1053] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/126879357699?_skw=BMW+manual&itmmeta=01KG5PXRBD2ZXJ9R96D9CZNX8F&hash=item1d8a995b03:g:lH4AAeSwaLpo-MAx&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqNMf0XAVn0RZR4kognnydlcB9aVP4A0RnZnMemeh0haptBvziyHEAneNzTOUsIaoOkUR%2BNeqjzV9%2FJ67XYxFWUpSNTM7p8Drc91jHzwgz322c%2Fxcev7Lph4B88QOLIG4sG4dGY6TOd2j0QWa%2BEh6pJDDtJvRwvZwkHS1b93aSFqTOai627ADOWi6SdmTupl1fKlwzLPr0B373E%2BsoFj4UtFHG8RtK%2BLZfmskr8ApeKLOLtpBu3JMUV%2B8vfqYcRGOa0vS5yE62UggHOSahqqrIR%7Ctkp%3ABFBM9oX3toFn
+                    - heading "BMW X1 E84 2009-2015 Workshop Manual Service Repair Guide ON CD Opens in a new window or tab" [level=3] [ref=e1054]:
+                      - text: BMW X1 E84 2009-2015 Workshop Manual Service Repair Guide ON CD
+                      - generic [ref=e1055]: Opens in a new window or tab
+                  - generic [ref=e1057]: Brand New
+                - generic [ref=e1058]:
+                  - generic [ref=e1059]:
+                    - generic [ref=e1060]: $7.57
+                    - generic [ref=e1061]: Buy It Now
+                    - generic [ref=e1062]: +$4.69 delivery
+                    - generic [ref=e1063]: Located in United Kingdom
+                    - generic [ref=e1064]: 10 watchers
+                  - generic [ref=e1066]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e1067]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1068]: Sponsored
+          - listitem [ref=e1069]:
+            - generic [ref=e1070]:
+              - generic [ref=e1072]:
+                - link "BMW 5 Series 2004-2010 Workshop Manual Service Repair + Wiring Diagrams ON CD" [ref=e1076] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/126879352250?_skw=BMW+manual&itmmeta=01KG5PXRBDPP5BSVXTC1C2VJYE&hash=item1d8a9945ba:g:4NwAAOSwoUxng8mV&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqkR15PI7IAYmqsvUn3mE7LMthNw1NFJtIMuOG7NTb%2F8uDpRyJ2zlLY2YQM4hXwCWFwwNVnymcRyEBrJZdiDlL4x5sgQfr9Slyt502izMkfKw4WeuUGqPlBD35dXMJUPGEKI6CK6tidUoYZp%2FNs71qCWXO%2BO6EDCVrjGimvOfEYY3N0Ob7GTXan8LRahdZY1E%2Bgp6zkwDrrqbKhI8fzNjsgOnVKnghdFnvsGxZChWp2UQ9JKlDDtMgiDpyn%2BbG1wXZvXVpD%2B9sJ2dC80ocX3Zzp%7Ctkp%3ABFBM9oX3toFn
+                  - img "BMW 5 Series 2004-2010 Workshop Manual Service Repair + Wiring Diagrams ON CD" [ref=e1077]
+                - link "watch BMW 5 Series 2004-2010 Workshop Manual Service Repair + Wiring Diagrams ON CD" [ref=e1079] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=126879352250&pt=null&srt=01000b0000005080266918fdfaa6e142b9b8eed98d503360fecc82ed8bcd61a847c77111c6b66301db5f3ce2afbcc2a83cd1b5b46cf9767829f3e2356bff75c8da86ef70828ef01632e6d4ea39dfa5e57f9f045f59057e&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1080]:
+                    - img
+              - generic [ref=e1081]:
+                - generic [ref=e1082]:
+                  - link "BMW 5 Series 2004-2010 Workshop Manual Service Repair + Wiring Diagrams ON CD Opens in a new window or tab" [ref=e1083] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/126879352250?_skw=BMW+manual&itmmeta=01KG5PXRBDPP5BSVXTC1C2VJYE&hash=item1d8a9945ba:g:4NwAAOSwoUxng8mV&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqkR15PI7IAYmqsvUn3mE7LMthNw1NFJtIMuOG7NTb%2F8uDpRyJ2zlLY2YQM4hXwCWFwwNVnymcRyEBrJZdiDlL4x5sgQfr9Slyt502izMkfKw4WeuUGqPlBD35dXMJUPGEKI6CK6tidUoYZp%2FNs71qCWXO%2BO6EDCVrjGimvOfEYY3N0Ob7GTXan8LRahdZY1E%2Bgp6zkwDrrqbKhI8fzNjsgOnVKnghdFnvsGxZChWp2UQ9JKlDDtMgiDpyn%2BbG1wXZvXVpD%2B9sJ2dC80ocX3Zzp%7Ctkp%3ABFBM9oX3toFn
+                    - heading "BMW 5 Series 2004-2010 Workshop Manual Service Repair + Wiring Diagrams ON CD Opens in a new window or tab" [level=3] [ref=e1084]:
+                      - text: BMW 5 Series 2004-2010 Workshop Manual Service Repair + Wiring Diagrams ON CD
+                      - generic [ref=e1085]: Opens in a new window or tab
+                  - generic [ref=e1087]: Brand New
+                - generic [ref=e1088]:
+                  - generic [ref=e1089]:
+                    - generic [ref=e1090]: $7.57
+                    - generic [ref=e1091]: Buy It Now
+                    - generic [ref=e1092]: +$4.69 delivery
+                    - generic [ref=e1093]: Located in United Kingdom
+                  - generic [ref=e1095]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e1096]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1097]: Sponsored
+          - listitem [ref=e1098]:
+            - generic [ref=e1099]:
+              - generic [ref=e1101]:
+                - link "BMW F30/F31 Pre-LCI Halogen to Xenon Retrofit Wiring Harness DIY Manual Coding" [ref=e1105] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/336390983586?_skw=BMW+manual&itmmeta=01KG5PXRBDD6PF2CB1EQ6GTEKZ&hash=item4e52770fa2:g:vNgAAeSwvLZpaP-s&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fqnhx%2B3dhJKZMLqFINDVcFJJYHTU2uafvaTmfPh%2FInSxaUx0GOaBMqk7rz9Xp6i6aRt9tA9WTCB4p6kRoiTz9XIYSVfTQgYRqN8B%2Bkm%2FOVt%2B3SuFXVX2zDtHcEOq9mQjV1V%2FSoqNTWILU2U17D%2BLafZa2SS1K2%2F5H66w4gEU8lVQkRR19Q3y8xAwr8GsQqpyP60PWi%2BAw0Sg7j9xiqlvxb1pd50yrpUukz0if5%2B0mq8PUXXPE1zrn5qQaFU8xD6MDigdpn4XQ9UrAgD5LLDbwQFx8JMxzpiSG09mfcQ4au9xw%3D%3D%7Ctkp%3ABFBM9oX3toFn
+                  - img "BMW F30/F31 Pre-LCI Halogen to Xenon Retrofit Wiring Harness DIY Manual Coding" [ref=e1106]
+                - link "watch BMW F30/F31 Pre-LCI Halogen to Xenon Retrofit Wiring Harness DIY Manual Coding" [ref=e1108] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=336390983586&pt=null&srt=01000b00000050b68304bcd75e44585a1bb0b033a7312d0c3d9603ff793bc41c32a7b705ae92f2b23d7f8e600d049d255b699a41fc4c7796b3d814da299ff37cf72ec7177b327821e011d35723c01942450e6a35c963ce&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1109]:
+                    - img
+              - generic [ref=e1110]:
+                - generic [ref=e1111]:
+                  - link "BMW F30/F31 Pre-LCI Halogen to Xenon Retrofit Wiring Harness DIY Manual Coding Opens in a new window or tab" [ref=e1112] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/336390983586?_skw=BMW+manual&itmmeta=01KG5PXRBDD6PF2CB1EQ6GTEKZ&hash=item4e52770fa2:g:vNgAAeSwvLZpaP-s&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fqnhx%2B3dhJKZMLqFINDVcFJJYHTU2uafvaTmfPh%2FInSxaUx0GOaBMqk7rz9Xp6i6aRt9tA9WTCB4p6kRoiTz9XIYSVfTQgYRqN8B%2Bkm%2FOVt%2B3SuFXVX2zDtHcEOq9mQjV1V%2FSoqNTWILU2U17D%2BLafZa2SS1K2%2F5H66w4gEU8lVQkRR19Q3y8xAwr8GsQqpyP60PWi%2BAw0Sg7j9xiqlvxb1pd50yrpUukz0if5%2B0mq8PUXXPE1zrn5qQaFU8xD6MDigdpn4XQ9UrAgD5LLDbwQFx8JMxzpiSG09mfcQ4au9xw%3D%3D%7Ctkp%3ABFBM9oX3toFn
+                    - heading "BMW F30/F31 Pre-LCI Halogen to Xenon Retrofit Wiring Harness DIY Manual Coding Opens in a new window or tab" [level=3] [ref=e1113]:
+                      - text: BMW F30/F31 Pre-LCI Halogen to Xenon Retrofit Wiring Harness DIY Manual Coding
+                      - generic [ref=e1114]: Opens in a new window or tab
+                  - generic [ref=e1116]: Brand New
+                - generic [ref=e1117]:
+                  - generic [ref=e1118]:
+                    - generic [ref=e1119]: $151.75
+                    - generic [ref=e1120]: or Best Offer
+                    - generic [ref=e1121]: +$35.07 shipping estimate
+                    - generic [ref=e1122]: Located in United Kingdom
+                    - generic [ref=e1123]: Last one
+                    - generic [ref=e1124]: 4 watchers
+                  - generic [ref=e1125]:
+                    - generic [ref=e1126]: Customs services and international tracking provided
+                    - generic [ref=e1127]: modex.coding 98.5% positive (440)
+                - generic [ref=e1128]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1129]: Sponsored
+          - listitem [ref=e1130]:
+            - generic [ref=e1131]:
+              - generic [ref=e1133]:
+                - link "BMW 5 Series E34 1989-1996 Workshop Manual Service Guide + Wiring Diagrams PDF" [ref=e1137] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127609913935?_skw=BMW+manual&itmmeta=01KG5PXRBD1FWFSQXYYK22XMYW&hash=item1db624c24f:g:VEQAAeSwRNhpXpU9&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Fpf3k14zFDRG5jT1dZJRb7bgtovaw%2Ffywb51Giwn%2B35oWIQDUL2JIygY%2B869gE4PviHBMD7oKCkVfzTwVOzIL5mKOLqJllmyukrmrEKDYbS6eTVd%2FalZmQ2yhRqUsyZpQL1pfQGX3GTDJJ2c1tOLhxx7dh35gVdcPgoR7dpKxdHFXwaLB36Kti6E7sZKPRgSSprJKQyn3wTIe6y01lYvd76rSLOS5U9f5ljlSWRessc8fN3tzlBiF9%2BegaE3fTFFNUhdWYoUDGTXnqHjWBitrl%2B%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW 5 Series E34 1989-1996 Workshop Manual Service Guide + Wiring Diagrams PDF" [ref=e1138]
+                - link "watch BMW 5 Series E34 1989-1996 Workshop Manual Service Guide + Wiring Diagrams PDF" [ref=e1140] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127609913935&pt=null&srt=01000b00000050a5536139073cf29eca7a9707bdf7220117d1e60cee492867ce41e164dfc4943248554863efbc464c56bc04936afb228b5b1f541fb73f8709955a2e1f10fc5285c48d4894bd4767b2552cc026b644e3dd&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1141]:
+                    - img
+              - generic [ref=e1142]:
+                - generic [ref=e1143]:
+                  - link "BMW 5 Series E34 1989-1996 Workshop Manual Service Guide + Wiring Diagrams PDF Opens in a new window or tab" [ref=e1144] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127609913935?_skw=BMW+manual&itmmeta=01KG5PXRBD1FWFSQXYYK22XMYW&hash=item1db624c24f:g:VEQAAeSwRNhpXpU9&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Fpf3k14zFDRG5jT1dZJRb7bgtovaw%2Ffywb51Giwn%2B35oWIQDUL2JIygY%2B869gE4PviHBMD7oKCkVfzTwVOzIL5mKOLqJllmyukrmrEKDYbS6eTVd%2FalZmQ2yhRqUsyZpQL1pfQGX3GTDJJ2c1tOLhxx7dh35gVdcPgoR7dpKxdHFXwaLB36Kti6E7sZKPRgSSprJKQyn3wTIe6y01lYvd76rSLOS5U9f5ljlSWRessc8fN3tzlBiF9%2BegaE3fTFFNUhdWYoUDGTXnqHjWBitrl%2B%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW 5 Series E34 1989-1996 Workshop Manual Service Guide + Wiring Diagrams PDF Opens in a new window or tab" [level=3] [ref=e1145]:
+                      - text: BMW 5 Series E34 1989-1996 Workshop Manual Service Guide + Wiring Diagrams PDF
+                      - generic [ref=e1146]: Opens in a new window or tab
+                  - generic [ref=e1148]: Brand New
+                - generic [ref=e1149]:
+                  - generic [ref=e1150]:
+                    - generic [ref=e1151]: $7.32
+                    - generic [ref=e1152]: Buy It Now
+                    - generic [ref=e1153]: Free International Shipping
+                    - generic [ref=e1154]: Located in United Kingdom
+                  - generic [ref=e1156]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e1157]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1158]: Sponsored
+          - listitem [ref=e1159]:
+            - generic [ref=e1160]:
+              - generic [ref=e1162]:
+                - link "BMW 1 Series F40 2020-2023 Workshop Manuals Repair Service Manual PDF" [ref=e1166] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803633?_skw=BMW+manual&itmmeta=01KG5PXRBDYB1E0NRXGDA9KXW9&hash=item1da45ff4f1:g:h3AAAeSwc1Ron4hx&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqEKT19M21zHHDaa%2FefVDG0IZzGs%2BuU0NkF3WeNY2u4755EyxaY1CNCKH9nEku5qt626r10DIDM5nwSSSyhZQy34QY%2F9TuNA%2B%2FsuaPO67zQTap2ef%2B%2FANpoKvUUCsvFGMAj9JYrH9WZhtBKkYUUsFxw9r%2B%2F7phCxa3JRvJ2IRemMveClWCUtDl%2BhHlod8np5Fd8e1H897pnQOevDYwKgDxknzBFofIF%2BhiGUmGG3APCAHsQKGd1M%2BjEr31jtyfKX51nMNcp1GQWnKU1MmTuY9TU%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW 1 Series F40 2020-2023 Workshop Manuals Repair Service Manual PDF" [ref=e1167]
+                - link "watch BMW 1 Series F40 2020-2023 Workshop Manuals Repair Service Manual PDF" [ref=e1169] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803633&pt=null&srt=01000b000000500a920b77b876c83f264ea47ed83848367f89d7911c0a85e039664e5f5cbfb1295b83f11c62f59aa6d8166332903077d98a348d7db6560f47d74be4bb5f35059683697947040b942d3a38471c30fb695c&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1170]:
+                    - img
+              - generic [ref=e1171]:
+                - generic [ref=e1172]:
+                  - link "BMW 1 Series F40 2020-2023 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1173] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803633?_skw=BMW+manual&itmmeta=01KG5PXRBDYB1E0NRXGDA9KXW9&hash=item1da45ff4f1:g:h3AAAeSwc1Ron4hx&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqEKT19M21zHHDaa%2FefVDG0IZzGs%2BuU0NkF3WeNY2u4755EyxaY1CNCKH9nEku5qt626r10DIDM5nwSSSyhZQy34QY%2F9TuNA%2B%2FsuaPO67zQTap2ef%2B%2FANpoKvUUCsvFGMAj9JYrH9WZhtBKkYUUsFxw9r%2B%2F7phCxa3JRvJ2IRemMveClWCUtDl%2BhHlod8np5Fd8e1H897pnQOevDYwKgDxknzBFofIF%2BhiGUmGG3APCAHsQKGd1M%2BjEr31jtyfKX51nMNcp1GQWnKU1MmTuY9TU%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW 1 Series F40 2020-2023 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1174]:
+                      - text: BMW 1 Series F40 2020-2023 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1175]: Opens in a new window or tab
+                  - generic [ref=e1177]: Brand New
+                - generic [ref=e1178]:
+                  - generic [ref=e1179]:
+                    - generic [ref=e1180]: $7.73
+                    - generic [ref=e1181]: Buy It Now
+                    - generic [ref=e1182]: Free International Shipping
+                    - generic [ref=e1183]: Located in United Kingdom
+                  - generic [ref=e1185]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1186]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1187]: Sponsored
+          - listitem [ref=e1188]:
+            - generic [ref=e1189]:
+              - generic [ref=e1191]:
+                - link "BMW i3 2013-2018 Workshop Manuals Repair Service Manual PDF" [ref=e1195] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803627?_skw=BMW+manual&itmmeta=01KG5PXRBD6R507Q55NZCSGTYR&hash=item1da45ff4eb:g:AqYAAeSwCVhooDV1&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FruvUME2%2Fqe7cQTYy0NZ6ce9NNTblkVJ7Wkd1rF2BbPL0GbQD5E8P5xmJ7MzypMTu57By5ibppC9VaS1aYRIzbyBOXVsKKkrXu7FLudeX7sdBsELnQheRl3cOFcetW9Zg4FHTqF6d%2FmUy4LbB292op3srCvNvDSEoFOVUYyOfSoIynpVGq%2BoqP%2BU%2FZN0qGnZSMW4iKbpRIhnLyBLqc9dvQktQ2uyq1KagVw7gLYeKAZgw%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW i3 2013-2018 Workshop Manuals Repair Service Manual PDF" [ref=e1196]
+                - link "watch BMW i3 2013-2018 Workshop Manuals Repair Service Manual PDF" [ref=e1198] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803627&pt=null&srt=01000b00000050061cc7011d128b89f034b633dba5d6b0602e8c8b716dd60fdd57fc272673d7fc35b143050fbb6cfcb500ccb080d2f2bd0f1368a0b33972bf1486bb038b428f8833a6f62df546469a9d6195460e7062b1&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1199]:
+                    - img
+              - generic [ref=e1200]:
+                - generic [ref=e1201]:
+                  - link "BMW i3 2013-2018 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1202] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803627?_skw=BMW+manual&itmmeta=01KG5PXRBD6R507Q55NZCSGTYR&hash=item1da45ff4eb:g:AqYAAeSwCVhooDV1&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FruvUME2%2Fqe7cQTYy0NZ6ce9NNTblkVJ7Wkd1rF2BbPL0GbQD5E8P5xmJ7MzypMTu57By5ibppC9VaS1aYRIzbyBOXVsKKkrXu7FLudeX7sdBsELnQheRl3cOFcetW9Zg4FHTqF6d%2FmUy4LbB292op3srCvNvDSEoFOVUYyOfSoIynpVGq%2BoqP%2BU%2FZN0qGnZSMW4iKbpRIhnLyBLqc9dvQktQ2uyq1KagVw7gLYeKAZgw%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW i3 2013-2018 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1203]:
+                      - text: BMW i3 2013-2018 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1204]: Opens in a new window or tab
+                  - generic [ref=e1206]: Brand New
+                - generic [ref=e1207]:
+                  - generic [ref=e1208]:
+                    - generic [ref=e1209]: $7.73
+                    - generic [ref=e1210]: Buy It Now
+                    - generic [ref=e1211]: Free International Shipping
+                    - generic [ref=e1212]: Located in United Kingdom
+                  - generic [ref=e1214]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1215]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1216]: Sponsored
+          - listitem [ref=e1217]:
+            - generic [ref=e1218]:
+              - generic [ref=e1220]:
+                - link "BMW Z3 1996-2002 Workshop Manuals Repair Service Manual PDF" [ref=e1224] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803663?_skw=BMW+manual&itmmeta=01KG5PXRBD3TP498RCQTDKZX0X&hash=item1da45ff50f:g:jrkAAeSwLj1ooE~4&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FrzNhJXx0yNOypSbvg9%2FbNhfOfbrxZy65nZHT3KwR%2Bt1I1x90yS18Jo57ZE1PkYjpUGSlX%2FfHY3%2FAOhhXLiQuXMHt%2FKJVXcYPLVYeF69yFKVQ837YoVKgwv%2BkecnefN5MB4r7Hv8PvYZk5sQ%2B2%2BwPV6a5fEYn7FT849wKIFS3C6UNpvgGGrsiwhNhfQs1kHqqVkx%2FFaaH2gfFe49oli7rrbg6gGVVrEhpgcn1QVFSO5yOjne8n1GL1IXgpNdXb9a2dX1U6%2BnehedNyCLIkBzXnD%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW Z3 1996-2002 Workshop Manuals Repair Service Manual PDF" [ref=e1225]
+                - link "watch BMW Z3 1996-2002 Workshop Manuals Repair Service Manual PDF" [ref=e1227] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803663&pt=null&srt=01000b00000050f3e9685c40c1e3ced3151b6f200f48f9abf255cb8d336c502e72e348b9dfbdaa5a96eb35a2471892d35fb46bbedc07c1969b4d08c2803094b20ebdb86b7e61eee1ef769f79c061a58975c0ac9c3be3f8&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1228]:
+                    - img
+              - generic [ref=e1229]:
+                - generic [ref=e1230]:
+                  - link "BMW Z3 1996-2002 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1231] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803663?_skw=BMW+manual&itmmeta=01KG5PXRBD3TP498RCQTDKZX0X&hash=item1da45ff50f:g:jrkAAeSwLj1ooE~4&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FrzNhJXx0yNOypSbvg9%2FbNhfOfbrxZy65nZHT3KwR%2Bt1I1x90yS18Jo57ZE1PkYjpUGSlX%2FfHY3%2FAOhhXLiQuXMHt%2FKJVXcYPLVYeF69yFKVQ837YoVKgwv%2BkecnefN5MB4r7Hv8PvYZk5sQ%2B2%2BwPV6a5fEYn7FT849wKIFS3C6UNpvgGGrsiwhNhfQs1kHqqVkx%2FFaaH2gfFe49oli7rrbg6gGVVrEhpgcn1QVFSO5yOjne8n1GL1IXgpNdXb9a2dX1U6%2BnehedNyCLIkBzXnD%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW Z3 1996-2002 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1232]:
+                      - text: BMW Z3 1996-2002 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1233]: Opens in a new window or tab
+                  - generic [ref=e1235]: Brand New
+                - generic [ref=e1236]:
+                  - generic [ref=e1237]:
+                    - generic [ref=e1238]: $7.73
+                    - generic [ref=e1239]: Buy It Now
+                    - generic [ref=e1240]: Free International Shipping
+                    - generic [ref=e1241]: Located in United Kingdom
+                  - generic [ref=e1243]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1244]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1245]: Sponsored
+          - listitem [ref=e1246]:
+            - generic [ref=e1247]:
+              - generic [ref=e1249]:
+                - link "BMW 2 Series 2013-2021 Workshop Manuals Repair Service Manual PDF" [ref=e1253] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803634?_skw=BMW+manual&itmmeta=01KG5PXRBDBS0PYZ8910QMK0FN&hash=item1da45ff4f2:g:apcAAeSwpsxon4kl&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FqKe9vNDwGSgoRwk9wstyEurg55jhS8h5oNmC65PyZWgOq%2BGX%2BCdiINcEebf1SYyd8aTxzmoDa4hT5QUMpgIxNirxP0UmFJyUmwcCejKnZeY5%2FqAp2C0bB1hbmoaiEjYR%2FALxaeiRNGh8zj3x0U28g%2FGo%2FOPiwNyaNPFLucfcUF7LNrdmfn5lDB4XoUe9PSUvOfbJ3BqTC2oaXcbEPRX%2BjOTuKwwk680sVdyeER8dB%2Bug%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW 2 Series 2013-2021 Workshop Manuals Repair Service Manual PDF" [ref=e1254]
+                - link "watch BMW 2 Series 2013-2021 Workshop Manuals Repair Service Manual PDF" [ref=e1256] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803634&pt=null&srt=01000b00000050505b9d1c2b39b02f383319f162319762d84d17119df8a7aaa7a4d788d985120aa2404560988cf5680e06825db4871529f74543e5c4390cd33c24ad6b8d9d6e0819ed64a66f4fb0fac973be310bd6ed1a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1257]:
+                    - img
+              - generic [ref=e1258]:
+                - generic [ref=e1259]:
+                  - link "BMW 2 Series 2013-2021 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1260] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803634?_skw=BMW+manual&itmmeta=01KG5PXRBDBS0PYZ8910QMK0FN&hash=item1da45ff4f2:g:apcAAeSwpsxon4kl&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FqKe9vNDwGSgoRwk9wstyEurg55jhS8h5oNmC65PyZWgOq%2BGX%2BCdiINcEebf1SYyd8aTxzmoDa4hT5QUMpgIxNirxP0UmFJyUmwcCejKnZeY5%2FqAp2C0bB1hbmoaiEjYR%2FALxaeiRNGh8zj3x0U28g%2FGo%2FOPiwNyaNPFLucfcUF7LNrdmfn5lDB4XoUe9PSUvOfbJ3BqTC2oaXcbEPRX%2BjOTuKwwk680sVdyeER8dB%2Bug%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW 2 Series 2013-2021 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1261]:
+                      - text: BMW 2 Series 2013-2021 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1262]: Opens in a new window or tab
+                  - generic [ref=e1264]: Brand New
+                - generic [ref=e1265]:
+                  - generic [ref=e1266]:
+                    - generic [ref=e1267]: $7.73
+                    - generic [ref=e1268]: Buy It Now
+                    - generic [ref=e1269]: Free International Shipping
+                    - generic [ref=e1270]: Located in United Kingdom
+                  - generic [ref=e1272]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1273]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1274]: Sponsored
+          - listitem [ref=e1275]:
+            - generic [ref=e1276]:
+              - generic [ref=e1278]:
+                - link "BMW X3 2018-2022 Workshop Manuals Repair Service Manual PDF" [ref=e1282] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803655?_skw=BMW+manual&itmmeta=01KG5PXRBD5BQG6E79EPGJQG1V&hash=item1da45ff507:g:eJAAAeSwAeBooEsM&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqLDkATjU3EkWASyDaA%2FbOV23j5nhXhLSJxH2eHAFkCQnOKEDmBm4RuycUFQQzvEdf8NJbSxIiL%2FZPdoG%2BR%2Bjas3vtZaG762UrYENVIq3A4rn5LeKhGttjw%2F4SljI91dfFV%2FhHHznKSgJfCfQJiSh4HY8WagriXw5v8%2BirNGEICzsh6zuIAeUveQk%2Ft5mVUacTx%2BkMom0%2Fc8LOAR%2FGGxmj1%2BWMEbKCcI3hPiG5A4RD9gydk0REuJjvtHzT9R%2BpuTzs2BwNOpOgsfxD4vmZ2XUmK%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW X3 2018-2022 Workshop Manuals Repair Service Manual PDF" [ref=e1283]
+                - link "watch BMW X3 2018-2022 Workshop Manuals Repair Service Manual PDF" [ref=e1285] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803655&pt=null&srt=01000b000000505ac4217cc6e1643e47ad8a696fc12bfa59aa35341e6cf0fdb17244a67f77a82fee869829ec1e73635c851422f3d866077ffae990efd004907aa972b1dacf818f167efd03dfab2077ff2a38fe748d9b3c&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1286]:
+                    - img
+              - generic [ref=e1287]:
+                - generic [ref=e1288]:
+                  - link "BMW X3 2018-2022 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1289] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803655?_skw=BMW+manual&itmmeta=01KG5PXRBD5BQG6E79EPGJQG1V&hash=item1da45ff507:g:eJAAAeSwAeBooEsM&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqLDkATjU3EkWASyDaA%2FbOV23j5nhXhLSJxH2eHAFkCQnOKEDmBm4RuycUFQQzvEdf8NJbSxIiL%2FZPdoG%2BR%2Bjas3vtZaG762UrYENVIq3A4rn5LeKhGttjw%2F4SljI91dfFV%2FhHHznKSgJfCfQJiSh4HY8WagriXw5v8%2BirNGEICzsh6zuIAeUveQk%2Ft5mVUacTx%2BkMom0%2Fc8LOAR%2FGGxmj1%2BWMEbKCcI3hPiG5A4RD9gydk0REuJjvtHzT9R%2BpuTzs2BwNOpOgsfxD4vmZ2XUmK%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW X3 2018-2022 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1290]:
+                      - text: BMW X3 2018-2022 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1291]: Opens in a new window or tab
+                  - generic [ref=e1293]: Brand New
+                - generic [ref=e1294]:
+                  - generic [ref=e1295]:
+                    - generic [ref=e1296]: $7.73
+                    - generic [ref=e1297]: Buy It Now
+                    - generic [ref=e1298]: Free International Shipping
+                    - generic [ref=e1299]: Located in United Kingdom
+                  - generic [ref=e1301]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1302]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1303]: Sponsored
+          - listitem [ref=e1304]:
+            - generic [ref=e1305]:
+              - generic [ref=e1307]:
+                - link "BMW 2 Series 2014-2020 F45 Workshop Manuals Repair Service Manual PDF" [ref=e1311] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803657?_skw=BMW+manual&itmmeta=01KG5PXRBDJSW1Q8GG5Y9QJ207&hash=item1da45ff509:g:fKUAAeSw1Ylon4nI&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FqA0foA3G1cx6qS%2FNKovmHfMOC9LzioEAYGZ02ztLunWIJI3OFP7wXqt%2F9UkDnam%2BwoJb6n8%2FuWu33RJ5TMT%2Bo7jOKXqUxd6uY5%2FYDU7ZswEBRSYVbcUcrOkVwWGANXr0BwIKDkFW6sAY9ffRsRJR1350XHdKr%2BSCDq7DAxX4PKT744%2FmPFKTZ055FQf9GO%2BlZ660%2BVHaX0KNZU4DgimX6XCtIluR3fsRcZkrWfXqwFCA%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW 2 Series 2014-2020 F45 Workshop Manuals Repair Service Manual PDF" [ref=e1312]
+                - link "watch BMW 2 Series 2014-2020 F45 Workshop Manuals Repair Service Manual PDF" [ref=e1314] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803657&pt=null&srt=01000b00000050c31df892c211fb8d505a9b4343f353f2c376a3fa850d7f844cb1277cbf00aef381dd476ba70e9ecb56a2f9466b070c2de789409f64480995a3cdfec2d8b0a5fc41c209c45320d92e020a1ac7212fd68b&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1315]:
+                    - img
+              - generic [ref=e1316]:
+                - generic [ref=e1317]:
+                  - link "BMW 2 Series 2014-2020 F45 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1318] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803657?_skw=BMW+manual&itmmeta=01KG5PXRBDJSW1Q8GG5Y9QJ207&hash=item1da45ff509:g:fKUAAeSw1Ylon4nI&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FqA0foA3G1cx6qS%2FNKovmHfMOC9LzioEAYGZ02ztLunWIJI3OFP7wXqt%2F9UkDnam%2BwoJb6n8%2FuWu33RJ5TMT%2Bo7jOKXqUxd6uY5%2FYDU7ZswEBRSYVbcUcrOkVwWGANXr0BwIKDkFW6sAY9ffRsRJR1350XHdKr%2BSCDq7DAxX4PKT744%2FmPFKTZ055FQf9GO%2BlZ660%2BVHaX0KNZU4DgimX6XCtIluR3fsRcZkrWfXqwFCA%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW 2 Series 2014-2020 F45 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1319]:
+                      - text: BMW 2 Series 2014-2020 F45 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1320]: Opens in a new window or tab
+                  - generic [ref=e1322]: Brand New
+                - generic [ref=e1323]:
+                  - generic [ref=e1324]:
+                    - generic [ref=e1325]: $7.73
+                    - generic [ref=e1326]: Buy It Now
+                    - generic [ref=e1327]: Free International Shipping
+                    - generic [ref=e1328]: Located in United Kingdom
+                  - generic [ref=e1330]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1331]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1332]: Sponsored
+          - listitem [ref=e1333]:
+            - generic [ref=e1334]:
+              - generic [ref=e1336]:
+                - link "💯ORIGINAL BMW SERVICE HISTORY BOOK COVERS 3 5 7 SERIES E36 E46 E39 E53 E38 X5" [ref=e1340] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/315807459110?_skw=BMW+manual&itmmeta=01KG5PXRBDZRNT11KFR8EB092F&hash=item4987976726:g:3-MAAOSw5Kxm~Z6Y&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqwjSitG5Zf9cmUzjV7ct75XFLJmM8g6dRzldaXg6G5f9MMNRdF%2BQiEXAw%2BBW8ebN%2FVW3512maSl24VYzzRJM49ugaVnU0WJBFTeFZDibV8lz90Fo17nUTq3jnV%2FgGrWoJA4X2wDhIRCgsguqpwaEy%2BydbrMtfvaz0AOdNY1S7dUyoQo4rxibJnUqlEOHLA1asvujxWwZ3m9INFC%2FY4G0Q5a9pkt1jwfMert%2F7qLj7FZviwUq%2BvBYUineIdbnaHfYLx2rAoTglprF%2FJSD%2BvxBAIoBDcVe0F6hQYnIswUmOXKQ%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "💯ORIGINAL BMW SERVICE HISTORY BOOK COVERS 3 5 7 SERIES E36 E46 E39 E53 E38 X5"
+                - link "watch 💯ORIGINAL BMW SERVICE HISTORY BOOK COVERS 3 5 7 SERIES E36 E46 E39 E53 E38 X5" [ref=e1342] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=315807459110&pt=null&srt=01000b0000005052ec2c54fbece3f48a740fa6d98f3139ee5534cc5c3b7e20734a7bb3b82e5ee60a2971da74407bb2b6621d10511377baa7d159c5b1faedbe056901a419a0599efc7d8a93e4d39a726cca24152bac7e20&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1343]:
+                    - img
+              - generic [ref=e1344]:
+                - generic [ref=e1345]:
+                  - link "💯ORIGINAL BMW SERVICE HISTORY BOOK COVERS 3 5 7 SERIES E36 E46 E39 E53 E38 X5 Opens in a new window or tab" [ref=e1346] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/315807459110?_skw=BMW+manual&itmmeta=01KG5PXRBDZRNT11KFR8EB092F&hash=item4987976726:g:3-MAAOSw5Kxm~Z6Y&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqwjSitG5Zf9cmUzjV7ct75XFLJmM8g6dRzldaXg6G5f9MMNRdF%2BQiEXAw%2BBW8ebN%2FVW3512maSl24VYzzRJM49ugaVnU0WJBFTeFZDibV8lz90Fo17nUTq3jnV%2FgGrWoJA4X2wDhIRCgsguqpwaEy%2BydbrMtfvaz0AOdNY1S7dUyoQo4rxibJnUqlEOHLA1asvujxWwZ3m9INFC%2FY4G0Q5a9pkt1jwfMert%2F7qLj7FZviwUq%2BvBYUineIdbnaHfYLx2rAoTglprF%2FJSD%2BvxBAIoBDcVe0F6hQYnIswUmOXKQ%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "💯ORIGINAL BMW SERVICE HISTORY BOOK COVERS 3 5 7 SERIES E36 E46 E39 E53 E38 X5 Opens in a new window or tab" [level=3] [ref=e1347]:
+                      - text: 💯ORIGINAL BMW SERVICE HISTORY BOOK COVERS 3 5 7 SERIES E36 E46 E39 E53 E38 X5
+                      - generic [ref=e1348]: Opens in a new window or tab
+                  - generic [ref=e1350]: Not cheap/fake copy. 100% genuine
+                  - generic [ref=e1352]: Brand New
+                - generic [ref=e1353]:
+                  - generic [ref=e1354]:
+                    - generic [ref=e1355]: $14.91
+                    - generic [ref=e1356]: Buy It Now
+                    - generic [ref=e1357]: +$10.98 delivery
+                    - generic [ref=e1358]: Located in United Kingdom
+                    - generic [ref=e1359]: 77 sold
+                  - generic [ref=e1361]: bran9154 99.9% positive (868)
+                - generic [ref=e1362]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1363]: Sponsored
+          - listitem [ref=e1364]:
+            - generic [ref=e1365]:
+              - generic [ref=e1367]:
+                - link "BMW X5 2013-2018 Workshop Manuals Repair Service Manual PDF" [ref=e1371] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803672?_skw=BMW+manual&itmmeta=01KG5PXRBDSRSDBYZJR3XE9C6G&hash=item1da45ff518:g:fwkAAeSw12ZooE1C&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fru47AMrIS3kMTmoC9pEfEX54yrXRcSGvwJU9ky0yOjxqg7VgUVJXHUW6RO6bCsQ8s2c6hG8AxdMD0H5B%2FRVsr0fdF5nwEnVkkG79RhSqKKa4Ae32pkn2C6G4z%2BVMJm%2FtXLLmjxdXa2dunXxTbeuxd4gw19beC7yd5XKQqgYNDCX2ToMjojrjZ5k1SWPrqsryLxFe0hEHlYCkdzOptCHXcZBhNeG1TLvGbAgIDONMBaqw%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - img "BMW X5 2013-2018 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW X5 2013-2018 Workshop Manuals Repair Service Manual PDF" [ref=e1373] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803672&pt=null&srt=01000b00000050e770e22eb9762a4277f8f92d1ab748f9a644b42fcff2a3fdff3a3cad43c444f8fdd63fb8afb12244ed8b787154f51361c0b5c75e541e7889b9dfdf26c2f6609971fc65dd96b53fe562049c70c5423e31&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1374]:
+                    - img
+              - generic [ref=e1375]:
+                - generic [ref=e1376]:
+                  - link "BMW X5 2013-2018 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1377] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803672?_skw=BMW+manual&itmmeta=01KG5PXRBDSRSDBYZJR3XE9C6G&hash=item1da45ff518:g:fwkAAeSw12ZooE1C&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fru47AMrIS3kMTmoC9pEfEX54yrXRcSGvwJU9ky0yOjxqg7VgUVJXHUW6RO6bCsQ8s2c6hG8AxdMD0H5B%2FRVsr0fdF5nwEnVkkG79RhSqKKa4Ae32pkn2C6G4z%2BVMJm%2FtXLLmjxdXa2dunXxTbeuxd4gw19beC7yd5XKQqgYNDCX2ToMjojrjZ5k1SWPrqsryLxFe0hEHlYCkdzOptCHXcZBhNeG1TLvGbAgIDONMBaqw%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - heading "BMW X5 2013-2018 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1378]:
+                      - text: BMW X5 2013-2018 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1379]: Opens in a new window or tab
+                  - generic [ref=e1381]: Brand New
+                - generic [ref=e1382]:
+                  - generic [ref=e1383]:
+                    - generic [ref=e1384]: $7.73
+                    - generic [ref=e1385]: Buy It Now
+                    - generic [ref=e1386]: Free International Shipping
+                    - generic [ref=e1387]: Located in United Kingdom
+                  - generic [ref=e1389]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1390]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1391]: Sponsored
+          - listitem [ref=e1392]:
+            - generic [ref=e1393]:
+              - generic [ref=e1395]:
+                - link "BMW X2 2017-2024 Factory Repair Manual" [ref=e1399] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/395588636171?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBDAEV16ETW1AS7DNF2&hash=item5c1aeb8e0b:g:RxMAAOSw7LxmuCGx&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqOPf%2BLqpRgmdjuCgodu1LPl5lJrUeO%2FcPYRkQzz%2FfxfP5K1aZRHMmbKuTk2cK1RPZtgK8GzMFM6HunGWYa8B3OlzyhuXyOswlJN4u8Fp%2BK4%2BmG8UZrXYCa6uOy%2BtrAYEl96SniUHDFP6lvHhCEXcINjTlYnDj3NChniM5576mJkHu0w9EcjVuKg7H%2BKBBJeKyEGVugvlCZ%2FMTX8vgT7WVTd5y%2FUV2d%2BTmXicIUmFN0gt7opxrl06aOs9pLPv%2FLVHKXIhMtAzdnDHr6tEnPd767%7Ctkp%3ABFBM9oX3toFn
+                  - img "BMW X2 2017-2024 Factory Repair Manual"
+                - link "watch BMW X2 2017-2024 Factory Repair Manual" [ref=e1401] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=395588636171&pt=null&srt=01000b0000005056f6b6c610c40e8dcff2f31fff57a079b4608d1320fd22c7c1b53907bc2ffa0ea022a74b222ba5c68ee57210f2fa53f6c3e39dd1cb9ff44ccbba32b2a7b8fd97b5de6ffdc31f1b4f70b30a364293ccb1&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1402]:
+                    - img
+              - generic [ref=e1403]:
+                - generic [ref=e1404]:
+                  - 'link "BMW X2 2017-2024 Factory Repair Manual (For: BMW) Opens in a new window or tab" [ref=e1405] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/395588636171?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBDAEV16ETW1AS7DNF2&hash=item5c1aeb8e0b:g:RxMAAOSw7LxmuCGx&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqOPf%2BLqpRgmdjuCgodu1LPl5lJrUeO%2FcPYRkQzz%2FfxfP5K1aZRHMmbKuTk2cK1RPZtgK8GzMFM6HunGWYa8B3OlzyhuXyOswlJN4u8Fp%2BK4%2BmG8UZrXYCa6uOy%2BtrAYEl96SniUHDFP6lvHhCEXcINjTlYnDj3NChniM5576mJkHu0w9EcjVuKg7H%2BKBBJeKyEGVugvlCZ%2FMTX8vgT7WVTd5y%2FUV2d%2BTmXicIUmFN0gt7opxrl06aOs9pLPv%2FLVHKXIhMtAzdnDHr6tEnPd767%7Ctkp%3ABFBM9oX3toFn
+                    - 'heading "BMW X2 2017-2024 Factory Repair Manual (For: BMW) Opens in a new window or tab" [level=3] [ref=e1406]':
+                      - text: "BMW X2 2017-2024 Factory Repair Manual (For: BMW)"
+                      - generic [ref=e1407]: Opens in a new window or tab
+                  - generic [ref=e1409]: Brand New
+                - generic [ref=e1410]:
+                  - generic [ref=e1411]:
+                    - generic [ref=e1412]: $13.49
+                    - generic [ref=e1413]: Buy It Now
+                    - generic [ref=e1414]: +$14.00 delivery
+                    - generic [ref=e1415]: Located in United States
+                  - generic [ref=e1417]: vort_8275 97.1% positive (8.6K)
+                - generic [ref=e1418]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1419]: Sponsored
+          - listitem [ref=e1420]:
+            - generic [ref=e1421]:
+              - link "BMW 1 SERIES - all years- OWNERS USER MANUAL - NEW PRINT - A4 / A5 SIZE" [ref=e1427] [cursor=pointer]:
+                - /url: https://www.ebay.com/itm/166959689418?_skw=BMW+manual&itmmeta=01KG5PXRBDD3KJ11CQZ9D0M6G9&hash=item26df92aeca:g:4Y0AAOSwCApm3JwU&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrNZJ%2BHqkRfAgooA7WpPe1vGekftzXEEwHWDcLeoVbOLoNYt8iEOhQm4w%2BQ%2FkuLKAl5Kxt%2FpBK%2FX%2FkO2eKo3U8lbM2qdh5AgEVG4ycXvNcJVExGlP4RQ5eustzZIhtPVZ%2FR8keNxNySyVMdsrJnHxRVvm7BS5wHDbB8BTQnZI5PdzhbyOOiZM9zZ0c41m22wadc%2BNPmhh2UC73VCBsfOYlAS1jVm7Kf2%2BqLGyaK3q%2B2WtzYlqAwoGdMtAmhH5MQHolNrehnLVlFDEVwDHIjJ4vjZ%2BzR2wEcYWgdq5QDw5SY0A%3D%3D%7Ctkp%3ABFBM9oX3toFn
+                - img "BMW 1 SERIES - all years- OWNERS USER MANUAL - NEW PRINT - A4 / A5 SIZE"
+              - generic [ref=e1428]:
+                - generic [ref=e1429]:
+                  - link "BMW 1 SERIES - all years- OWNERS USER MANUAL - NEW PRINT - A4 / A5 SIZE Opens in a new window or tab" [ref=e1430] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/166959689418?_skw=BMW+manual&itmmeta=01KG5PXRBDD3KJ11CQZ9D0M6G9&hash=item26df92aeca:g:4Y0AAOSwCApm3JwU&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrNZJ%2BHqkRfAgooA7WpPe1vGekftzXEEwHWDcLeoVbOLoNYt8iEOhQm4w%2BQ%2FkuLKAl5Kxt%2FpBK%2FX%2FkO2eKo3U8lbM2qdh5AgEVG4ycXvNcJVExGlP4RQ5eustzZIhtPVZ%2FR8keNxNySyVMdsrJnHxRVvm7BS5wHDbB8BTQnZI5PdzhbyOOiZM9zZ0c41m22wadc%2BNPmhh2UC73VCBsfOYlAS1jVm7Kf2%2BqLGyaK3q%2B2WtzYlqAwoGdMtAmhH5MQHolNrehnLVlFDEVwDHIjJ4vjZ%2BzR2wEcYWgdq5QDw5SY0A%3D%3D%7Ctkp%3ABFBM9oX3toFn
+                    - heading "BMW 1 SERIES - all years- OWNERS USER MANUAL - NEW PRINT - A4 / A5 SIZE Opens in a new window or tab" [level=3] [ref=e1431]:
+                      - text: BMW 1 SERIES - all years- OWNERS USER MANUAL - NEW PRINT - A4 / A5 SIZE
+                      - generic [ref=e1432]: Opens in a new window or tab
+                  - generic [ref=e1434]: Brand New
+                - generic [ref=e1435]:
+                  - generic [ref=e1436]:
+                    - generic [ref=e1437]: $24.79 to $31.74
+                    - generic [ref=e1438]: Buy It Now
+                    - generic [ref=e1439]: +$20.24 shipping estimate
+                    - generic [ref=e1440]: Located in United Kingdom
+                  - generic [ref=e1441]:
+                    - generic [ref=e1442]: Customs services and international tracking provided
+                    - generic [ref=e1443]: manual_prints 99.7% positive (8.6K)
+                - generic [ref=e1444]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1445]: Sponsored
+          - listitem [ref=e1446]:
+            - generic [ref=e1447]:
+              - generic [ref=e1449]:
+                - link "BMW 3 E90 E91 E92 E93 2006-2010 Workshop Manual Service + Wiring Diagrams ON CD" [ref=e1453] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127152863744?_skw=BMW+manual&itmmeta=01KG5PXRBD5VQSD18JRXSHEJB6&hash=item1d9ae6ba00:g:6FMAAeSwhk9o9QKN&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp9%2FAfe6I59fqoeY7CwvUQasN%2B4sqZXz5%2Bv%2BSoBylS1BNRw8kDqHicfUxcvuiZ6dThnZRu7We%2Bob3w2DzvjVbeNHg3t0pmNtTlTAprwOKE7xCWeaY--u1eDmAc2RlPh0Su%2F6gI6CTmudpUhHJX7VZSM1nqTlXVZzDMeFcIAXzKfCHJWGqs0PeC7wOrnpFWVxAd2UaDqIJS%2BWsKznxIaioWIz9cw%2FOlrvX3dtBCuXhuaEFIqPDPCue9egkhFR5o4lXROSgPH%2By6FCh6g49WPorYdARkRPHyyCzGyFBK5J0Jm4A%3D%3D%7Ctkp%3ABFBM9oX3toFn
+                  - img "BMW 3 E90 E91 E92 E93 2006-2010 Workshop Manual Service + Wiring Diagrams ON CD"
+                - link "watch BMW 3 E90 E91 E92 E93 2006-2010 Workshop Manual Service + Wiring Diagrams ON CD" [ref=e1455] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127152863744&pt=null&srt=01000b000000507a263457aab4e73650488eb820a8cd545815cc02aba04d31d0908c416ab839e6d95b02bb89f679de751e2ce50e7ea40226b3ad4591c2bf31d9445b35b52e4581f99e3794d50212478d9047a291f72d3f&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1456]:
+                    - img
+              - generic [ref=e1457]:
+                - generic [ref=e1458]:
+                  - link "BMW 3 E90 E91 E92 E93 2006-2010 Workshop Manual Service + Wiring Diagrams ON CD Opens in a new window or tab" [ref=e1459] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127152863744?_skw=BMW+manual&itmmeta=01KG5PXRBD5VQSD18JRXSHEJB6&hash=item1d9ae6ba00:g:6FMAAeSwhk9o9QKN&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp9%2FAfe6I59fqoeY7CwvUQasN%2B4sqZXz5%2Bv%2BSoBylS1BNRw8kDqHicfUxcvuiZ6dThnZRu7We%2Bob3w2DzvjVbeNHg3t0pmNtTlTAprwOKE7xCWeaY--u1eDmAc2RlPh0Su%2F6gI6CTmudpUhHJX7VZSM1nqTlXVZzDMeFcIAXzKfCHJWGqs0PeC7wOrnpFWVxAd2UaDqIJS%2BWsKznxIaioWIz9cw%2FOlrvX3dtBCuXhuaEFIqPDPCue9egkhFR5o4lXROSgPH%2By6FCh6g49WPorYdARkRPHyyCzGyFBK5J0Jm4A%3D%3D%7Ctkp%3ABFBM9oX3toFn
+                    - heading "BMW 3 E90 E91 E92 E93 2006-2010 Workshop Manual Service + Wiring Diagrams ON CD Opens in a new window or tab" [level=3] [ref=e1460]:
+                      - text: BMW 3 E90 E91 E92 E93 2006-2010 Workshop Manual Service + Wiring Diagrams ON CD
+                      - generic [ref=e1461]: Opens in a new window or tab
+                  - generic [ref=e1463]: Brand New
+                - generic [ref=e1464]:
+                  - generic [ref=e1465]:
+                    - generic [ref=e1466]: $7.57
+                    - generic [ref=e1467]: Buy It Now
+                    - generic [ref=e1468]: +$4.69 delivery
+                    - generic [ref=e1469]: Located in United Kingdom
+                    - generic [ref=e1470]: 13 watchers
+                  - generic [ref=e1472]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e1473]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1474]: Sponsored
+          - listitem [ref=e1475]:
+            - generic [ref=e1476]:
+              - generic [ref=e1478]:
+                - 'link "BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers" [ref=e1482] [cursor=pointer]':
+                  - /url: https://www.ebay.com/itm/257335558180?_skw=BMW+manual&epid=44667234&itmmeta=01KG5PXRBE407GFVDWFHQ8N9M1&hash=item3bea650024:g:Ae0AAeSwMYJpe6uG&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp99INnIbEppGX2hhVvcizWpv6G1Ni%2FP%2FFdY%2F4by0MP0aovHYYWVHPa64VBLPm%2FYuVI7jZBjr0kcgRgCbDz%2B8OFVVIiei1pTkNwD0ECsRvBLImPanc7aYNGFhrMNfCSCdby9hiaS10vLgAxM%2FTdYB72hgrfLrsmoKSTogS8rZtJxf99vK7FgKgIsQfxwvhV2cAlRGcdnuS4fpzO95APRgS%2FauKpvUBQWSQsfOHcZS61rd9RgKWllf6mevUCMowimkiTYAZymk%2BSWuTQ92bY97V6%2FFEYnGdmuwIMoanONk19rQ%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                  - 'img "BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers"'
+                - 'link "watch BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers" [ref=e1484] [cursor=pointer]':
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=257335558180&pt=null&srt=01000b000000505c508745938083653c3c7af21de147619b49a32de59244de37b59e19c136184835b1e76e66d6c3fcef7153774ac037042b98dd848ef06d3e33faeeb2efdba15a80211de44a489d559d98a5445dbfb3dc&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1485]:
+                    - img
+              - generic [ref=e1486]:
+                - generic [ref=e1487]:
+                  - 'link "New Listing BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers Opens in a new window or tab" [ref=e1488] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/257335558180?_skw=BMW+manual&epid=44667234&itmmeta=01KG5PXRBE407GFVDWFHQ8N9M1&hash=item3bea650024:g:Ae0AAeSwMYJpe6uG&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp99INnIbEppGX2hhVvcizWpv6G1Ni%2FP%2FFdY%2F4by0MP0aovHYYWVHPa64VBLPm%2FYuVI7jZBjr0kcgRgCbDz%2B8OFVVIiei1pTkNwD0ECsRvBLImPanc7aYNGFhrMNfCSCdby9hiaS10vLgAxM%2FTdYB72hgrfLrsmoKSTogS8rZtJxf99vK7FgKgIsQfxwvhV2cAlRGcdnuS4fpzO95APRgS%2FauKpvUBQWSQsfOHcZS61rd9RgKWllf6mevUCMowimkiTYAZymk%2BSWuTQ92bY97V6%2FFEYnGdmuwIMoanONk19rQ%3D%3D%7Ctkp%3ABk9SR_aF97aBZw
+                    - 'heading "New Listing BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers Opens in a new window or tab" [level=3] [ref=e1489]':
+                      - generic [ref=e1490]: New Listing
+                      - text: "BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers"
+                      - generic [ref=e1491]: Opens in a new window or tab
+                  - generic [ref=e1493]: Pre-Owned
+                  - 'link "4.5 out of 5 stars. 7 product ratings - BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers" [ref=e1496] [cursor=pointer]':
+                    - /url: https://www.ebay.com/p/44667234?iid=257335558180#UserReviews
+                    - generic [ref=e1497]:
+                      - img
+                      - img
+                      - img
+                      - img
+                      - img
+                      - generic [ref=e1498]: 4.5 out of 5 stars.
+                    - generic [ref=e1499]:
+                      - generic [ref=e1500]: 7 product ratings
+                      - generic [ref=e1501]: "- BMW 3 Series (E46) Service Manual: 1999-2005 - Bentley Publishers"
+                - generic [ref=e1502]:
+                  - generic [ref=e1503]:
+                    - generic [ref=e1504]: $50.00
+                    - generic [ref=e1505]: Buy It Now
+                    - generic [ref=e1506]: +$102.39 delivery
+                    - generic [ref=e1507]: Located in United States
+                  - generic [ref=e1509]: blueridgebookworks 100% positive (1K)
+                - generic [ref=e1510]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1511]: Sponsored
+          - listitem [ref=e1512]:
+            - generic [ref=e1513]:
+              - generic [ref=e1515]:
+                - link "BMW 6 Series E63 E64 2004-2010 Workshop Manuals Repair Service Manual PDF" [ref=e1519] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127554166616?_skw=BMW+manual&itmmeta=01KG5PXRBEVFS3DJ1XRM6JPAAZ&hash=item1db2d21f58:g:dlEAAeSwvPNooDNL&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FoK99VALqpb2VeySM1zS2u%2FA9SBHk5ovPOcnD6cTMsJHwQZwtWYSDZgd9Uqz6Swms2bqekqcl8NWHUAy9hgk0CBU7fFDPENk780uimOjr71ps41GVgcpM%2BONsz1hk98HxKhWyywaiOAcLf4vV7pyXfQGL0Gi6HwMjJTZfzIK57WtkObcL1VAfdnhXuGZuWivnR4xOy1Tl2VGiWD9QrJGrLKR64FNJqke%2FD0zsVOfhzj91M%2FBdvRk6OuWHn6gqi9gbZDgzpeOYR7qkKCviYB2aP1%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW 6 Series E63 E64 2004-2010 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW 6 Series E63 E64 2004-2010 Workshop Manuals Repair Service Manual PDF" [ref=e1521] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127554166616&pt=null&srt=01000b000000503047fb03e2fafad32ab96aad782fd896d9d49b8981ba97389d1502e7fdcc91d2996b6dbae16c01f90c55af1f10a240c19bc5e3ddedde472e721c1b0b84c799fcd649bbd7c50eb5fe76a8c783efb44642&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1522]:
+                    - img
+              - generic [ref=e1523]:
+                - generic [ref=e1524]:
+                  - link "BMW 6 Series E63 E64 2004-2010 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1525] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127554166616?_skw=BMW+manual&itmmeta=01KG5PXRBEVFS3DJ1XRM6JPAAZ&hash=item1db2d21f58:g:dlEAAeSwvPNooDNL&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FoK99VALqpb2VeySM1zS2u%2FA9SBHk5ovPOcnD6cTMsJHwQZwtWYSDZgd9Uqz6Swms2bqekqcl8NWHUAy9hgk0CBU7fFDPENk780uimOjr71ps41GVgcpM%2BONsz1hk98HxKhWyywaiOAcLf4vV7pyXfQGL0Gi6HwMjJTZfzIK57WtkObcL1VAfdnhXuGZuWivnR4xOy1Tl2VGiWD9QrJGrLKR64FNJqke%2FD0zsVOfhzj91M%2FBdvRk6OuWHn6gqi9gbZDgzpeOYR7qkKCviYB2aP1%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW 6 Series E63 E64 2004-2010 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1526]:
+                      - text: BMW 6 Series E63 E64 2004-2010 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1527]: Opens in a new window or tab
+                  - generic [ref=e1529]: Brand New
+                - generic [ref=e1530]:
+                  - generic [ref=e1531]:
+                    - generic [ref=e1532]: $7.73
+                    - generic [ref=e1533]: Buy It Now
+                    - generic [ref=e1534]: Free International Shipping
+                    - generic [ref=e1535]: Located in United Kingdom
+                  - generic [ref=e1537]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1538]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1539]: Sponsored
+          - listitem [ref=e1540]:
+            - generic [ref=e1541]:
+              - generic [ref=e1543]:
+                - link "BMW Motorrad Reproduction Rider's Manual for /6 Models 01001466222" [ref=e1547] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/405401687051?_skw=BMW+manual&itmmeta=01KG5PXRBERV873B0SDB5A8WS5&hash=item5e63d2d40b:g:pNMAAOSw5e9nUfhZ&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr423Z8zIXWJdgO5l3k53nLpKglINhjOpWzwOVDzbPq%2F7NGPx96prdoBQh9LOkRXo9g7e5FZbsZ8Q2KakOO%2BI1JkEoLp8sEEX6wJXVXnQqgWp0%2FsowshwiiqmeNvtPWjp6JqmXtJF3pofnRB6camP9PfFLPPWTFfBoEikcyr2GrZ6%2FJ174KSLvMoQj6T5iSF5f7tNZZJOz7zRPL09mI99P3GeZQMq4jJT8YuwHYt2kJKCp4fGAEkwCgEROElbCikpg%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW Motorrad Reproduction Rider's Manual for /6 Models 01001466222"
+                - link "watch BMW Motorrad Reproduction Rider's Manual for /6 Models 01001466222" [ref=e1549] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=405401687051&pt=null&srt=01000b00000050f0b810b19a125291d7f22fd67bdcc1481ff2fb213a15f10c2a0eb7589f7328a124ed3ac1a452fceeeaef8c25e9cbc2e9e0f12b6240e5d95bdc22cb4777fe4eb90aa54abed5febfc1dba758608d076ea7&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1550]:
+                    - img
+              - generic [ref=e1551]:
+                - generic [ref=e1552]:
+                  - link "BMW Motorrad Reproduction Rider's Manual for /6 Models 01001466222 Opens in a new window or tab" [ref=e1553] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/405401687051?_skw=BMW+manual&itmmeta=01KG5PXRBERV873B0SDB5A8WS5&hash=item5e63d2d40b:g:pNMAAOSw5e9nUfhZ&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr423Z8zIXWJdgO5l3k53nLpKglINhjOpWzwOVDzbPq%2F7NGPx96prdoBQh9LOkRXo9g7e5FZbsZ8Q2KakOO%2BI1JkEoLp8sEEX6wJXVXnQqgWp0%2FsowshwiiqmeNvtPWjp6JqmXtJF3pofnRB6camP9PfFLPPWTFfBoEikcyr2GrZ6%2FJ174KSLvMoQj6T5iSF5f7tNZZJOz7zRPL09mI99P3GeZQMq4jJT8YuwHYt2kJKCp4fGAEkwCgEROElbCikpg%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW Motorrad Reproduction Rider's Manual for /6 Models 01001466222 Opens in a new window or tab" [level=3] [ref=e1554]:
+                      - text: BMW Motorrad Reproduction Rider's Manual for /6 Models 01001466222
+                      - generic [ref=e1555]: Opens in a new window or tab
+                  - generic [ref=e1557]: Brand New
+                - generic [ref=e1558]:
+                  - generic [ref=e1559]:
+                    - generic [ref=e1560]: $44.95
+                    - generic [ref=e1561]: Buy It Now
+                    - generic [ref=e1562]: +$40.77 delivery
+                    - generic [ref=e1563]: Located in United States
+                  - generic [ref=e1565]: maxbmwmotorcyclesct 99.8% positive (3.4K)
+                - generic [ref=e1566]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1567]: Sponsored
+          - listitem [ref=e1568]:
+            - generic [ref=e1569]:
+              - generic [ref=e1571]:
+                - link "💯ORIGINAL BMW SERVICE BOOK 1 3 5 6 SERIES X3 X5 X6 E82 E87 E90 E92 E60 F10 F30" [ref=e1575] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/315807445682?_skw=BMW+manual&itmmeta=01KG5PXRBEVZ2Z0BPEFCWP3Y5Z&hash=item49879732b2:g:FI4AAOSwm-hm~ZxQ&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FonluxCQciFkuaJWO%2FSvoNqacUTJ9GgOT0eCIqQGSM50GQOXCrQXnSOCVh9zSSAWR6C9H--gh%2BKYp%2BqvGP5kEjOSTBAUmLqingZhhQb2sUMnAS6SZTn%2BN4ITlR5mAOKWcdux%2FxR5FrIaXnfJ%2FiCvH0qJRBEww7FihNX1cvWyz2hioy10m5zR9JuY%2FXR1NSDCxtsHfneulPCbnx6kC0hrwF4txL3MyVxMrAljoROnNT3FZPlqj6X3C76eoCPyD%2F2Oax5mcgLZ2cPJrT%2FZngJuArqXn%2FDhMxGQW9E7ZCKtd5zKg%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "💯ORIGINAL BMW SERVICE BOOK 1 3 5 6 SERIES X3 X5 X6 E82 E87 E90 E92 E60 F10 F30"
+                - link "watch 💯ORIGINAL BMW SERVICE BOOK 1 3 5 6 SERIES X3 X5 X6 E82 E87 E90 E92 E60 F10 F30" [ref=e1577] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=315807445682&pt=null&srt=01000b0000005015d0c98c3169d732adbf697e90e822d0caf44f05fc50d1a1e5d9d84104ca4cf163fcb3f26f8fc5366b6f24703d8aa359e1a3adb3976f837a5bd9b472ef66128da0c7bd6c714305191ef0b622ca13ebf2&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1578]:
+                    - img
+              - generic [ref=e1579]:
+                - generic [ref=e1580]:
+                  - link "💯ORIGINAL BMW SERVICE BOOK 1 3 5 6 SERIES X3 X5 X6 E82 E87 E90 E92 E60 F10 F30 Opens in a new window or tab" [ref=e1581] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/315807445682?_skw=BMW+manual&itmmeta=01KG5PXRBEVZ2Z0BPEFCWP3Y5Z&hash=item49879732b2:g:FI4AAOSwm-hm~ZxQ&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FonluxCQciFkuaJWO%2FSvoNqacUTJ9GgOT0eCIqQGSM50GQOXCrQXnSOCVh9zSSAWR6C9H--gh%2BKYp%2BqvGP5kEjOSTBAUmLqingZhhQb2sUMnAS6SZTn%2BN4ITlR5mAOKWcdux%2FxR5FrIaXnfJ%2FiCvH0qJRBEww7FihNX1cvWyz2hioy10m5zR9JuY%2FXR1NSDCxtsHfneulPCbnx6kC0hrwF4txL3MyVxMrAljoROnNT3FZPlqj6X3C76eoCPyD%2F2Oax5mcgLZ2cPJrT%2FZngJuArqXn%2FDhMxGQW9E7ZCKtd5zKg%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "💯ORIGINAL BMW SERVICE BOOK 1 3 5 6 SERIES X3 X5 X6 E82 E87 E90 E92 E60 F10 F30 Opens in a new window or tab" [level=3] [ref=e1582]:
+                      - text: 💯ORIGINAL BMW SERVICE BOOK 1 3 5 6 SERIES X3 X5 X6 E82 E87 E90 E92 E60 F10 F30
+                      - generic [ref=e1583]: Opens in a new window or tab
+                  - generic [ref=e1585]: Not cheap/fake copy. 100% genuine
+                  - generic [ref=e1587]: Brand New
+                - generic [ref=e1588]:
+                  - generic [ref=e1589]:
+                    - generic [ref=e1590]: $14.91
+                    - generic [ref=e1591]: Buy It Now
+                    - generic [ref=e1592]: +$10.98 delivery
+                    - generic [ref=e1593]: Located in United Kingdom
+                    - generic [ref=e1594]: 96 sold
+                  - generic [ref=e1596]: bran9154 99.9% positive (868)
+                - generic [ref=e1597]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1598]: Sponsored
+          - listitem [ref=e1599]:
+            - generic [ref=e1600]:
+              - generic [ref=e1602]:
+                - link "528i and 530i BMW auto repair MANUAL HAYNES SERVICE 1975-1980" [ref=e1606] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/257335447495?_skw=BMW+manual&itmmeta=01KG5PXRBERKQJ718CWHZ63SQ5&hash=item3bea634fc7:g:Q7IAAeSwXZFpe42w&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrFXoGMIBtWUQcqImI8ByMFEIcf0rFE%2FO5TDsqLLC7Eqiv6U1LDJ7RGPH%2B31ZK8nzTj0lYMthXYIdK%2BQvX2NVR5hOsuUYFlKLCNCpVBDGLzFOI15%2F9AW2mpPg2nHHjR6ZlQr6l0uk4GeS%2BE6uq3hBVJRZE2LVRITwuB3IoV8wYmipMD3xmUK4ETO4%2BILmDp8cF%2FnUYq7LBoP5CMRLQcQ7WcAYcSNmnlUFDwdbGaNli%2BkiN7gRmOiyXnZap11I9hx8k%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "528i and 530i BMW auto repair MANUAL HAYNES SERVICE 1975-1980"
+                - link "watch 528i and 530i BMW auto repair MANUAL HAYNES SERVICE 1975-1980" [ref=e1608] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=257335447495&pt=null&srt=01000b000000509ad0d0fe12d59132b10e57e93ed715078727e33cfb6946c9c99fa9872adad5e80237f95ea5fc0703895f1e40faf77f0296e84e36a96e4b87a3f55b0c4095b1f3f29847e207626d095df8bdf28c9494cf&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1609]:
+                    - img
+              - generic [ref=e1610]:
+                - generic [ref=e1611]:
+                  - link "New Listing 528i and 530i BMW auto repair MANUAL HAYNES SERVICE 1975-1980 Opens in a new window or tab" [ref=e1612] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/257335447495?_skw=BMW+manual&itmmeta=01KG5PXRBERKQJ718CWHZ63SQ5&hash=item3bea634fc7:g:Q7IAAeSwXZFpe42w&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrFXoGMIBtWUQcqImI8ByMFEIcf0rFE%2FO5TDsqLLC7Eqiv6U1LDJ7RGPH%2B31ZK8nzTj0lYMthXYIdK%2BQvX2NVR5hOsuUYFlKLCNCpVBDGLzFOI15%2F9AW2mpPg2nHHjR6ZlQr6l0uk4GeS%2BE6uq3hBVJRZE2LVRITwuB3IoV8wYmipMD3xmUK4ETO4%2BILmDp8cF%2FnUYq7LBoP5CMRLQcQ7WcAYcSNmnlUFDwdbGaNli%2BkiN7gRmOiyXnZap11I9hx8k%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "New Listing 528i and 530i BMW auto repair MANUAL HAYNES SERVICE 1975-1980 Opens in a new window or tab" [level=3] [ref=e1613]:
+                      - generic [ref=e1614]: New Listing
+                      - text: 528i and 530i BMW auto repair MANUAL HAYNES SERVICE 1975-1980
+                      - generic [ref=e1615]: Opens in a new window or tab
+                  - generic [ref=e1617]: Pre-Owned
+                - generic [ref=e1618]:
+                  - generic [ref=e1619]:
+                    - generic [ref=e1620]: $29.99
+                    - generic [ref=e1621]: or Best Offer
+                    - generic [ref=e1622]: +$29.56 delivery
+                    - generic [ref=e1623]: Located in United States
+                  - generic [ref=e1625]: 3dogauction 100% positive (3.2K)
+                - generic [ref=e1626]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1627]: Sponsored
+          - listitem [ref=e1628]:
+            - generic [ref=e1629]:
+              - generic [ref=e1631]:
+                - link "BMW M4 2014-2020 Workshop Manuals Repair Service Manual PDF" [ref=e1635] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803685?_skw=BMW+manual&itmmeta=01KG5PXRBEWWT4BXPHPA7N5DQ1&hash=item1da45ff525:g:-iEAAeSwFVtooDbA&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Frmy1%2B0KwK0ncXZbOTE9z%2BXgYepqDDn6NMQG4QOGFWb%2B3jtGnO9fN4Ep6dMgK4keAvGh3MBRYir9Xd1%2F%2BnOEMccj8%2BG5Uq%2FFLydou5FJBaWNm7ziihEnspbmQZcvTMrUwKJyFZZf4lGH%2F0lqwnzMu7U%2Bvr7CNasfzQajXuQ0ZMTXCaSoy3MPKB%2BtkzMGnr7qu842p%2FyWiKA%2FELduplO95C7D8QF6SSFBwrm4bDqVebyhqk8TSduR1Xirfh21Q9O1mfYzHUldcMRPOylClZdlqBi%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW M4 2014-2020 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW M4 2014-2020 Workshop Manuals Repair Service Manual PDF" [ref=e1637] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803685&pt=null&srt=01000b00000050a748c98cae7fd77a8450ad60900736dd436906ea8d0aae3e19d4747b9016bb75e6a83ecc63f5b8118df8a15f8ee0f36edce2e763b2bb94e309fce7042d371a7b5bec8e071cfc0b6ae2e4642562de046a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1638]:
+                    - img
+              - generic [ref=e1639]:
+                - generic [ref=e1640]:
+                  - link "BMW M4 2014-2020 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1641] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803685?_skw=BMW+manual&itmmeta=01KG5PXRBEWWT4BXPHPA7N5DQ1&hash=item1da45ff525:g:-iEAAeSwFVtooDbA&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Frmy1%2B0KwK0ncXZbOTE9z%2BXgYepqDDn6NMQG4QOGFWb%2B3jtGnO9fN4Ep6dMgK4keAvGh3MBRYir9Xd1%2F%2BnOEMccj8%2BG5Uq%2FFLydou5FJBaWNm7ziihEnspbmQZcvTMrUwKJyFZZf4lGH%2F0lqwnzMu7U%2Bvr7CNasfzQajXuQ0ZMTXCaSoy3MPKB%2BtkzMGnr7qu842p%2FyWiKA%2FELduplO95C7D8QF6SSFBwrm4bDqVebyhqk8TSduR1Xirfh21Q9O1mfYzHUldcMRPOylClZdlqBi%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW M4 2014-2020 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1642]:
+                      - text: BMW M4 2014-2020 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1643]: Opens in a new window or tab
+                  - generic [ref=e1645]: Brand New
+                - generic [ref=e1646]:
+                  - generic [ref=e1647]:
+                    - generic [ref=e1648]: $7.73
+                    - generic [ref=e1649]: Buy It Now
+                    - generic [ref=e1650]: Free International Shipping
+                    - generic [ref=e1651]: Located in United Kingdom
+                  - generic [ref=e1653]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1654]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1655]: Sponsored
+          - listitem [ref=e1656]:
+            - generic [ref=e1657]:
+              - generic [ref=e1659]:
+                - link "BMW C1 & C1 200 2000-2002 Workshop Manuals Repair Service Manual PDF" [ref=e1663] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127618514988?_skw=BMW+manual&itmmeta=01KG5PXRBEC5KDYM6GF9QQA34A&hash=item1db6a8002c:g:LSsAAeSwyw5pZJWu&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FpYczpVuruZ3g8kswvqXHIHaLIY2r97saSvASqijpJwsykW0zuO82dL5ODWEq25Rqk6uxH8teuNrvusx62NppiVh%2FuvHe9wYLhNIhwy%2F11qCvAPyXZILF4vxT8iuBB9K6Y0yUWgnuJ9ZqZLMMj7RFyW54gmhEETEgBjZgPbP08iL8CsEQ4pBqrFpnsYerFDbXg3jYHPmlbDnNBmYwsjiTfgEMSDYZj0C5Q9FoS3sFBFMwB4i4ui0p3axsAZ2fWZXGUIsI%2Fzg86VSY8Rtf2V67at%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW C1 & C1 200 2000-2002 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW C1 & C1 200 2000-2002 Workshop Manuals Repair Service Manual PDF" [ref=e1665] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127618514988&pt=null&srt=01000b000000505d396737dfe79e78bf9a177bdac9e1d737e05a9a707f253f376d269a9a0d31586a457f2698a10014634775ddff76b06f84b219e4ac45d2ca31abb486ac795c0817208768e5bfdfbc2e97c777c56ce2f9&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1666]:
+                    - img
+              - generic [ref=e1667]:
+                - generic [ref=e1668]:
+                  - link "BMW C1 & C1 200 2000-2002 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1669] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127618514988?_skw=BMW+manual&itmmeta=01KG5PXRBEC5KDYM6GF9QQA34A&hash=item1db6a8002c:g:LSsAAeSwyw5pZJWu&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FpYczpVuruZ3g8kswvqXHIHaLIY2r97saSvASqijpJwsykW0zuO82dL5ODWEq25Rqk6uxH8teuNrvusx62NppiVh%2FuvHe9wYLhNIhwy%2F11qCvAPyXZILF4vxT8iuBB9K6Y0yUWgnuJ9ZqZLMMj7RFyW54gmhEETEgBjZgPbP08iL8CsEQ4pBqrFpnsYerFDbXg3jYHPmlbDnNBmYwsjiTfgEMSDYZj0C5Q9FoS3sFBFMwB4i4ui0p3axsAZ2fWZXGUIsI%2Fzg86VSY8Rtf2V67at%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW C1 & C1 200 2000-2002 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1670]:
+                      - text: BMW C1 & C1 200 2000-2002 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1671]: Opens in a new window or tab
+                  - generic [ref=e1673]: Brand New
+                - generic [ref=e1674]:
+                  - generic [ref=e1675]:
+                    - generic [ref=e1676]: $7.73
+                    - generic [ref=e1677]: Buy It Now
+                    - generic [ref=e1678]: Free International Shipping
+                    - generic [ref=e1679]: Located in United Kingdom
+                  - generic [ref=e1681]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1682]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1683]: Sponsored
+          - listitem [ref=e1684]:
+            - generic [ref=e1685]:
+              - generic [ref=e1687]:
+                - link "WORKSHOP SERVICE REPAIR MANUAL BMW C600/C650 SPORT - C650 GT NEW" [ref=e1691] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/165371617205?_skw=BMW+manual&itmmeta=01KG5PXRBESYACN7NP1NHYRP7W&hash=item2680ea9fb5:g:B2EAAOSwT5tWHOYB&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fo8glLSMQoO%2B%2FTKCF0Lq7zQ615nXYm97pV%2BeNOzZwxktzxG4Jyvd1T8TqPJz2yFmCM3bGcK7oDCHUSNk0hMeMOv4h0TQYrSEVlUNcObe3XWToFZZiUDUI932Gakl%2FwEN%2B1mpvnsa4DgNBMLQA9cWGvdN1GiQVEZtVBxG9j5sTM%2Ffy4RIuM7SFu%2FBDEp6CZFUw10cvY%2FZAOBbN%2FCwdF%2FXP3X1JELgdG2Eym4mAEy149RUNPWsL0xTU1MlGUtZdzN3xeqTczoJHHgMA2VCas1k5s7izGCIQYBUL%2F5KratfZpEEA%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "WORKSHOP SERVICE REPAIR MANUAL BMW C600/C650 SPORT - C650 GT NEW"
+                - link "watch WORKSHOP SERVICE REPAIR MANUAL BMW C600/C650 SPORT - C650 GT NEW" [ref=e1693] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=165371617205&pt=null&srt=01000b000000501912174e1a0cc12bb4009070a97b4c9635a84668c57bbfb4b0c6b4171ee3ddca4a9be28a2a5c14fb14ecc53af6d746811329bb3fe11cea64c8077af743acbc0a8bf8dae34ebf6ea0c1f48983747d8507&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1694]:
+                    - img
+              - generic [ref=e1695]:
+                - generic [ref=e1696]:
+                  - link "WORKSHOP SERVICE REPAIR MANUAL BMW C600/C650 SPORT - C650 GT NEW Opens in a new window or tab" [ref=e1697] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/165371617205?_skw=BMW+manual&itmmeta=01KG5PXRBESYACN7NP1NHYRP7W&hash=item2680ea9fb5:g:B2EAAOSwT5tWHOYB&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fo8glLSMQoO%2B%2FTKCF0Lq7zQ615nXYm97pV%2BeNOzZwxktzxG4Jyvd1T8TqPJz2yFmCM3bGcK7oDCHUSNk0hMeMOv4h0TQYrSEVlUNcObe3XWToFZZiUDUI932Gakl%2FwEN%2B1mpvnsa4DgNBMLQA9cWGvdN1GiQVEZtVBxG9j5sTM%2Ffy4RIuM7SFu%2FBDEp6CZFUw10cvY%2FZAOBbN%2FCwdF%2FXP3X1JELgdG2Eym4mAEy149RUNPWsL0xTU1MlGUtZdzN3xeqTczoJHHgMA2VCas1k5s7izGCIQYBUL%2F5KratfZpEEA%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "WORKSHOP SERVICE REPAIR MANUAL BMW C600/C650 SPORT - C650 GT NEW Opens in a new window or tab" [level=3] [ref=e1698]:
+                      - text: WORKSHOP SERVICE REPAIR MANUAL BMW C600/C650 SPORT - C650 GT NEW
+                      - generic [ref=e1699]: Opens in a new window or tab
+                  - generic [ref=e1701]: Remanufactured
+                - generic [ref=e1702]:
+                  - generic [ref=e1703]:
+                    - generic [ref=e1704]: $29.90
+                    - generic [ref=e1705]: Buy It Now
+                    - generic [ref=e1706]: +$4.90 delivery
+                    - generic [ref=e1707]: Located in Italy
+                    - generic [ref=e1708]: Almost gone
+                    - generic [ref=e1709]: 37 sold
+                  - generic [ref=e1711]: rosx2021 94.1% positive (427)
+                - generic [ref=e1712]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1713]: Sponsored
+          - listitem [ref=e1714]:
+            - generic [ref=e1715]:
+              - generic [ref=e1717]:
+                - 'link "BMW E60 E61 2009-2010 M-ASK Models Owners Manual Book & Wallet 01412602158 #102" [ref=e1721] [cursor=pointer]':
+                  - /url: https://www.ebay.com/itm/188005104560?_skw=BMW+manual&itmmeta=01KG5PXRBETYC201C98399WJZW&hash=item2bc5fa3bb0:g:1hoAAeSwOv5pe0Uk&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqCZJy3KT4TEEEe6JOxejsjCMMVY3JUG0ylvNxc5pzlaLqCWRh2PF%2FmXMjothelAHF4iX7WinNKAlxkmxbdaZ9MhrW8enDODErtZjsvDQAQLb%2Fqina4hUV8f%2F8sZlEGueGRQzbJa%2FJerLrWfquz94aRt1snFv8iAfJirNi1gX2xg2MfSpfXMtCeRWrPZAeUfOatNHfm5sAMlTcFg7j3Kq5jnClYh%2Bfxk9X1vlH%2BhNFkPCzPhuXotkquih62me60hCo%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - 'img "BMW E60 E61 2009-2010 M-ASK Models Owners Manual Book & Wallet 01412602158 #102"'
+                - 'link "watch BMW E60 E61 2009-2010 M-ASK Models Owners Manual Book & Wallet 01412602158 #102" [ref=e1723] [cursor=pointer]':
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=188005104560&pt=null&srt=01000b000000504e19fc60940c9290b4ac639973c5395a1a4751b07baef58768e48f309de4c1f678bf36aaae73f17f87a3ded4d7602e08305eb2383d11f59cc812aecbefad4554b35f9cd382213cc7c6352f1321474483&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1724]:
+                    - img
+              - generic [ref=e1725]:
+                - generic [ref=e1726]:
+                  - 'link "New Listing BMW E60 E61 2009-2010 M-ASK Models Owners Manual Book & Wallet 01412602158 #102 Opens in a new window or tab" [ref=e1727] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/188005104560?_skw=BMW+manual&itmmeta=01KG5PXRBETYC201C98399WJZW&hash=item2bc5fa3bb0:g:1hoAAeSwOv5pe0Uk&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqCZJy3KT4TEEEe6JOxejsjCMMVY3JUG0ylvNxc5pzlaLqCWRh2PF%2FmXMjothelAHF4iX7WinNKAlxkmxbdaZ9MhrW8enDODErtZjsvDQAQLb%2Fqina4hUV8f%2F8sZlEGueGRQzbJa%2FJerLrWfquz94aRt1snFv8iAfJirNi1gX2xg2MfSpfXMtCeRWrPZAeUfOatNHfm5sAMlTcFg7j3Kq5jnClYh%2Bfxk9X1vlH%2BhNFkPCzPhuXotkquih62me60hCo%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - 'heading "New Listing BMW E60 E61 2009-2010 M-ASK Models Owners Manual Book & Wallet 01412602158 #102 Opens in a new window or tab" [level=3] [ref=e1728]':
+                      - generic [ref=e1729]: New Listing
+                      - text: "BMW E60 E61 2009-2010 M-ASK Models Owners Manual Book & Wallet 01412602158 #102"
+                      - generic [ref=e1730]: Opens in a new window or tab
+                  - generic [ref=e1732]: Pre-Owned
+                - generic [ref=e1733]:
+                  - generic [ref=e1734]:
+                    - generic [ref=e1735]: $41.35
+                    - generic [ref=e1736]: Buy It Now
+                    - generic [ref=e1737]: +$27.46 shipping estimate
+                    - generic [ref=e1738]: Located in United Kingdom
+                  - generic [ref=e1739]:
+                    - generic [ref=e1740]: Customs services and international tracking provided
+                    - generic [ref=e1741]: spares4bmsltd 99.9% positive (21.2K)
+                - generic [ref=e1742]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1743]: Sponsored
+          - listitem [ref=e1744]:
+            - generic [ref=e1745]:
+              - generic [ref=e1747]:
+                - link "BMW X5 E70 2006 - 2013 Workshop Manual Service Repair Guide PDF" [ref=e1751] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127610050251?_skw=BMW+manual&itmmeta=01KG5PXRBEPJF1ZW0QDAB1B8XN&hash=item1db626d6cb:g:yBgAAeSw4ZFpXq-B&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FopgJvBF4xSgF3S5Xi5s02djrkm9o%2BVpBihOlXQJhA%2FoLOCDhaidRrBMPRs1Qrs2cWbkSNTKYwNdrMQl%2BMAa0ZwZl3CjPemutn4biqBlDqpwBN1UAkiasWWpUrmubYSR2sBcNqZcX5muYAPjXS9FdFWu62Sn8aTpoItjxe%2BhikpjDkNN7Adb60WliCUZ3cYo%2BtVSR2W%2FPALjL0d769DDqS%2Bzda6azK2hZqa4n8%2BnWoiHQ%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW X5 E70 2006 - 2013 Workshop Manual Service Repair Guide PDF"
+                - link "watch BMW X5 E70 2006 - 2013 Workshop Manual Service Repair Guide PDF" [ref=e1753] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127610050251&pt=null&srt=01000b00000050d4a71c5dde78aabb0aeff49f58fd92b25601e740153a670a27ac44c3619868679c135325fd4eb17291e8ab56aa14e9432a4093993d1690a4db96b956c5f8a51fe8fb6bd6ccbd23e500dbd8cbfd5d97a5&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1754]:
+                    - img
+              - generic [ref=e1755]:
+                - generic [ref=e1756]:
+                  - link "BMW X5 E70 2006 - 2013 Workshop Manual Service Repair Guide PDF Opens in a new window or tab" [ref=e1757] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127610050251?_skw=BMW+manual&itmmeta=01KG5PXRBEPJF1ZW0QDAB1B8XN&hash=item1db626d6cb:g:yBgAAeSw4ZFpXq-B&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FopgJvBF4xSgF3S5Xi5s02djrkm9o%2BVpBihOlXQJhA%2FoLOCDhaidRrBMPRs1Qrs2cWbkSNTKYwNdrMQl%2BMAa0ZwZl3CjPemutn4biqBlDqpwBN1UAkiasWWpUrmubYSR2sBcNqZcX5muYAPjXS9FdFWu62Sn8aTpoItjxe%2BhikpjDkNN7Adb60WliCUZ3cYo%2BtVSR2W%2FPALjL0d769DDqS%2Bzda6azK2hZqa4n8%2BnWoiHQ%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW X5 E70 2006 - 2013 Workshop Manual Service Repair Guide PDF Opens in a new window or tab" [level=3] [ref=e1758]:
+                      - text: BMW X5 E70 2006 - 2013 Workshop Manual Service Repair Guide PDF
+                      - generic [ref=e1759]: Opens in a new window or tab
+                  - generic [ref=e1761]: Brand New
+                - generic [ref=e1762]:
+                  - generic [ref=e1763]:
+                    - generic [ref=e1764]: $7.32
+                    - generic [ref=e1765]: Buy It Now
+                    - generic [ref=e1766]: Free International Shipping
+                    - generic [ref=e1767]: Located in United Kingdom
+                  - generic [ref=e1769]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e1770]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1771]: Sponsored
+          - listitem [ref=e1772]:
+            - generic [ref=e1773]:
+              - generic [ref=e1775]:
+                - link "BMW 1 Series 2011-2019 Workshop Manuals Repair Service Manual PDF" [ref=e1779] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803626?_skw=BMW+manual&itmmeta=01KG5PXRBEF4GNY7VX2JE7XVRF&hash=item1da45ff4ea:g:joEAAeSwU6hon4iF&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FrCeQdnH20sxeKpoKnPCbjtDW%2Bg5DyBE5MEzqJOKlg0LrERqSMw3HIBZ7eG7Zpb1P8KLQHluaXPcj%2BPFsbJ1cTFnTKyu0OsMuRnedQFMtlVE3L60PVUXE9i5z4qcXc5jPnPKEJdMd2%2BYG4grFNZhiOremX%2BRXAcgQWFuK%2FcAsmZzBEgpvMMKovLWlALr9hWS7%2F9cSWEdFKLLfv3FxxYftQa2dXSCt2Gg4FJt9K6bkh5Lw%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW 1 Series 2011-2019 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW 1 Series 2011-2019 Workshop Manuals Repair Service Manual PDF" [ref=e1781] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803626&pt=null&srt=01000b000000507f3e9fda4f1769372bba30141d7fd0f6899b105b329d79e088886e04d293813fdf4a0d369a7ed788ec1a87e58d096a3078ced33ab63900b49129bb3bf96342442560ffee66eff39721c8a99f80c28b4e&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1782]:
+                    - img
+              - generic [ref=e1783]:
+                - generic [ref=e1784]:
+                  - link "BMW 1 Series 2011-2019 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e1785] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803626?_skw=BMW+manual&itmmeta=01KG5PXRBEF4GNY7VX2JE7XVRF&hash=item1da45ff4ea:g:joEAAeSwU6hon4iF&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FrCeQdnH20sxeKpoKnPCbjtDW%2Bg5DyBE5MEzqJOKlg0LrERqSMw3HIBZ7eG7Zpb1P8KLQHluaXPcj%2BPFsbJ1cTFnTKyu0OsMuRnedQFMtlVE3L60PVUXE9i5z4qcXc5jPnPKEJdMd2%2BYG4grFNZhiOremX%2BRXAcgQWFuK%2FcAsmZzBEgpvMMKovLWlALr9hWS7%2F9cSWEdFKLLfv3FxxYftQa2dXSCt2Gg4FJt9K6bkh5Lw%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW 1 Series 2011-2019 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e1786]:
+                      - text: BMW 1 Series 2011-2019 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e1787]: Opens in a new window or tab
+                  - generic [ref=e1789]: Brand New
+                - generic [ref=e1790]:
+                  - generic [ref=e1791]:
+                    - generic [ref=e1792]: $7.73
+                    - generic [ref=e1793]: Buy It Now
+                    - generic [ref=e1794]: Free International Shipping
+                    - generic [ref=e1795]: Located in United Kingdom
+                  - generic [ref=e1797]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e1798]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1799]: Sponsored
+          - listitem [ref=e1800]:
+            - generic [ref=e1801]:
+              - generic [ref=e1803]:
+                - link "BMW 1 Series F20 / F21 2011-2019 Workshop Manual Service Repair Guide PDF" [ref=e1807] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127609775172?_skw=BMW+manual&itmmeta=01KG5PXRBEB85K1VF9JT3C6J49&hash=item1db622a444:g:7JQAAeSwLhRpXoNU&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FoAKx4E2JXn9o7MbaowkXAxyE2dIIli8pcggnAUP7II69OVXmdfNc%2Fgk8oX7aoSAgmhCrpCx88OccmtfQP34p7o3jtnm2G04m3zT1fvgoRRCdswWP3%2FwQksvJf8QHcYoTQYxZh8qw4jCSiFtmPzg%2FEzeYAaK9S%2BEDo8ewLCiXwVr%2FGgicTtC859Nae3bRrd%2Fo7YSFuw6S4U9jXXuZ4IFUV8I1BQzQWWOii%2FbNmeJtpHHw%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW 1 Series F20 / F21 2011-2019 Workshop Manual Service Repair Guide PDF"
+                - link "watch BMW 1 Series F20 / F21 2011-2019 Workshop Manual Service Repair Guide PDF" [ref=e1809] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127609775172&pt=null&srt=01000b00000050c75aa4b38ae99cc90bc5d6402db3b928b2505c7d60db60a16cfb2b83433ee5f81457d7c59f54ff66b6429620ac36164f1c2ac1371a8853d515d9f8747d330454bbe622a6d506d89c9fa72805fb2194ff&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1810]:
+                    - img
+              - generic [ref=e1811]:
+                - generic [ref=e1812]:
+                  - link "BMW 1 Series F20 / F21 2011-2019 Workshop Manual Service Repair Guide PDF Opens in a new window or tab" [ref=e1813] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127609775172?_skw=BMW+manual&itmmeta=01KG5PXRBEB85K1VF9JT3C6J49&hash=item1db622a444:g:7JQAAeSwLhRpXoNU&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FoAKx4E2JXn9o7MbaowkXAxyE2dIIli8pcggnAUP7II69OVXmdfNc%2Fgk8oX7aoSAgmhCrpCx88OccmtfQP34p7o3jtnm2G04m3zT1fvgoRRCdswWP3%2FwQksvJf8QHcYoTQYxZh8qw4jCSiFtmPzg%2FEzeYAaK9S%2BEDo8ewLCiXwVr%2FGgicTtC859Nae3bRrd%2Fo7YSFuw6S4U9jXXuZ4IFUV8I1BQzQWWOii%2FbNmeJtpHHw%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW 1 Series F20 / F21 2011-2019 Workshop Manual Service Repair Guide PDF Opens in a new window or tab" [level=3] [ref=e1814]:
+                      - text: BMW 1 Series F20 / F21 2011-2019 Workshop Manual Service Repair Guide PDF
+                      - generic [ref=e1815]: Opens in a new window or tab
+                  - generic [ref=e1817]: Brand New
+                - generic [ref=e1818]:
+                  - generic [ref=e1819]:
+                    - generic [ref=e1820]: $7.32
+                    - generic [ref=e1821]: Buy It Now
+                    - generic [ref=e1822]: Free International Shipping
+                    - generic [ref=e1823]: Located in United Kingdom
+                  - generic [ref=e1825]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e1826]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1827]: Sponsored
+          - listitem [ref=e1828]:
+            - generic [ref=e1829]:
+              - generic [ref=e1831]:
+                - link "BMW Manual Gearbox Shift Selector Detent Pin Guide Bush 23117542726 Replacement" [ref=e1835] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/389486847719?_skw=BMW+manual&itmmeta=01KG5PXRBEKEPYFW8Z62ZVQQXM&hash=item5aaf39a6e7:g:mWsAAOSwUC1nCkG8&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FoZEHTON5SZIAqNOMyW472wRowMn%2FQ095oZbHW%2BmZ%2BR5Lh64OAH8RaW6riTfyy%2Fgs05ffoOrcQQqVOazwTHigHF4haDIOJos4JpI6011gKWR50gxlNKj%2F6lVRGmE%2FwGi0BOywd6E4UzhgPgV7wyMEnIvW2yE6iJRMXCFom2hj3AtsljniURTRSB0Bj0zBaBseO5GSMxXjidBEUm5%2Fs9H4wk0yBkP%2FeuAT9vHD1G23kcnnZi9XjjVso3cJJxl6A8u%2Bxzw5rKx8RPB5n%2FYxhbEeFs%7Ctkp%3ABFBM-IX3toFn
+                  - img "BMW Manual Gearbox Shift Selector Detent Pin Guide Bush 23117542726 Replacement"
+                - link "watch BMW Manual Gearbox Shift Selector Detent Pin Guide Bush 23117542726 Replacement" [ref=e1837] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=389486847719&pt=null&srt=01000b00000050d17444c5ee8fcc377fa673653285f90ae25900f773196d21e471207316cc41692600663b5cc273c9158c7eaa38877b12d42f5eaac02bcdda29e53d0442ebc5e0defaa72df292188e4f79e421814200a1&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1838]:
+                    - img
+              - generic [ref=e1839]:
+                - generic [ref=e1840]:
+                  - link "BMW Manual Gearbox Shift Selector Detent Pin Guide Bush 23117542726 Replacement Opens in a new window or tab" [ref=e1841] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/389486847719?_skw=BMW+manual&itmmeta=01KG5PXRBEKEPYFW8Z62ZVQQXM&hash=item5aaf39a6e7:g:mWsAAOSwUC1nCkG8&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FoZEHTON5SZIAqNOMyW472wRowMn%2FQ095oZbHW%2BmZ%2BR5Lh64OAH8RaW6riTfyy%2Fgs05ffoOrcQQqVOazwTHigHF4haDIOJos4JpI6011gKWR50gxlNKj%2F6lVRGmE%2FwGi0BOywd6E4UzhgPgV7wyMEnIvW2yE6iJRMXCFom2hj3AtsljniURTRSB0Bj0zBaBseO5GSMxXjidBEUm5%2Fs9H4wk0yBkP%2FeuAT9vHD1G23kcnnZi9XjjVso3cJJxl6A8u%2Bxzw5rKx8RPB5n%2FYxhbEeFs%7Ctkp%3ABFBM-IX3toFn
+                    - heading "BMW Manual Gearbox Shift Selector Detent Pin Guide Bush 23117542726 Replacement Opens in a new window or tab" [level=3] [ref=e1842]:
+                      - text: BMW Manual Gearbox Shift Selector Detent Pin Guide Bush 23117542726 Replacement
+                      - generic [ref=e1843]: Opens in a new window or tab
+                  - generic [ref=e1845]: Brand New
+                - generic [ref=e1846]:
+                  - generic [ref=e1847]:
+                    - generic [ref=e1848]: $27.41
+                    - generic [ref=e1849]: Buy It Now
+                    - generic [ref=e1850]: +$11.09 delivery
+                    - generic [ref=e1851]: Located in Latvia
+                  - generic [ref=e1853]: legitpartsstore 100% positive (3)
+                - generic [ref=e1854]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1855]: Sponsored
+          - listitem [ref=e1856]:
+            - generic [ref=e1857]:
+              - generic [ref=e1859]:
+                - link "BMW 7 Series 2015-2022 G11 G12 Factory Repair Manual" [ref=e1863] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/394509562707?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBEQ1BDNG6QG1ZJJKFK&hash=item5bda9a3353:g:KrcAAOSwIYJkDioq&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqimAPbPWNbwR83crzPCOlGldIFf8s6wADgwZF%2F0KS7RT37AslDNA1wt6I8b%2FQU7IWvX3E7lXY7lAU05H82OKcJ1UYtrxq90Gy90AbC%2B6ULjYED0PjyuwZTwrHqvwU4dBaJxnHHRjD180zSex7Pp%2BfmrczSGAj%2BJVauWtymQMZW4OopEGAmfKz5un0CYX1rYYIOKi0kxZpZJ30LdIdfdfg1%2Fb2QL0EJB6nngweFgBfl3tsNvN8T715JQujz%2FRg2sCcC9yChVTM0PkJLLfDN89oT%7Ctkp%3ABFBM-IX3toFn
+                  - img "BMW 7 Series 2015-2022 G11 G12 Factory Repair Manual"
+                - link "watch BMW 7 Series 2015-2022 G11 G12 Factory Repair Manual" [ref=e1865] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=394509562707&pt=null&srt=01000b00000050f60ac9bd83aa07adab6182d3598618d3bdcf0ec0337bf56fb5d6c7f81eae6faf6a682e5b523753e107c056a8eb9a57d21221041c40802d7f21b5111fed1a4bc9f52389094b42f47201b61afa929ce1e6&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1866]:
+                    - img
+              - generic [ref=e1867]:
+                - generic [ref=e1868]:
+                  - 'link "BMW 7 Series 2015-2022 G11 G12 Factory Repair Manual (For: BMW) Opens in a new window or tab" [ref=e1869] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/394509562707?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBEQ1BDNG6QG1ZJJKFK&hash=item5bda9a3353:g:KrcAAOSwIYJkDioq&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqimAPbPWNbwR83crzPCOlGldIFf8s6wADgwZF%2F0KS7RT37AslDNA1wt6I8b%2FQU7IWvX3E7lXY7lAU05H82OKcJ1UYtrxq90Gy90AbC%2B6ULjYED0PjyuwZTwrHqvwU4dBaJxnHHRjD180zSex7Pp%2BfmrczSGAj%2BJVauWtymQMZW4OopEGAmfKz5un0CYX1rYYIOKi0kxZpZJ30LdIdfdfg1%2Fb2QL0EJB6nngweFgBfl3tsNvN8T715JQujz%2FRg2sCcC9yChVTM0PkJLLfDN89oT%7Ctkp%3ABFBM-IX3toFn
+                    - 'heading "BMW 7 Series 2015-2022 G11 G12 Factory Repair Manual (For: BMW) Opens in a new window or tab" [level=3] [ref=e1870]':
+                      - text: "BMW 7 Series 2015-2022 G11 G12 Factory Repair Manual (For: BMW)"
+                      - generic [ref=e1871]: Opens in a new window or tab
+                  - generic [ref=e1873]: Brand New
+                - generic [ref=e1874]:
+                  - generic [ref=e1875]:
+                    - generic [ref=e1876]: $13.49
+                    - generic [ref=e1877]: Buy It Now
+                    - generic [ref=e1878]: +$14.00 delivery
+                    - generic [ref=e1879]: Located in United States
+                    - generic [ref=e1880]: Almost gone
+                    - generic [ref=e1881]: 27 sold
+                  - generic [ref=e1883]: vort_8275 97.1% positive (8.6K)
+                - generic [ref=e1884]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1885]: Sponsored
+          - listitem [ref=e1886]:
+            - generic [ref=e1887]:
+              - generic [ref=e1889]:
+                - link "BMW E90 E91 E92 E93 2006-2011 Shop Repair Manual + Wiring USB" [ref=e1893] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/393424805465?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBEVKKHDKFYCPGP5XSQ&hash=item5b99f21e59:g:7CQAAOSw1bpg4Rgt&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FrpoY1HAlAATJx432TYOzcFcMzspaQCXiCY%2BpKc5R%2BGPhxhjKjd2heB53GMWzwNgoyH4%2FgdLAYkyJ3W5LxkE6KLWPb82prwi0FrOBddcYVYjXmTcIqWd1tkaC90Yvw80fa4%2BIq6dmpm79CROpwdAIdMPr%2BJmZGVUYYaWwvtWxvvdzVSwijQ3gSHqWuWdN7SclIW9Xkkm8uNpoqDg%2FIY0gTYJaVUCMDCrV7lFLJuReZ97Y0YKhLBksO95BrbCKHQIw6T2z3CBBTxS2JQMY1ytFCG%7Ctkp%3ABFBM-IX3toFn
+                  - img "BMW E90 E91 E92 E93 2006-2011 Shop Repair Manual + Wiring USB"
+                - link "watch BMW E90 E91 E92 E93 2006-2011 Shop Repair Manual + Wiring USB" [ref=e1895] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=393424805465&pt=null&srt=01000b0000005087de3ec22414b6e394b946601e9af8fcf097fb5e2e4c6c39221d823dce39005bef4050490c0753b7bd02d4e945c5468715f54492b9780f94a216de6ee57f22594eb471d69e75a00967544d61d7f9c006&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1896]:
+                    - img
+              - generic [ref=e1897]:
+                - generic [ref=e1898]:
+                  - 'link "BMW E90 E91 E92 E93 2006-2011 Shop Repair Manual + Wiring USB (For: BMW) Opens in a new window or tab" [ref=e1899] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/393424805465?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBEVKKHDKFYCPGP5XSQ&hash=item5b99f21e59:g:7CQAAOSw1bpg4Rgt&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FrpoY1HAlAATJx432TYOzcFcMzspaQCXiCY%2BpKc5R%2BGPhxhjKjd2heB53GMWzwNgoyH4%2FgdLAYkyJ3W5LxkE6KLWPb82prwi0FrOBddcYVYjXmTcIqWd1tkaC90Yvw80fa4%2BIq6dmpm79CROpwdAIdMPr%2BJmZGVUYYaWwvtWxvvdzVSwijQ3gSHqWuWdN7SclIW9Xkkm8uNpoqDg%2FIY0gTYJaVUCMDCrV7lFLJuReZ97Y0YKhLBksO95BrbCKHQIw6T2z3CBBTxS2JQMY1ytFCG%7Ctkp%3ABFBM-IX3toFn
+                    - 'heading "BMW E90 E91 E92 E93 2006-2011 Shop Repair Manual + Wiring USB (For: BMW) Opens in a new window or tab" [level=3] [ref=e1900]':
+                      - text: "BMW E90 E91 E92 E93 2006-2011 Shop Repair Manual + Wiring USB (For: BMW)"
+                      - generic [ref=e1901]: Opens in a new window or tab
+                  - generic [ref=e1903]: Brand New
+                - generic [ref=e1904]:
+                  - generic [ref=e1905]:
+                    - generic [ref=e1906]: $16.49
+                    - generic [ref=e1907]: Buy It Now
+                    - generic [ref=e1908]: +$14.00 delivery
+                    - generic [ref=e1909]: Located in United States
+                    - generic [ref=e1910]: Almost gone
+                    - generic [ref=e1911]: 121 sold
+                  - generic [ref=e1913]: vort_8275 97.1% positive (8.6K)
+                - generic [ref=e1914]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e1915]: Sponsored
+          - listitem [ref=e1916]:
+            - generic [ref=e1917]:
+              - generic [ref=e1919]:
+                - link "New Genuine BMW Owner's Manual F70 fr 01405B55336" [ref=e1923] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/147078392986?_skw=BMW+manual&itmmeta=01KG5PXRBERCFR0SZF5J6QNNWR&hash=item223e8e2c9a:g:bzMAAeSwR2lpXhor&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqR5m%2BfNzECOqhpDKCWAMAo%2BFBedcGGYIWS8YyPyJ3MrpWwyKryWgnsHFaNyBN9GH2Z4DzrUrPyYBxL3fyDKp8Zi3O850ylRVfr0CwBXSxUE%2FDxE93us29v2fW7bzXCuP9shbjqc6Z3jxg%2BH2XUsfpLEvSX7fCnbQJglWPjwkiBd3Ubt7IdhwmYoXpBHPBvwvnLGMyWvbGxLBDGMalhfvYHTLcgX19fHL8XopElFOvomyRJXjRqU2E%2FuAFx5GcDRA5wNF2a7KD0sGyC8iouaY0JuhuzsuQtBNHhH69gCnh9Ng%3D%3D%7Ctkp%3ABFBM-IX3toFn
+                  - img "New Genuine BMW Owner's Manual F70 fr 01405B55336"
+                - link "watch Neu Original BMW Owner's Manual F70 fr 01405B55336" [ref=e1925] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=147078392986&pt=null&srt=01000b00000050b1052a507ff80f8d3360b2c8b0bc6631c426c7fed11e7cc2402038b5a86d95282b5f5b19bd01cc0beac0830c848545596638640b84bf4cc6c2e214d2262b6e8b15cec27a9cf896d77f15eac555cfebe5&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1926]:
+                    - img
+              - generic [ref=e1927]:
+                - generic [ref=e1928]:
+                  - link "New Genuine BMW Owner's Manual F70 fr 01405B55336 Opens in a new window or tab" [ref=e1929] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/147078392986?_skw=BMW+manual&itmmeta=01KG5PXRBERCFR0SZF5J6QNNWR&hash=item223e8e2c9a:g:bzMAAeSwR2lpXhor&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqR5m%2BfNzECOqhpDKCWAMAo%2BFBedcGGYIWS8YyPyJ3MrpWwyKryWgnsHFaNyBN9GH2Z4DzrUrPyYBxL3fyDKp8Zi3O850ylRVfr0CwBXSxUE%2FDxE93us29v2fW7bzXCuP9shbjqc6Z3jxg%2BH2XUsfpLEvSX7fCnbQJglWPjwkiBd3Ubt7IdhwmYoXpBHPBvwvnLGMyWvbGxLBDGMalhfvYHTLcgX19fHL8XopElFOvomyRJXjRqU2E%2FuAFx5GcDRA5wNF2a7KD0sGyC8iouaY0JuhuzsuQtBNHhH69gCnh9Ng%3D%3D%7Ctkp%3ABFBM-IX3toFn
+                    - heading "New Genuine BMW Owner's Manual F70 fr 01405B55336 Opens in a new window or tab" [level=3] [ref=e1930]:
+                      - text: New Genuine BMW Owner's Manual F70 fr 01405B55336
+                      - generic [ref=e1931]: Opens in a new window or tab
+                  - generic [ref=e1933]: Brand New
+                - generic [ref=e1934]:
+                  - generic [ref=e1935]:
+                    - generic [ref=e1936]: $68.65
+                    - generic [ref=e1937]: Buy It Now
+                    - generic [ref=e1938]: +$14.34 delivery
+                    - generic [ref=e1939]: Located in Lithuania
+                  - generic [ref=e1941]: teileego 99% positive (4K)
+                - generic [ref=e1942]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored Sponsored" [level=6]:
+                          - generic [ref=e1943]: Sponsored
+          - listitem [ref=e1944]:
+            - generic [ref=e1945]:
+              - generic [ref=e1947]:
+                - link "BMW R1200GS/GSA R1200ST R1200R R1200RT SOHC Haynes Workshop manual" [ref=e1951] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/133155500153?_skw=BMW+manual&itmmeta=01KG5PXRBEWMMH6J29ATX010YH&hash=item1f00afb079:g:bE8AAOSwNj5dY8Q3&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr74bS2B%2BHOzjdEgm%2BrbWdaLkzSuXfWU61oWyHMlv819o9%2FHk8OzEzvg3ZwPWrelZ4rDC8fC0dmPXQA%2FV22aHQj6RcS%2FjChaWcVK6VuNsvcqxiz1o5NHgeaAxvbwM94HBXBVtp7Xga%2BO3VFlHdKwplZYgMeSG8V2jXnt7nDL58Q8cSkgHF7sZllVxnN30NhAmT8rrp9Yku1Xv5%2FwsXmUOvCJWSu2epCCViXNY8%2Fq285D42ROM%2BCRVy42cyarZkLnpo%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW R1200GS/GSA R1200ST R1200R R1200RT SOHC Haynes Workshop manual"
+                - link "watch BMW R1200GS/GSA R1200ST R1200R R1200RT SOHC Haynes Workshop manual" [ref=e1953] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=133155500153&pt=null&srt=01000b00000050572c23abf538dfa608d91a0fddb86c2aed191dfa4bcff62d2f68565d89382552a6fcee23034c5eb38eda9fa115541b5dbfb2213273a261e5a0ed632e916eb72c973d5bc548db17224408cb0924f52969&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1954]:
+                    - img
+              - generic [ref=e1955]:
+                - generic [ref=e1956]:
+                  - link "BMW R1200GS/GSA R1200ST R1200R R1200RT SOHC Haynes Workshop manual Opens in a new window or tab" [ref=e1957] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/133155500153?_skw=BMW+manual&itmmeta=01KG5PXRBEWMMH6J29ATX010YH&hash=item1f00afb079:g:bE8AAOSwNj5dY8Q3&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr74bS2B%2BHOzjdEgm%2BrbWdaLkzSuXfWU61oWyHMlv819o9%2FHk8OzEzvg3ZwPWrelZ4rDC8fC0dmPXQA%2FV22aHQj6RcS%2FjChaWcVK6VuNsvcqxiz1o5NHgeaAxvbwM94HBXBVtp7Xga%2BO3VFlHdKwplZYgMeSG8V2jXnt7nDL58Q8cSkgHF7sZllVxnN30NhAmT8rrp9Yku1Xv5%2FwsXmUOvCJWSu2epCCViXNY8%2Fq285D42ROM%2BCRVy42cyarZkLnpo%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW R1200GS/GSA R1200ST R1200R R1200RT SOHC Haynes Workshop manual Opens in a new window or tab" [level=3] [ref=e1958]:
+                      - text: BMW R1200GS/GSA R1200ST R1200R R1200RT SOHC Haynes Workshop manual
+                      - generic [ref=e1959]: Opens in a new window or tab
+                  - generic [ref=e1961]: Brand New
+                - generic [ref=e1962]:
+                  - generic [ref=e1963]:
+                    - generic [ref=e1964]: $41.41
+                    - generic [ref=e1965]: Buy It Now
+                    - generic [ref=e1966]: +$27.46 shipping estimate
+                    - generic [ref=e1967]: Located in United Kingdom
+                    - generic [ref=e1968]: Almost gone
+                    - generic [ref=e1969]: 62 sold
+                  - generic [ref=e1970]:
+                    - generic [ref=e1971]: Customs services and international tracking provided
+                    - generic [ref=e1972]: motorworksbmw 100% positive (23.8K)
+                - generic [ref=e1973]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e1974]: Sponsored
+          - listitem [ref=e1975]:
+            - generic [ref=e1976]:
+              - generic [ref=e1978]:
+                - link "BMW E46 Rear Differential Final Drive Manual 5 Speed 3.15 OEM 99-06 323 325 328" [ref=e1982] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/267546940627?_skw=BMW+manual&itmmeta=01KG5PXRBE631CP5DF8FQ40GWP&hash=item3e4b0a54d3:g:mfkAAeSwKBdpXXKv&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fq0vPvqaGIYdplu0CNFx5nJb3JjohFWEAlVHC18KM5cbfcu0kX2T4XX86oUXwllJ69PtY%2B4%2FFKBkoKbHtMe%2BnK6Jpo9Ds2hUFroRcgCsDbOL9hfJlyVMQ5IxMAr116wtKNn%2Ft069SBLqzP%2FJk1PP4IHWUU4iHvj5kuqLHhYDlPX6M1uXOW8uneB3byrViJpDiXrIs2vSe0OopoVPUk5NdR6TQ8zu9AjQEV%2FHAQJgrDDPJKrhUu96T7oRv9CwrvbGN8Utp77z3rLjSNofl3%2FGAMWWWO3h%2FBkfaa7ZMMeJbey9g%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW E46 Rear Differential Final Drive Manual 5 Speed 3.15 OEM 99-06 323 325 328"
+                - link "watch BMW E46 Rear Differential Final Drive Manual 5 Speed 3.15 OEM 99-06 323 325 328" [ref=e1984] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=267546940627&pt=null&srt=01000b00000050ea1676825f05bcfc0f3ce35f1a9adb6b158c29ac12b838316c61ef55277ffff122ea3515849f00aaed3beb52acafbc2bbf5f7cab5735c71e8b390cc7bcfbf53c7815b85432310436eab4949114c2faec&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e1985]:
+                    - img
+              - generic [ref=e1986]:
+                - generic [ref=e1987]:
+                  - link "BMW E46 Rear Differential Final Drive Manual 5 Speed 3.15 OEM 99-06 323 325 328 Opens in a new window or tab" [ref=e1988] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/267546940627?_skw=BMW+manual&itmmeta=01KG5PXRBE631CP5DF8FQ40GWP&hash=item3e4b0a54d3:g:mfkAAeSwKBdpXXKv&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fq0vPvqaGIYdplu0CNFx5nJb3JjohFWEAlVHC18KM5cbfcu0kX2T4XX86oUXwllJ69PtY%2B4%2FFKBkoKbHtMe%2BnK6Jpo9Ds2hUFroRcgCsDbOL9hfJlyVMQ5IxMAr116wtKNn%2Ft069SBLqzP%2FJk1PP4IHWUU4iHvj5kuqLHhYDlPX6M1uXOW8uneB3byrViJpDiXrIs2vSe0OopoVPUk5NdR6TQ8zu9AjQEV%2FHAQJgrDDPJKrhUu96T7oRv9CwrvbGN8Utp77z3rLjSNofl3%2FGAMWWWO3h%2FBkfaa7ZMMeJbey9g%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW E46 Rear Differential Final Drive Manual 5 Speed 3.15 OEM 99-06 323 325 328 Opens in a new window or tab" [level=3] [ref=e1989]:
+                      - text: BMW E46 Rear Differential Final Drive Manual 5 Speed 3.15 OEM 99-06 323 325 328
+                      - generic [ref=e1990]: Opens in a new window or tab
+                  - generic [ref=e1992]: Pre-Owned
+                - generic [ref=e1993]:
+                  - generic [ref=e1994]:
+                    - generic [ref=e1995]: $279.99
+                    - generic [ref=e1996]: Buy It Now
+                    - generic [ref=e1997]: +$2,116.02 delivery
+                    - generic [ref=e1998]: Located in United States
+                  - generic [ref=e2000]: nic32882 100% positive (9.1K)
+                - generic [ref=e2001]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2002]: Sponsored
+          - listitem [ref=e2003]:
+            - generic [ref=e2004]:
+              - generic [ref=e2006]:
+                - link "BMW E60 Manual Folding Mirrors With Memory M6 Style" [ref=e2010] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/287086135378?_skw=BMW+manual&itmmeta=01KG5PXRBE6D9RVCR5AK82AYQ4&hash=item42d7aac852:g:-lkAAeSwkfhpbh73&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpwoYkMFhfF9rZ7s52KzmIxfmNCV3VG%2BdRCANodneNx6mhtpXt3IW8wAAYCeedeHxssWdML%2FUC%2B2RDYjcPLhKUvNEmRFxxcg9hHpqmNC1ROOSx%2FLYxMqAybtZMI3RkD%2FTgy%2FRi8lIUc1ey3JiWo2WsJIlo2MesEdNzoHigAaL0LzctIWGybco1j2Qg4dpuo8ESnwUd%2FJwObK992foCXUhu0D20BTvdg5Q8TwBs5FGYFn8izxXsyY929u83EjwVAEJA%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW E60 Manual Folding Mirrors With Memory M6 Style"
+                - link "watch BMW E60 Manual Folding Mirrors With Memory M6 Style" [ref=e2012] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=287086135378&pt=null&srt=01000b00000050f2af7d2e82767d9fab7cf9025cd9292917bd8efaaf87dce5bc8493d2fce1e741f1087a4cd98375e1be5228cd4d4a42327ef3ede471e43df1543be3a92c650a92634902f0c6660cb694e4b6aaa2d2ef00&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2013]:
+                    - img
+              - generic [ref=e2014]:
+                - generic [ref=e2015]:
+                  - link "BMW E60 Manual Folding Mirrors With Memory M6 Style Opens in a new window or tab" [ref=e2016] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287086135378?_skw=BMW+manual&itmmeta=01KG5PXRBE6D9RVCR5AK82AYQ4&hash=item42d7aac852:g:-lkAAeSwkfhpbh73&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpwoYkMFhfF9rZ7s52KzmIxfmNCV3VG%2BdRCANodneNx6mhtpXt3IW8wAAYCeedeHxssWdML%2FUC%2B2RDYjcPLhKUvNEmRFxxcg9hHpqmNC1ROOSx%2FLYxMqAybtZMI3RkD%2FTgy%2FRi8lIUc1ey3JiWo2WsJIlo2MesEdNzoHigAaL0LzctIWGybco1j2Qg4dpuo8ESnwUd%2FJwObK992foCXUhu0D20BTvdg5Q8TwBs5FGYFn8izxXsyY929u83EjwVAEJA%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW E60 Manual Folding Mirrors With Memory M6 Style Opens in a new window or tab" [level=3] [ref=e2017]:
+                      - text: BMW E60 Manual Folding Mirrors With Memory M6 Style
+                      - generic [ref=e2018]: Opens in a new window or tab
+                  - generic [ref=e2020]: Brand New
+                - generic [ref=e2021]:
+                  - generic [ref=e2022]:
+                    - generic [ref=e2023]: $310.00
+                    - generic [ref=e2024]: Buy It Now
+                    - generic [ref=e2025]: +$50.00 delivery
+                    - generic [ref=e2026]: Located in Taiwan
+                    - generic [ref=e2027]: Last one
+                    - generic [ref=e2028]: 1 watchers
+                  - generic [ref=e2030]: mitshop1998 100% positive (1.9K)
+                - generic [ref=e2031]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2032]: Sponsored
+          - listitem [ref=e2033]:
+            - generic [ref=e2034]:
+              - generic [ref=e2036]:
+                - link "BMW 7 Series 2015-2022 Workshop Manuals Repair Service Manual PDF" [ref=e2040] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803668?_skw=BMW+manual&itmmeta=01KG5PXRBEP6H71QFZX5CS8SXQ&hash=item1da45ff514:g:~F4AAeSwsDtooDPU&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fr7XyG4dN4--QExq0KvP42cXBTXbKh1vnRUO%2BA%2FltiugHGZ7XS07RdtGKzhoGTnx1jEEwJkbDdg%2FNIaSgx4vUCQO%2FmRdNg1r3wDcVH5j176OV99Nr0pj7onbi9sFwMisWN2VWONeJIcThDvxCvCPbi3c%2BESl9496UwYDsciOh4Hx9vSMnh679Eq%2BpTI8Hny88L3XPWvD8NZ4evIZJv0yKvVwt7zJ1btQ49VrEPxEcVw0Q%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW 7 Series 2015-2022 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW 7 Series 2015-2022 Workshop Manuals Repair Service Manual PDF" [ref=e2042] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803668&pt=null&srt=01000b00000050f3ea340b1c22242c28e185b0a97e95bc2ce1a4d762acbf9d5b91e11181c730695dc651f8ca8da93cd11215119c37e5f7bc30b903dacabb66defc279ee4fc50cc987440b858b6c48878dff96bdfcf4fbc&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2043]:
+                    - img
+              - generic [ref=e2044]:
+                - generic [ref=e2045]:
+                  - link "BMW 7 Series 2015-2022 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e2046] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803668?_skw=BMW+manual&itmmeta=01KG5PXRBEP6H71QFZX5CS8SXQ&hash=item1da45ff514:g:~F4AAeSwsDtooDPU&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fr7XyG4dN4--QExq0KvP42cXBTXbKh1vnRUO%2BA%2FltiugHGZ7XS07RdtGKzhoGTnx1jEEwJkbDdg%2FNIaSgx4vUCQO%2FmRdNg1r3wDcVH5j176OV99Nr0pj7onbi9sFwMisWN2VWONeJIcThDvxCvCPbi3c%2BESl9496UwYDsciOh4Hx9vSMnh679Eq%2BpTI8Hny88L3XPWvD8NZ4evIZJv0yKvVwt7zJ1btQ49VrEPxEcVw0Q%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW 7 Series 2015-2022 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e2047]:
+                      - text: BMW 7 Series 2015-2022 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e2048]: Opens in a new window or tab
+                  - generic [ref=e2050]: Brand New
+                - generic [ref=e2051]:
+                  - generic [ref=e2052]:
+                    - generic [ref=e2053]: $7.73
+                    - generic [ref=e2054]: Buy It Now
+                    - generic [ref=e2055]: Free International Shipping
+                    - generic [ref=e2056]: Located in United Kingdom
+                  - generic [ref=e2058]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e2059]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2060]: Sponsored
+          - listitem [ref=e2061]:
+            - generic [ref=e2062]:
+              - generic [ref=e2064]:
+                - link "BMW 3 Series E21 1975-1983 Workshop Manual Service Guide + Wiring Diagrams PDF" [ref=e2068] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127609861423?_skw=BMW+manual&itmmeta=01KG5PXRBE6Z3PR2ZE6Q1TKGFG&hash=item1db623f52f:g:UOwAAeSwONBpXo0V&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fr0%2FCdbpL8zJe7H8tBcHmnpWZX8CpNoNv7JS5MykhVfZO25JPihDbnRNznJo7zv%2FFeg4MlnHpW2xG9%2FDeJm3R6S0%2B%2FWBrK4jNwJ3xjCT0pDovt6ibjlLjRLbS23HoaYQV1%2BUPvJYy11tLIrySQAA5PWWENZKpOVJ%2BACwsAgxW%2FR7yHBM%2Fnzd7HB2sXxqRXlXgrUicyJR9Pkew6umVJx6S1%2F1tTq9jEnD1xGx5VgibpKcQ%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW 3 Series E21 1975-1983 Workshop Manual Service Guide + Wiring Diagrams PDF"
+                - link "watch BMW 3 Series E21 1975-1983 Workshop Manual Service Guide + Wiring Diagrams PDF" [ref=e2070] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127609861423&pt=null&srt=01000b00000050e780d1049c501f59a4ecfc8155e5550c11c529039a7bfc6991b8f7a868881db672d282a528d72171556b1a8c5d18bef177e40b1aeba491bb2842c120165d67c6a609319cc9e6f28c09a0c29aaacfafb6&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2071]:
+                    - img
+              - generic [ref=e2072]:
+                - generic [ref=e2073]:
+                  - link "BMW 3 Series E21 1975-1983 Workshop Manual Service Guide + Wiring Diagrams PDF Opens in a new window or tab" [ref=e2074] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127609861423?_skw=BMW+manual&itmmeta=01KG5PXRBE6Z3PR2ZE6Q1TKGFG&hash=item1db623f52f:g:UOwAAeSwONBpXo0V&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fr0%2FCdbpL8zJe7H8tBcHmnpWZX8CpNoNv7JS5MykhVfZO25JPihDbnRNznJo7zv%2FFeg4MlnHpW2xG9%2FDeJm3R6S0%2B%2FWBrK4jNwJ3xjCT0pDovt6ibjlLjRLbS23HoaYQV1%2BUPvJYy11tLIrySQAA5PWWENZKpOVJ%2BACwsAgxW%2FR7yHBM%2Fnzd7HB2sXxqRXlXgrUicyJR9Pkew6umVJx6S1%2F1tTq9jEnD1xGx5VgibpKcQ%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW 3 Series E21 1975-1983 Workshop Manual Service Guide + Wiring Diagrams PDF Opens in a new window or tab" [level=3] [ref=e2075]:
+                      - text: BMW 3 Series E21 1975-1983 Workshop Manual Service Guide + Wiring Diagrams PDF
+                      - generic [ref=e2076]: Opens in a new window or tab
+                  - generic [ref=e2078]: Brand New
+                - generic [ref=e2079]:
+                  - generic [ref=e2080]:
+                    - generic [ref=e2081]: $7.32
+                    - generic [ref=e2082]: Buy It Now
+                    - generic [ref=e2083]: Free International Shipping
+                    - generic [ref=e2084]: Located in United Kingdom
+                  - generic [ref=e2086]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e2087]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2088]: Sponsored
+          - listitem [ref=e2089]:
+            - generic [ref=e2090]:
+              - generic [ref=e2092]:
+                - link "BMW Owners Manual Handbook Documents Paperwork Service Record WALLET ONLY" [ref=e2096] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/297892191389?_skw=BMW+manual&itmmeta=01KG5PXRBF94A1YGM49BPN12FF&hash=item455bc21c9d:g:DW4AAOSwznZoCSap&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp4Hijfd45bdzDkJfOmTjdon1SYMsFTrpmOyqrUlnNilqKQBO5alPLEqh8vTD%2FXH0O1gDfIiubwI3YTgJ%2Fcm0A1r%2Fbe0r%2B05lcDfRzpFWGlLT9iXaYXIyZA6nWZflZtBeE5387e9YpSArb4NbO8m8zXp633CDd7Oi4L9nFBOhA2L8Wf7BdQpp9ZaJz66aVxmO1YD1V8a6STPkgBa1qxsPTzVVGgI8To7MvJsjhXfZ4K6dut2WV8WKL1Yw%2BGVTMikc27uptU5t3jgmN6UtY2EANjXON2OOCob91RtL%2FkUsx9wg%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                  - img "BMW Owners Manual Handbook Documents Paperwork Service Record WALLET ONLY"
+                - link "watch BMW Owners Manual Handbook Documents Paperwork Service Record WALLET ONLY" [ref=e2098] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=297892191389&pt=null&srt=01000b00000050fd8eecea0a8e71a6cd94cd084a34f21870bf32ff539ff898974ea89cf3b0f992063f16e9221d2edde57e27a1077069ab2236132948a683c0b977a11d92b0cd4cd8c749c92807867e07f50ce8f6a93a17&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2099]:
+                    - img
+              - generic [ref=e2100]:
+                - generic [ref=e2101]:
+                  - link "BMW Owners Manual Handbook Documents Paperwork Service Record WALLET ONLY Opens in a new window or tab" [ref=e2102] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/297892191389?_skw=BMW+manual&itmmeta=01KG5PXRBF94A1YGM49BPN12FF&hash=item455bc21c9d:g:DW4AAOSwznZoCSap&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp4Hijfd45bdzDkJfOmTjdon1SYMsFTrpmOyqrUlnNilqKQBO5alPLEqh8vTD%2FXH0O1gDfIiubwI3YTgJ%2Fcm0A1r%2Fbe0r%2B05lcDfRzpFWGlLT9iXaYXIyZA6nWZflZtBeE5387e9YpSArb4NbO8m8zXp633CDd7Oi4L9nFBOhA2L8Wf7BdQpp9ZaJz66aVxmO1YD1V8a6STPkgBa1qxsPTzVVGgI8To7MvJsjhXfZ4K6dut2WV8WKL1Yw%2BGVTMikc27uptU5t3jgmN6UtY2EANjXON2OOCob91RtL%2FkUsx9wg%3D%3D%7Ctkp%3ABk9SR_iF97aBZw
+                    - heading "BMW Owners Manual Handbook Documents Paperwork Service Record WALLET ONLY Opens in a new window or tab" [level=3] [ref=e2103]:
+                      - text: BMW Owners Manual Handbook Documents Paperwork Service Record WALLET ONLY
+                      - generic [ref=e2104]: Opens in a new window or tab
+                  - generic [ref=e2106]: Brand New
+                - generic [ref=e2107]:
+                  - generic [ref=e2108]:
+                    - generic [ref=e2109]: $13.74
+                    - generic [ref=e2110]: Buy It Now
+                    - generic [ref=e2111]: +$24.16 delivery
+                    - generic [ref=e2112]: Located in United Kingdom
+                    - generic [ref=e2113]: Last one
+                    - generic [ref=e2114]: 6 watchers
+                  - generic [ref=e2116]: vik-9295 99.8% positive (1.2K)
+                - generic [ref=e2117]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2118]: Sponsored
+          - listitem [ref=e2119]:
+            - generic [ref=e2120]:
+              - generic [ref=e2122]:
+                - link "BMW X3 2010-2017 Workshop Manual Service Repair + Wiring Diagrams ON CD" [ref=e2126] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/126950981746?_skw=BMW+manual&itmmeta=01KG5PXRBFX65H0V6RQGY9K5P1&hash=item1d8ede4072:g:qcAAAOSwhwRntf3z&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqxIZAj1PUBuRVszfupa2QVfdPIFonKfyVfpKRPop2HPG86ys9BiI9ZxqlDd375DfSonlLNZEfmHorzDv%2BhlNA%2FRmM1dcoQywP0wgzDmSKMjbxRM1yhhvGnBqdaAx6uYo%2F6GHnbcEuICeEdDaHjcjZeP6roa5gNoOaP%2BW4CQ8BjfNqcfh1yoYZGp9EUPULFK35yXs4a7bcGM0iaA5OjApUhptE3ro4EZQo0ncKjrbEFqvaHy0QMBuvHs9PCAgm6ORHCKEAeqiNdZ2dUMpAup9nV%7Ctkp%3ABFBM-oX3toFn
+                  - img "BMW X3 2010-2017 Workshop Manual Service Repair + Wiring Diagrams ON CD"
+                - link "watch BMW X3 2010-2017 Workshop Manual Service Repair + Wiring Diagrams ON CD" [ref=e2128] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=126950981746&pt=null&srt=01000b000000509a076dc4936365a12257dd7ce6d24a13bfccb1ea01694da7ea4d619f21d460ccab40b4c593cde2450111494af2d6176acf619519e41b2f93cbc8d37465859f046e11a9d6bc94455c62446c272c51ac20&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2129]:
+                    - img
+              - generic [ref=e2130]:
+                - generic [ref=e2131]:
+                  - link "BMW X3 2010-2017 Workshop Manual Service Repair + Wiring Diagrams ON CD Opens in a new window or tab" [ref=e2132] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/126950981746?_skw=BMW+manual&itmmeta=01KG5PXRBFX65H0V6RQGY9K5P1&hash=item1d8ede4072:g:qcAAAOSwhwRntf3z&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FqxIZAj1PUBuRVszfupa2QVfdPIFonKfyVfpKRPop2HPG86ys9BiI9ZxqlDd375DfSonlLNZEfmHorzDv%2BhlNA%2FRmM1dcoQywP0wgzDmSKMjbxRM1yhhvGnBqdaAx6uYo%2F6GHnbcEuICeEdDaHjcjZeP6roa5gNoOaP%2BW4CQ8BjfNqcfh1yoYZGp9EUPULFK35yXs4a7bcGM0iaA5OjApUhptE3ro4EZQo0ncKjrbEFqvaHy0QMBuvHs9PCAgm6ORHCKEAeqiNdZ2dUMpAup9nV%7Ctkp%3ABFBM-oX3toFn
+                    - heading "BMW X3 2010-2017 Workshop Manual Service Repair + Wiring Diagrams ON CD Opens in a new window or tab" [level=3] [ref=e2133]:
+                      - text: BMW X3 2010-2017 Workshop Manual Service Repair + Wiring Diagrams ON CD
+                      - generic [ref=e2134]: Opens in a new window or tab
+                  - generic [ref=e2136]: Brand New
+                - generic [ref=e2137]:
+                  - generic [ref=e2138]:
+                    - generic [ref=e2139]: $7.57
+                    - generic [ref=e2140]: Buy It Now
+                    - generic [ref=e2141]: +$4.69 delivery
+                    - generic [ref=e2142]: Located in United Kingdom
+                  - generic [ref=e2144]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e2145]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2146]: Sponsored
+          - listitem [ref=e2147]:
+            - generic [ref=e2148]:
+              - generic [ref=e2150]:
+                - link "BMW 5 Series G30 2017-2023 Workshop Manual Service Repair Guide ON CD" [ref=e2154] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127347810582?_skw=BMW+manual&itmmeta=01KG5PXRBFH5SQ3CGZSXP4D88M&hash=item1da6856116:g:qYoAAeSwkMpo-UOm&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FpCDlVryhzypl%2BFCNxMQKBk02A3tTfjHvyzLRS6tfuhJqQet27cV6883hWREWZ9k5kW5WjwdGewE6v6u4ALqcpZUtnYmarH9ock1TmYBQ%2Bi4oDgNZjDAZkLY%2FPrwqIploP312fANuP%2FwDN0BboRGg%2FVnUrd0XYDqwBaEByEO4wg%2FpTUlBzc9lTeG%2F0h8WjMhfHuxFol4WRSiyHr707uF8gzKMVEA6huEDU5sTYjc49wFZydQ7l1ponYrTqftYbHne%2FYdr2hdweNf9g72s9Stet1%7Ctkp%3ABFBM-oX3toFn
+                  - img "BMW 5 Series G30 2017-2023 Workshop Manual Service Repair Guide ON CD"
+                - link "watch BMW 5 Series G30 2017-2023 Workshop Manual Service Repair Guide ON CD" [ref=e2156] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127347810582&pt=null&srt=01000b000000505e813649a0badf1db9102d2958750321486333962499974c0ad21c0b811f834df793213aa5216cfa0ee6a7372c6333c6971960118118d052443f693703ca3db543d199687370fa1d44b061ab11bb1ac9&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2157]:
+                    - img
+              - generic [ref=e2158]:
+                - generic [ref=e2159]:
+                  - link "BMW 5 Series G30 2017-2023 Workshop Manual Service Repair Guide ON CD Opens in a new window or tab" [ref=e2160] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127347810582?_skw=BMW+manual&itmmeta=01KG5PXRBFH5SQ3CGZSXP4D88M&hash=item1da6856116:g:qYoAAeSwkMpo-UOm&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FpCDlVryhzypl%2BFCNxMQKBk02A3tTfjHvyzLRS6tfuhJqQet27cV6883hWREWZ9k5kW5WjwdGewE6v6u4ALqcpZUtnYmarH9ock1TmYBQ%2Bi4oDgNZjDAZkLY%2FPrwqIploP312fANuP%2FwDN0BboRGg%2FVnUrd0XYDqwBaEByEO4wg%2FpTUlBzc9lTeG%2F0h8WjMhfHuxFol4WRSiyHr707uF8gzKMVEA6huEDU5sTYjc49wFZydQ7l1ponYrTqftYbHne%2FYdr2hdweNf9g72s9Stet1%7Ctkp%3ABFBM-oX3toFn
+                    - heading "BMW 5 Series G30 2017-2023 Workshop Manual Service Repair Guide ON CD Opens in a new window or tab" [level=3] [ref=e2161]:
+                      - text: BMW 5 Series G30 2017-2023 Workshop Manual Service Repair Guide ON CD
+                      - generic [ref=e2162]: Opens in a new window or tab
+                  - generic [ref=e2164]: Brand New
+                - generic [ref=e2165]:
+                  - generic [ref=e2166]:
+                    - generic [ref=e2167]: $7.57
+                    - generic [ref=e2168]: Buy It Now
+                    - generic [ref=e2169]: +$4.69 delivery
+                    - generic [ref=e2170]: Located in United Kingdom
+                  - generic [ref=e2172]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e2173]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2174]: Sponsored
+          - listitem [ref=e2175]:
+            - generic [ref=e2176]:
+              - generic [ref=e2178]:
+                - link "GENUINE BMW WALLET DOCUMENT FOLDER FOR HANDBOOKS DRIVER OWNERS MANUAL" [ref=e2182] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/236406690070?_skw=BMW+manual&itmmeta=01KG5PXRBFWNCCAV7EN9622020&hash=item370aefd116:g:ZNIAAeSwDi9o-Mjn&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoAZIhsCR4QWJ%2F4gew4bXQUAhQSJnsSyfP2XPER6JCXrWttWjwqqdhYld5nLU9i3eo0z5Aq4xeMpCyqMk69Xm6zB8iXnCmV6VLqwfvsgJ22ILRgyGaH4gajav3N%2FRZb3S664rF1LXd%2FJXq%2FHmtOW47kDCj1lFHcTXRjIdBeCO4DkU0QlxD1jghm8vRs8qdrHdPw24CtfT5BEJYRW%2BB%2FCJ7l18p5I%2FtvBTg7QqZoWdOEDczbVbc%2FxTcgE5xCTPERHrA%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "GENUINE BMW WALLET DOCUMENT FOLDER FOR HANDBOOKS DRIVER OWNERS MANUAL"
+                - link "watch GENUINE BMW WALLET DOCUMENT FOLDER FOR HANDBOOKS DRIVER OWNERS MANUAL" [ref=e2184] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=236406690070&pt=null&srt=01000b0000005089d5d1f16a9a0b09ebeb19ba6355fa70a0303ffdc32f9cb81ebfd935fb86b10f9007c44d10c675a37039ceb97a0f7fb9817248744622ccb5d136246bcd7005fa1e03379c45bceaf3971791bdf1a640fc&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2185]:
+                    - img
+              - generic [ref=e2186]:
+                - generic [ref=e2187]:
+                  - link "GENUINE BMW WALLET DOCUMENT FOLDER FOR HANDBOOKS DRIVER OWNERS MANUAL Opens in a new window or tab" [ref=e2188] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/236406690070?_skw=BMW+manual&itmmeta=01KG5PXRBFWNCCAV7EN9622020&hash=item370aefd116:g:ZNIAAeSwDi9o-Mjn&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoAZIhsCR4QWJ%2F4gew4bXQUAhQSJnsSyfP2XPER6JCXrWttWjwqqdhYld5nLU9i3eo0z5Aq4xeMpCyqMk69Xm6zB8iXnCmV6VLqwfvsgJ22ILRgyGaH4gajav3N%2FRZb3S664rF1LXd%2FJXq%2FHmtOW47kDCj1lFHcTXRjIdBeCO4DkU0QlxD1jghm8vRs8qdrHdPw24CtfT5BEJYRW%2BB%2FCJ7l18p5I%2FtvBTg7QqZoWdOEDczbVbc%2FxTcgE5xCTPERHrA%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "GENUINE BMW WALLET DOCUMENT FOLDER FOR HANDBOOKS DRIVER OWNERS MANUAL Opens in a new window or tab" [level=3] [ref=e2189]:
+                      - text: GENUINE BMW WALLET DOCUMENT FOLDER FOR HANDBOOKS DRIVER OWNERS MANUAL
+                      - generic [ref=e2190]: Opens in a new window or tab
+                  - generic [ref=e2192]: Pre-Owned
+                - generic [ref=e2193]:
+                  - generic [ref=e2194]:
+                    - generic [ref=e2195]: $22.08
+                    - generic [ref=e2196]: Buy It Now
+                    - generic [ref=e2197]: +$27.60 delivery
+                    - generic [ref=e2198]: Located in United Kingdom
+                    - generic [ref=e2199]: 3 watchers
+                  - generic [ref=e2201]: partsdealers234 100% positive (38.2K)
+                - generic [ref=e2202]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2203]: Sponsored
+          - listitem [ref=e2204]:
+            - generic [ref=e2205]:
+              - generic [ref=e2207]:
+                - link "2006 2007 2008 2009 2010 BMW E60 OEM M5 OWNER OWNER'S MANUAL BOOK Genuine OEM" [ref=e2211] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/183742197194?_skw=BMW+manual&itmmeta=01KG5PXRBF3WGFZ7C2FMXHQH0W&hash=item2ac7e36dca:g:VaQAAMXQkl9Ra7ug&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrEIE71zGmT2wvELX2fStKh%2B4a9PO1KQh1%2BdyoCKd7YDmTBFIUpp5pDvMllAtfjw%2FfYdud8d80pOnrQflLYrHgyesT97shdd0Ee7ll3FVQSGzRXwNcYQiTYrnB5MQjrFpicSODoiLgP0g1vZzbJ9QIfAUYIf04b4CwyqFI4efHO3y1Qn0pWFTIeF7WUWMq3cdmPda%2Bj95Kolp69dp0L%2FwyZaPJaQP%2BObcBobDFA9%2BtOod0iPCQznlqCLC3ACtQl%2Bwg%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "2006 2007 2008 2009 2010 BMW E60 OEM M5 OWNER OWNER'S MANUAL BOOK Genuine OEM"
+                - link "watch 2006 2007 2008 2009 2010 BMW E60 OEM M5 OWNER OWNER'S MANUAL BOOK Genuine OEM" [ref=e2213] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=183742197194&pt=null&srt=01000b00000050b045a9f39a2d658befd7c38ae991b8d419f99d2f1c3469bdda116bd843de16086f1724e5dfc93db0e8485af3842b0076e02b1447605c35d3e57ccf99478e86fc059c788c3e2626654a0fd61a862ce09d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2214]:
+                    - img
+              - generic [ref=e2215]:
+                - generic [ref=e2216]:
+                  - link "2006 2007 2008 2009 2010 BMW E60 OEM M5 OWNER OWNER'S MANUAL BOOK Genuine OEM Opens in a new window or tab" [ref=e2217] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/183742197194?_skw=BMW+manual&itmmeta=01KG5PXRBF3WGFZ7C2FMXHQH0W&hash=item2ac7e36dca:g:VaQAAMXQkl9Ra7ug&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrEIE71zGmT2wvELX2fStKh%2B4a9PO1KQh1%2BdyoCKd7YDmTBFIUpp5pDvMllAtfjw%2FfYdud8d80pOnrQflLYrHgyesT97shdd0Ee7ll3FVQSGzRXwNcYQiTYrnB5MQjrFpicSODoiLgP0g1vZzbJ9QIfAUYIf04b4CwyqFI4efHO3y1Qn0pWFTIeF7WUWMq3cdmPda%2Bj95Kolp69dp0L%2FwyZaPJaQP%2BObcBobDFA9%2BtOod0iPCQznlqCLC3ACtQl%2Bwg%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "2006 2007 2008 2009 2010 BMW E60 OEM M5 OWNER OWNER'S MANUAL BOOK Genuine OEM Opens in a new window or tab" [level=3] [ref=e2218]:
+                      - text: 2006 2007 2008 2009 2010 BMW E60 OEM M5 OWNER OWNER'S MANUAL BOOK Genuine OEM
+                      - generic [ref=e2219]: Opens in a new window or tab
+                  - generic [ref=e2221]: Pre-Owned
+                - generic [ref=e2222]:
+                  - generic [ref=e2223]:
+                    - generic [ref=e2224]: $150.00
+                    - generic [ref=e2225]: Buy It Now
+                    - generic [ref=e2226]: +$39.10 delivery
+                    - generic [ref=e2227]: Located in United States
+                    - generic [ref=e2228]: 19 watchers
+                  - generic [ref=e2230]: murad_motors 99.4% positive (21.3K)
+                - generic [ref=e2231]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2232]: Sponsored
+          - listitem [ref=e2233]:
+            - generic [ref=e2234]:
+              - generic [ref=e2236]:
+                - link "BMW X3 E83 2005-2010 Workshop Manual Service + Wiring Diagrams ON CD" [ref=e2240] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/126900765884?_skw=BMW+manual&itmmeta=01KG5PXRBFN86A06HBGYKCERF3&hash=item1d8be004bc:g:V1QAAOSwvV5nk9wn&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo02cphfBFDilJBNIfNLr0M4YzHel7aMzbwEQFG6rgNFPI9P%2B4%2F7ClPKJ3M0BtkyApByUcn0o%2FUbCmgFRHnEpYZME7aJKFjpg%2Fa8DlJrNaNX7uYIrXu67knpvRqEa45riAGm5pi8JmdysJFNssyD1bnv3KeslmeXek2kaoP4YjmaAffG83z8Ze1Xo0nt8NBY13sWbM3nfF1pv%2F5TXRYxhB7yR5kV83cWlXAR8rAxmQAfz7rb9MsN9ctCkZyZAZrDLs%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X3 E83 2005-2010 Workshop Manual Service + Wiring Diagrams ON CD"
+                - link "watch BMW X3 E83 2005-2010 Workshop Manual Service + Wiring Diagrams ON CD" [ref=e2242] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=126900765884&pt=null&srt=01000b00000050f0f7f4708eb13a52c85b44119b70fe51d2d5a025897723b1ce0fd075becbaec6d6910e366afda6018977fb38c2fa11d89210891f066e2c96ea6dd4c571508b940fe31c81819c8dd99e11475cd18d6682&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2243]:
+                    - img
+              - generic [ref=e2244]:
+                - generic [ref=e2245]:
+                  - link "BMW X3 E83 2005-2010 Workshop Manual Service + Wiring Diagrams ON CD Opens in a new window or tab" [ref=e2246] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/126900765884?_skw=BMW+manual&itmmeta=01KG5PXRBFN86A06HBGYKCERF3&hash=item1d8be004bc:g:V1QAAOSwvV5nk9wn&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo02cphfBFDilJBNIfNLr0M4YzHel7aMzbwEQFG6rgNFPI9P%2B4%2F7ClPKJ3M0BtkyApByUcn0o%2FUbCmgFRHnEpYZME7aJKFjpg%2Fa8DlJrNaNX7uYIrXu67knpvRqEa45riAGm5pi8JmdysJFNssyD1bnv3KeslmeXek2kaoP4YjmaAffG83z8Ze1Xo0nt8NBY13sWbM3nfF1pv%2F5TXRYxhB7yR5kV83cWlXAR8rAxmQAfz7rb9MsN9ctCkZyZAZrDLs%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW X3 E83 2005-2010 Workshop Manual Service + Wiring Diagrams ON CD Opens in a new window or tab" [level=3] [ref=e2247]:
+                      - text: BMW X3 E83 2005-2010 Workshop Manual Service + Wiring Diagrams ON CD
+                      - generic [ref=e2248]: Opens in a new window or tab
+                  - generic [ref=e2250]: Brand New
+                - generic [ref=e2251]:
+                  - generic [ref=e2252]:
+                    - generic [ref=e2253]: $7.57
+                    - generic [ref=e2254]: Buy It Now
+                    - generic [ref=e2255]: +$4.69 delivery
+                    - generic [ref=e2256]: Located in United Kingdom
+                  - generic [ref=e2258]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e2259]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2260]: Sponsored
+          - listitem [ref=e2261]:
+            - generic [ref=e2262]:
+              - generic [ref=e2264]:
+                - link "BMW 4 Series F32 2013-2020 Workshop Manuals Repair Service Manual PDF" [ref=e2268] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803675?_skw=BMW+manual&itmmeta=01KG5PXRBFWNSACEQMTE2NTNBZ&hash=item1da45ff51b:g:y0EAAeSwbHJooC-z&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Fr%2FUG2VnvZG5qctlWXdiea8WnpqrUKLVwLA8rVDSP45iaAWGFLa4o3F2Z6%2Ba%2BAFMCyrBn5fVxfqFhRAYT%2BPWjkzoROmfsPAqEizIhPTFu3sPM8MTNcu5ay3%2FTxCG71bhheteao2wFRU%2Fnpzyft7NTjPIhqf6iqwO52EwxPImp%2F6K15Cnd8z1%2FQ7Lz9RTi1HpjAHKP6iafCtSFshwcC4z2dk4tIns2KUdgp8oWFwsLcX6v6az0aEdHkXbBYaZWdi9ys5QLorP%2BQld2wLPqTmw%2Bzy%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW 4 Series F32 2013-2020 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW 4 Series F32 2013-2020 Workshop Manuals Repair Service Manual PDF" [ref=e2270] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803675&pt=null&srt=01000b000000503ef2036f0484a943c8970fd86251d30be47dbb9ff7ca29b64f4ffeb1612bdcc3d989db1646c342bfe7d64ecaec716d2a162aa64e4b8c987ed40cef67e868abab904f8b0d57e03f0bf85383ce2ea5baa9&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2271]:
+                    - img
+              - generic [ref=e2272]:
+                - generic [ref=e2273]:
+                  - link "BMW 4 Series F32 2013-2020 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e2274] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803675?_skw=BMW+manual&itmmeta=01KG5PXRBFWNSACEQMTE2NTNBZ&hash=item1da45ff51b:g:y0EAAeSwbHJooC-z&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Fr%2FUG2VnvZG5qctlWXdiea8WnpqrUKLVwLA8rVDSP45iaAWGFLa4o3F2Z6%2Ba%2BAFMCyrBn5fVxfqFhRAYT%2BPWjkzoROmfsPAqEizIhPTFu3sPM8MTNcu5ay3%2FTxCG71bhheteao2wFRU%2Fnpzyft7NTjPIhqf6iqwO52EwxPImp%2F6K15Cnd8z1%2FQ7Lz9RTi1HpjAHKP6iafCtSFshwcC4z2dk4tIns2KUdgp8oWFwsLcX6v6az0aEdHkXbBYaZWdi9ys5QLorP%2BQld2wLPqTmw%2Bzy%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW 4 Series F32 2013-2020 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e2275]:
+                      - text: BMW 4 Series F32 2013-2020 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e2276]: Opens in a new window or tab
+                  - generic [ref=e2278]: Brand New
+                - generic [ref=e2279]:
+                  - generic [ref=e2280]:
+                    - generic [ref=e2281]: $7.73
+                    - generic [ref=e2282]: Buy It Now
+                    - generic [ref=e2283]: Free International Shipping
+                    - generic [ref=e2284]: Located in United Kingdom
+                  - generic [ref=e2286]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e2287]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2288]: Sponsored
+          - listitem [ref=e2289]:
+            - generic [ref=e2290]:
+              - generic [ref=e2292]:
+                - link "BMW SERVICE BOOKLET BOOK 💯 GENUINE" [ref=e2296] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/316113583454?_skw=BMW+manual&itmmeta=01KG5PXRBFMY4R2FR2GKV3EF8A&hash=item4999d67d5e:g:6bQAAOSwqO9m~Zrk&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fo%2FLIJC88Q5etuZaP80XhOPNQG83aqcDAmPqjcUjWE8ANCxvHkrrcXZ5d6ZnPe8P4NRxSCozy8dzCCJCz964%2FeyN263IH84gfxZSxNgAKvCiu6gAUq0YKSxvqskdjPlImp%2BGsT6ePHi5ZMf5f205nswvf3Cx2TqQsVMu0New7hTVt9zYw4A0EWD%2FUqkn29EKofVZbz0OI0naAv7TfeSe64HOGtPYFWlWyPMMFOT7sXPVrdEE%2BH%2BEBN%2FABB5Z0jEE7XVs%2BgvpRK9InqRLkQQrK1vqS3FuRWTzb3aUyTumZ26tw%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW SERVICE BOOKLET BOOK 💯 GENUINE"
+                - link "watch BMW SERVICE BOOKLET BOOK 💯 GENUINE" [ref=e2298] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=316113583454&pt=null&srt=01000b00000050512b2af0694a05e051b68202a39ed2216890b7c1f0e794ae647aa616a2d8402e145a2821d5f37a9cb6fcf3edf28e2e3876466a63e49890a4552f89de1ba26fb635021344e45cff57bad06d12c0fce542&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2299]:
+                    - img
+              - generic [ref=e2300]:
+                - generic [ref=e2301]:
+                  - link "BMW SERVICE BOOKLET BOOK 💯 GENUINE Opens in a new window or tab" [ref=e2302] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/316113583454?_skw=BMW+manual&itmmeta=01KG5PXRBFMY4R2FR2GKV3EF8A&hash=item4999d67d5e:g:6bQAAOSwqO9m~Zrk&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fo%2FLIJC88Q5etuZaP80XhOPNQG83aqcDAmPqjcUjWE8ANCxvHkrrcXZ5d6ZnPe8P4NRxSCozy8dzCCJCz964%2FeyN263IH84gfxZSxNgAKvCiu6gAUq0YKSxvqskdjPlImp%2BGsT6ePHi5ZMf5f205nswvf3Cx2TqQsVMu0New7hTVt9zYw4A0EWD%2FUqkn29EKofVZbz0OI0naAv7TfeSe64HOGtPYFWlWyPMMFOT7sXPVrdEE%2BH%2BEBN%2FABB5Z0jEE7XVs%2BgvpRK9InqRLkQQrK1vqS3FuRWTzb3aUyTumZ26tw%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW SERVICE BOOKLET BOOK 💯 GENUINE Opens in a new window or tab" [level=3] [ref=e2303]:
+                      - text: BMW SERVICE BOOKLET BOOK 💯 GENUINE
+                      - generic [ref=e2304]: Opens in a new window or tab
+                  - generic [ref=e2306]: Not cheap/fake copy. 100% genuine
+                  - generic [ref=e2308]: Brand New
+                - generic [ref=e2309]:
+                  - generic [ref=e2310]:
+                    - generic [ref=e2311]: $14.91
+                    - generic [ref=e2312]: Buy It Now
+                    - generic [ref=e2313]: +$10.98 delivery
+                    - generic [ref=e2314]: Located in United Kingdom
+                  - generic [ref=e2316]: bran9154 99.9% positive (868)
+                - generic [ref=e2317]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2318]: Sponsored
+          - listitem [ref=e2319]:
+            - generic [ref=e2320]:
+              - generic [ref=e2322]:
+                - link "BMW X1 F48 OWNERS PACK / HANDBOOK / MANUAL WITH WALLET 2015~2019 (2019)!!" [ref=e2326] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/256870247378?_skw=BMW+manual&itmmeta=01KG5PXRBFCRKPGGZ99PXXKTY9&hash=item3bcea8ebd2:g:pXMAAOSwMuFn4oSS&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FphFfRR%2BJDkl%2F9Og82Ufad2QppfEsC2146nv4f6MtDDI6HL5%2F2%2B1Fl7yVPZDQVW3%2F25gK4HHxs1sXlygDILPPOpUfiiE39KIPOeguitao4725gDovrZXlEHRpzCDDrcwmUIGjHr7rwKSkRcFAf50qVUo11aT7Nb74eOmZkHf%2F01JvjuXNpjKbNkf%2BzT6bVvooDXl1ZboqAsvktkLUicP4X4ZDzEUl8kuiZwev479J1gI8RVWNaNzV0e%2BgOPoovYdDU%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X1 F48 OWNERS PACK / HANDBOOK / MANUAL WITH WALLET 2015~2019 (2019)!!"
+                - link "watch BMW X1 F48 OWNERS PACK / HANDBOOK / MANUAL WITH WALLET 2015~2019 (2019)!!" [ref=e2328] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=256870247378&pt=null&srt=01000b00000050fddb6247d931de634c021a31a74817fc432a2bcf055c27e66208f59d9590eedca64d6fa970db14f9ab7d532ea192afa55659c791d62d2ffb04bdbc85d9bbeafa90ed5cdb2045010846d653e889d59d8f&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2329]:
+                    - img
+              - generic [ref=e2330]:
+                - generic [ref=e2331]:
+                  - link "BMW X1 F48 OWNERS PACK / HANDBOOK / MANUAL WITH WALLET 2015~2019 (2019)!! Opens in a new window or tab" [ref=e2332] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/256870247378?_skw=BMW+manual&itmmeta=01KG5PXRBFCRKPGGZ99PXXKTY9&hash=item3bcea8ebd2:g:pXMAAOSwMuFn4oSS&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FphFfRR%2BJDkl%2F9Og82Ufad2QppfEsC2146nv4f6MtDDI6HL5%2F2%2B1Fl7yVPZDQVW3%2F25gK4HHxs1sXlygDILPPOpUfiiE39KIPOeguitao4725gDovrZXlEHRpzCDDrcwmUIGjHr7rwKSkRcFAf50qVUo11aT7Nb74eOmZkHf%2F01JvjuXNpjKbNkf%2BzT6bVvooDXl1ZboqAsvktkLUicP4X4ZDzEUl8kuiZwev479J1gI8RVWNaNzV0e%2BgOPoovYdDU%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW X1 F48 OWNERS PACK / HANDBOOK / MANUAL WITH WALLET 2015~2019 (2019)!! Opens in a new window or tab" [level=3] [ref=e2333]:
+                      - text: BMW X1 F48 OWNERS PACK / HANDBOOK / MANUAL WITH WALLET 2015~2019 (2019)!!
+                      - generic [ref=e2334]: Opens in a new window or tab
+                  - generic [ref=e2336]: Pre-Owned
+                - generic [ref=e2337]:
+                  - generic [ref=e2338]:
+                    - generic [ref=e2339]: $33.07
+                    - generic [ref=e2340]: Buy It Now
+                    - generic [ref=e2341]: +$20.30 shipping estimate
+                    - generic [ref=e2342]: Located in United Kingdom
+                  - generic [ref=e2343]:
+                    - generic [ref=e2344]: Customs services and international tracking provided
+                    - generic [ref=e2345]: auto-key-co 99.9% positive (36.3K)
+                - generic [ref=e2346]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2347]: Sponsored
+          - listitem [ref=e2348]:
+            - generic [ref=e2349]:
+              - generic [ref=e2351]:
+                - link "BMW X5 E70 E71 2006 2007 2008 2009 2010 2011 2012 2013 REPAIR SERVICE MANUAL" [ref=e2355] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/287073651006?_skw=BMW+manual&itmmeta=01KG5PXRBFW4GBANAFHYGVW5HZ&hash=item42d6ec493e:g:35kAAOSwhYpjR3oX&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoFdhUPxEhbKh%2F3y0wUsk5sb1Vb9HHBT1VIdMtN8QVJTeogatMfho23eH5iPKEc4o7j9pPPpfCsYacWiZvzHHfYHTuJpOuPveqg9gFsgtwh4aUuyeuHQDhl5MB5GFmPBQdTQw%2FB1TMpn%2BhmYS0ow7%2FliHQfYdFIA8HK70lK%2FUSJFIw4gL4vygXS70f4sgXkPgi9yDwiT7aB3zRVEJk8ep9sbctUNPqIREdH7DTbBPd9yICGsn8MN5jiOJ8x2geFbcrPVZMF2he0TCWFS9KajIdxh4ZM0AiGH8l3wrchWjhe7A%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X5 E70 E71 2006 2007 2008 2009 2010 2011 2012 2013 REPAIR SERVICE MANUAL"
+                - link "watch BMW X5 E70 E71 2006 2007 2008 2009 2010 2011 2012 2013 REPAIR SERVICE MANUAL" [ref=e2357] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=287073651006&pt=null&srt=01000b00000050c8882433a9f48b4fbaf89fe4d3f3d0360d5eeee2db6f9ce1fd5bb6c2bd0d4690a4fadf022134831872aedacf0b66a5648c6fcc72693992a815ac7d449aa7749d2629a8a1bcd58f4ffb476b04106ac191&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2358]:
+                    - img
+              - generic [ref=e2359]:
+                - generic [ref=e2360]:
+                  - link "BMW X5 E70 E71 2006 2007 2008 2009 2010 2011 2012 2013 REPAIR SERVICE MANUAL Opens in a new window or tab" [ref=e2361] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287073651006?_skw=BMW+manual&itmmeta=01KG5PXRBFW4GBANAFHYGVW5HZ&hash=item42d6ec493e:g:35kAAOSwhYpjR3oX&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoFdhUPxEhbKh%2F3y0wUsk5sb1Vb9HHBT1VIdMtN8QVJTeogatMfho23eH5iPKEc4o7j9pPPpfCsYacWiZvzHHfYHTuJpOuPveqg9gFsgtwh4aUuyeuHQDhl5MB5GFmPBQdTQw%2FB1TMpn%2BhmYS0ow7%2FliHQfYdFIA8HK70lK%2FUSJFIw4gL4vygXS70f4sgXkPgi9yDwiT7aB3zRVEJk8ep9sbctUNPqIREdH7DTbBPd9yICGsn8MN5jiOJ8x2geFbcrPVZMF2he0TCWFS9KajIdxh4ZM0AiGH8l3wrchWjhe7A%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW X5 E70 E71 2006 2007 2008 2009 2010 2011 2012 2013 REPAIR SERVICE MANUAL Opens in a new window or tab" [level=3] [ref=e2362]:
+                      - text: BMW X5 E70 E71 2006 2007 2008 2009 2010 2011 2012 2013 REPAIR SERVICE MANUAL
+                      - generic [ref=e2363]: Opens in a new window or tab
+                  - generic [ref=e2365]: New (Other)
+                - generic [ref=e2366]:
+                  - generic [ref=e2367]:
+                    - generic [ref=e2368]: $9.90
+                    - generic [ref=e2369]: Buy It Now
+                    - generic [ref=e2370]: Free International Shipping
+                    - generic [ref=e2371]: Located in South Korea
+                  - generic [ref=e2373]: yfxj2064 82.9% positive (46)
+                - generic [ref=e2374]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2375]: Sponsored
+          - listitem [ref=e2376]:
+            - generic [ref=e2377]:
+              - generic [ref=e2379]:
+                - link "BMW K75S Factory Tool Kit With Owners Manual" [ref=e2383] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/188006297718?_skw=BMW+manual&itmmeta=01KG5PXRBFRR1BCDAB34KBQESF&hash=item2bc60c7076:g:J24AAeSwR8hpe7EL&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoK5J4z3y4OO34gc%2BCSMedO6MeBlI1Oin7BdD72wAMME8RLnS%2B6cIfqXonTomnxxKPWyOWCAXJ0C%2BMB5PUtPuf6ej2LVp5%2FJlbLrTf1Hal73ZOQbawFpmEwWAqDBxYZ803AanlGOry%2F65Ms92KR44VTngC9OlNytczZ%2FJEC7PSPsskV6mGh0%2Bi%2Fjv79YBfQ5Lr76tngxCsFWobsoWuf1iqL8%2Fr5k3lREFIM%2FWdeK%2FhrX0s5bTxFopTrsfM5G107%2F0E9y4O0b3dE9bVDZ77NepUcjDa9JZflgtH3eM6BgDhUhA%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW K75S Factory Tool Kit With Owners Manual"
+                - link "watch BMW K75S Factory Tool Kit With Owners Manual" [ref=e2385] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=188006297718&pt=null&srt=01000b00000050b3a23b00218edea30d06343710de3104538d5082d5c1e2297ca81d7d838204837620bf18e9f02a6362d694c991cd101fa627e64fc90029fe5117c64546a2076fd984e65f8a91024dc36000784455051d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2386]:
+                    - img
+              - generic [ref=e2387]:
+                - generic [ref=e2388]:
+                  - link "New Listing BMW K75S Factory Tool Kit With Owners Manual Opens in a new window or tab" [ref=e2389] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/188006297718?_skw=BMW+manual&itmmeta=01KG5PXRBFRR1BCDAB34KBQESF&hash=item2bc60c7076:g:J24AAeSwR8hpe7EL&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoK5J4z3y4OO34gc%2BCSMedO6MeBlI1Oin7BdD72wAMME8RLnS%2B6cIfqXonTomnxxKPWyOWCAXJ0C%2BMB5PUtPuf6ej2LVp5%2FJlbLrTf1Hal73ZOQbawFpmEwWAqDBxYZ803AanlGOry%2F65Ms92KR44VTngC9OlNytczZ%2FJEC7PSPsskV6mGh0%2Bi%2Fjv79YBfQ5Lr76tngxCsFWobsoWuf1iqL8%2Fr5k3lREFIM%2FWdeK%2FhrX0s5bTxFopTrsfM5G107%2F0E9y4O0b3dE9bVDZ77NepUcjDa9JZflgtH3eM6BgDhUhA%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "New Listing BMW K75S Factory Tool Kit With Owners Manual Opens in a new window or tab" [level=3] [ref=e2390]:
+                      - generic [ref=e2391]: New Listing
+                      - text: BMW K75S Factory Tool Kit With Owners Manual
+                      - generic [ref=e2392]: Opens in a new window or tab
+                  - generic [ref=e2394]: Pre-Owned
+                - generic [ref=e2395]:
+                  - generic [ref=e2396]:
+                    - generic [ref=e2397]: $179.00
+                    - generic [ref=e2398]: or Best Offer
+                    - generic [ref=e2399]: +$82.90 delivery
+                    - generic [ref=e2400]: Located in United States
+                  - generic [ref=e2402]: partshaus4cdo 99.6% positive (992)
+                - generic [ref=e2403]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2404]: Sponsored
+          - listitem [ref=e2405]:
+            - generic [ref=e2406]:
+              - generic [ref=e2408]:
+                - link "BMW X5 E70 2006-2013 Workshop Manuals Repair Service Manual PDF" [ref=e2412] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127311803665?_skw=BMW+manual&itmmeta=01KG5PXRBFSRE33HZ97419HHWC&hash=item1da45ff511:g:mxQAAeSwR9looE53&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FolgBESJc9Wt75pR9NX4xIIEfxJdnzhy%2FTcMTecxGaYKSyaSI8eTdCzAaGVn8JXZuSCIuWA4FbHCx8tGSS8q5hh8XL60BqfRloaytMohPi9%2B6TOqZc%2FBl7TxHq%2B2ZkzSOWqu35HY0u%2FUVkGSEdlr4No4EA2NxXGg0Eg%2BzBpMCgSfpYwZthSGtNDn0%2F6PcbRjvYkfnsBOt7E%2FScXyLlUm6ifhARJs73p4%2F%2BQwKMjs4UzQTvrnVAG5bc5BcnF75ZZ06iPRQOU8yo99AXSaUNYh87Z%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X5 E70 2006-2013 Workshop Manuals Repair Service Manual PDF"
+                - link "watch BMW X5 E70 2006-2013 Workshop Manuals Repair Service Manual PDF" [ref=e2414] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127311803665&pt=null&srt=01000b00000050063b14f9dac35c699c68b9daf9666708314f6a25c087469d3b2b153c35c81ec28ade8eef85506bc9403f88f39aa0c2fd5670f4d7fe4e5d8e8624f0d13b3a326a70fa004082d0ea0b669648ff3e6a19ab&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2415]:
+                    - img
+              - generic [ref=e2416]:
+                - generic [ref=e2417]:
+                  - link "BMW X5 E70 2006-2013 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [ref=e2418] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127311803665?_skw=BMW+manual&itmmeta=01KG5PXRBFSRE33HZ97419HHWC&hash=item1da45ff511:g:mxQAAeSwR9looE53&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FolgBESJc9Wt75pR9NX4xIIEfxJdnzhy%2FTcMTecxGaYKSyaSI8eTdCzAaGVn8JXZuSCIuWA4FbHCx8tGSS8q5hh8XL60BqfRloaytMohPi9%2B6TOqZc%2FBl7TxHq%2B2ZkzSOWqu35HY0u%2FUVkGSEdlr4No4EA2NxXGg0Eg%2BzBpMCgSfpYwZthSGtNDn0%2F6PcbRjvYkfnsBOt7E%2FScXyLlUm6ifhARJs73p4%2F%2BQwKMjs4UzQTvrnVAG5bc5BcnF75ZZ06iPRQOU8yo99AXSaUNYh87Z%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW X5 E70 2006-2013 Workshop Manuals Repair Service Manual PDF Opens in a new window or tab" [level=3] [ref=e2419]:
+                      - text: BMW X5 E70 2006-2013 Workshop Manuals Repair Service Manual PDF
+                      - generic [ref=e2420]: Opens in a new window or tab
+                  - generic [ref=e2422]: Brand New
+                - generic [ref=e2423]:
+                  - generic [ref=e2424]:
+                    - generic [ref=e2425]: $7.73
+                    - generic [ref=e2426]: Buy It Now
+                    - generic [ref=e2427]: Free International Shipping
+                    - generic [ref=e2428]: Located in United Kingdom
+                  - generic [ref=e2430]: gen_151391 98.9% positive (2.2K)
+                - generic [ref=e2431]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2432]: Sponsored
+          - listitem [ref=e2433]:
+            - generic [ref=e2434]:
+              - generic [ref=e2436]:
+                - link "BMW 8 Series E31 1990- 1999 Workshop Manual Service Guide + Wiring Diagrams CD" [ref=e2440] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/127343439097?_skw=BMW+manual&itmmeta=01KG5PXRBFT40KBHEZX9RHPXJE&hash=item1da642acf9:g:gOoAAeSwB6Fo9QOd&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fr4VRdk73GZvHeuCOHAZqBHgZBO8JORRyip%2FxKUAEF%2FRmSuw8ysaaFIzpBezzfCH9HpqU21PQShKAnI%2BHDubup81nSaBowjNlP0WxKcGo1zBVwNBFpjGT8GUd4cmvNwv6nsxXTKuR%2BzRU%2FFloibP3KSffv0bfUQqWzGBc1ai5b4a0kKVLKjBJN5pFHk3Oq4FDApDEZI3INV4fxZpURz%2BX17oOj%2BOgGjRSBMref2Z%2BSgCZFG5LpmGRqU2%2FU0jcSgLYz7l4x2LG0Q9mwLUN%2FGjWnD5993XzMMfhUYC5bYfvwhoQ%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW 8 Series E31 1990- 1999 Workshop Manual Service Guide + Wiring Diagrams CD"
+                - link "watch BMW 8 Series E31 1990- 1999 Workshop Manual Service Guide + Wiring Diagrams CD" [ref=e2442] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=127343439097&pt=null&srt=01000b000000509c3c8fac561d2d6ad73cfd9b8e01ee28ba5d32d936cf37df7791cc9ffba973b5b4840a98079fc0c838964096b1c3af9b91a45dd6d116b0e172342f3cfd181cef3cbb132773a0da098f4b3e785e7d66ab&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2443]:
+                    - img
+              - generic [ref=e2444]:
+                - generic [ref=e2445]:
+                  - link "BMW 8 Series E31 1990- 1999 Workshop Manual Service Guide + Wiring Diagrams CD Opens in a new window or tab" [ref=e2446] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/127343439097?_skw=BMW+manual&itmmeta=01KG5PXRBFT40KBHEZX9RHPXJE&hash=item1da642acf9:g:gOoAAeSwB6Fo9QOd&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fr4VRdk73GZvHeuCOHAZqBHgZBO8JORRyip%2FxKUAEF%2FRmSuw8ysaaFIzpBezzfCH9HpqU21PQShKAnI%2BHDubup81nSaBowjNlP0WxKcGo1zBVwNBFpjGT8GUd4cmvNwv6nsxXTKuR%2BzRU%2FFloibP3KSffv0bfUQqWzGBc1ai5b4a0kKVLKjBJN5pFHk3Oq4FDApDEZI3INV4fxZpURz%2BX17oOj%2BOgGjRSBMref2Z%2BSgCZFG5LpmGRqU2%2FU0jcSgLYz7l4x2LG0Q9mwLUN%2FGjWnD5993XzMMfhUYC5bYfvwhoQ%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW 8 Series E31 1990- 1999 Workshop Manual Service Guide + Wiring Diagrams CD Opens in a new window or tab" [level=3] [ref=e2447]:
+                      - text: BMW 8 Series E31 1990- 1999 Workshop Manual Service Guide + Wiring Diagrams CD
+                      - generic [ref=e2448]: Opens in a new window or tab
+                  - generic [ref=e2450]: Brand New
+                - generic [ref=e2451]:
+                  - generic [ref=e2452]:
+                    - generic [ref=e2453]: $7.57
+                    - generic [ref=e2454]: Buy It Now
+                    - generic [ref=e2455]: +$4.69 delivery
+                    - generic [ref=e2456]: Located in United Kingdom
+                  - generic [ref=e2458]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e2459]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2460]: Sponsored
+          - listitem [ref=e2461]:
+            - generic [ref=e2462]:
+              - generic [ref=e2464]:
+                - link "BMW 3 Series E30 316 / 318i / 320i / 323i manual / guide from 07/1983" [ref=e2468] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/306737547629?_skw=BMW+manual&itmmeta=01KG5PXRBF390JFZ90NWGRFRSV&hash=item476afb896d:g:RNkAAeSwlQFpe1lH&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FovkUi3ud3TAMLEpCpJFMi%2BOBXEJG7NQ2TyM1qWD5uaid%2BQcX6Fe9ExwE4XDMLoIbRcbr%2B2uUm6nIM6k0CMtPtUJKwyekkfzM1SrV4oBGIGIiFc3EjzWvKaW6Dn1qkPOVgbwgkK7etzAh3L3ix%2B4D3DP0aILoQp5kGJInG94NmKTnWti1Hly2qifscHzOCNl%2BFnz9h%2FPEFmg9NK3RBHXCncvmxsz3371BeGY4z%2FtoeoiFw%2BQ5tSnBM9R%2FecKQYwB5U%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW 3 Series E30 316 / 318i / 320i / 323i manual / guide from 07/1983"
+                - link "watch Manual / Guía BMW Serie 3 E30 316 / 318i / 320i / 323i Desde 07/1983" [ref=e2470] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=306737547629&pt=null&srt=01000b000000500e2b64a026a5f873dfabff8169beba831dcf3cc8e54282b251408b466e89edf87f90f349c400370bb4b113cddf397067f93b40701540c0e3b8a10a5dcde9339787a75d45e321021b814d9dafae698f15&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2471]:
+                    - img
+                - button "Open product gallery Manual / Guía BMW Serie 3 E30 316 / 318i / 320i / 323i Desde 07/1983" [ref=e2472]:
+                  - img
+              - generic [ref=e2473]:
+                - generic [ref=e2474]:
+                  - link "New Listing BMW 3 Series E30 316 / 318i / 320i / 323i manual / guide from 07/1983 Opens in a new window or tab" [ref=e2475] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/306737547629?_skw=BMW+manual&itmmeta=01KG5PXRBF390JFZ90NWGRFRSV&hash=item476afb896d:g:RNkAAeSwlQFpe1lH&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FovkUi3ud3TAMLEpCpJFMi%2BOBXEJG7NQ2TyM1qWD5uaid%2BQcX6Fe9ExwE4XDMLoIbRcbr%2B2uUm6nIM6k0CMtPtUJKwyekkfzM1SrV4oBGIGIiFc3EjzWvKaW6Dn1qkPOVgbwgkK7etzAh3L3ix%2B4D3DP0aILoQp5kGJInG94NmKTnWti1Hly2qifscHzOCNl%2BFnz9h%2FPEFmg9NK3RBHXCncvmxsz3371BeGY4z%2FtoeoiFw%2BQ5tSnBM9R%2FecKQYwB5U%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "New Listing BMW 3 Series E30 316 / 318i / 320i / 323i manual / guide from 07/1983 Opens in a new window or tab" [level=3] [ref=e2476]:
+                      - generic [ref=e2477]: New Listing
+                      - text: BMW 3 Series E30 316 / 318i / 320i / 323i manual / guide from 07/1983
+                      - generic [ref=e2478]: Opens in a new window or tab
+                  - generic [ref=e2480]: Pre-Owned
+                - generic [ref=e2481]:
+                  - generic [ref=e2482]:
+                    - generic [ref=e2483]: $53.94
+                    - generic [ref=e2484]: or Best Offer
+                    - generic [ref=e2485]: +$8.37 delivery
+                    - generic [ref=e2486]: Located in Germany
+                  - generic [ref=e2488]: pk-buch 99.8% positive (72K)
+                - generic [ref=e2489]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2490]: Sponsored
+          - listitem [ref=e2491]:
+            - generic [ref=e2492]:
+              - generic [ref=e2494]:
+                - link "97-03 BMW E39 540i V8 Dual-Mass Flywheel Manual LuK Factory OEM" [ref=e2498] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/306738067003?_skw=BMW+manual&itmmeta=01KG5PXRBF57NVNC7DTJJENPKW&hash=item476b03763b:g:elAAAeSwmehpe7st&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpzldBMCqyPFA5%2FxyPLaU9eYW2hrdoE2SEItbuhbGv8PwUWfWGLf%2FMBHoZuBXvFTgQzD9TZbpkvmQgX3wSybmPsGKXYZGLnQJ3MJXsFdn8g%2BNbgv4LPq7mKRwvVNRm%2FSGv4Mbf0pogeTzrkP2wpS1dqpnN62LjRjDV%2BeXLQP9l1zavqrHP%2FRCZhVPFmHAJS2iDpLpXUXudbGwUvzY7azR01Wnk17Oxo6Jhf31nJ4HCWsZ7qNU4kk9KDCsmjWSIzbaY%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "97-03 BMW E39 540i V8 Dual-Mass Flywheel Manual LuK Factory OEM"
+                - link "watch 97-03 BMW E39 540i V8 Dual-Mass Flywheel Manual LuK Factory OEM" [ref=e2500] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=306738067003&pt=null&srt=01000b0000005057d71d0501adcb1697f6d7c6bcedad1a03ee95c0479dd94c30e968ed9689768ac275a5af22d3693c6de7743f898de9585c0a5fb3ddd7b4136b4ebce7bd6c986006eea43b605577f7cd4ddedf990b1b81&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2501]:
+                    - img
+              - generic [ref=e2502]:
+                - generic [ref=e2503]:
+                  - link "New Listing 97-03 BMW E39 540i V8 Dual-Mass Flywheel Manual LuK Factory OEM Opens in a new window or tab" [ref=e2504] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/306738067003?_skw=BMW+manual&itmmeta=01KG5PXRBF57NVNC7DTJJENPKW&hash=item476b03763b:g:elAAAeSwmehpe7st&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpzldBMCqyPFA5%2FxyPLaU9eYW2hrdoE2SEItbuhbGv8PwUWfWGLf%2FMBHoZuBXvFTgQzD9TZbpkvmQgX3wSybmPsGKXYZGLnQJ3MJXsFdn8g%2BNbgv4LPq7mKRwvVNRm%2FSGv4Mbf0pogeTzrkP2wpS1dqpnN62LjRjDV%2BeXLQP9l1zavqrHP%2FRCZhVPFmHAJS2iDpLpXUXudbGwUvzY7azR01Wnk17Oxo6Jhf31nJ4HCWsZ7qNU4kk9KDCsmjWSIzbaY%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "New Listing 97-03 BMW E39 540i V8 Dual-Mass Flywheel Manual LuK Factory OEM Opens in a new window or tab" [level=3] [ref=e2505]:
+                      - generic [ref=e2506]: New Listing
+                      - text: 97-03 BMW E39 540i V8 Dual-Mass Flywheel Manual LuK Factory OEM
+                      - generic [ref=e2507]: Opens in a new window or tab
+                  - generic [ref=e2509]: Parts Only
+                - generic [ref=e2510]:
+                  - generic [ref=e2511]:
+                    - generic [ref=e2512]: $300.00
+                    - generic [ref=e2513]: or Best Offer
+                    - generic [ref=e2514]: +$225.73 delivery
+                    - generic [ref=e2515]: Located in United States
+                  - generic [ref=e2517]: rubberchuckers_garage 99.8% positive (565)
+                - generic [ref=e2518]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2519]: Sponsored
+          - listitem [ref=e2520]:
+            - generic [ref=e2521]:
+              - generic [ref=e2523]:
+                - link "BMW X5 E53 2000 - 2006 Workshop Manual Service Repair Guide ON CD + WIRING DIAGS" [ref=e2527] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/126151494571?_skw=BMW+manual&itmmeta=01KG5PXRBFMJFXW53AF0CRB0T6&hash=item1d5f370bab:g:O5sAAeSwVE9o-Vtr&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpZZRfnwXQb6YjfD0jNYO6UmYjfBdxEBbi2t5PAf%2FWA2ZOx6Dtqh1IUQPu0uz4iOM4%2Fe84sFTZGo01PyroZwjzW%2Fw3P2QtHJC7jMXCLV7J47aPpaYxOA5ina7RrdZZp%2Bkp5tBvBpnc1GXQ2AOvueGLu7eQp3KwEnGkWPyYWn%2FFoOkU9D9353D340vpHfD1QX8fxcNH73TqjzUMixmvR3JuoqvCZeyHLdEqUozD4cG9IiqToeaXPydtdrtc6UuETepU%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X5 E53 2000 - 2006 Workshop Manual Service Repair Guide ON CD + WIRING DIAGS"
+                - link "watch BMW X5 E53 2000 - 2006 Workshop Manual Service Repair Guide ON CD + WIRING DIAGS" [ref=e2529] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=126151494571&pt=null&srt=01000b00000050985e739ffc1c5f352d72772bfe24e8c5bcb433eb412f91ae85e82019a89ab4aeeba1ac44ea3858ea8d7fb7796e2ccab32448306fbdc9197dfa1552ce14569dc9a1c4b5b28e4afbea69b5c57e6057bd37&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2530]:
+                    - img
+              - generic [ref=e2531]:
+                - generic [ref=e2532]:
+                  - link "BMW X5 E53 2000 - 2006 Workshop Manual Service Repair Guide ON CD + WIRING DIAGS Opens in a new window or tab" [ref=e2533] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/126151494571?_skw=BMW+manual&itmmeta=01KG5PXRBFMJFXW53AF0CRB0T6&hash=item1d5f370bab:g:O5sAAeSwVE9o-Vtr&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpZZRfnwXQb6YjfD0jNYO6UmYjfBdxEBbi2t5PAf%2FWA2ZOx6Dtqh1IUQPu0uz4iOM4%2Fe84sFTZGo01PyroZwjzW%2Fw3P2QtHJC7jMXCLV7J47aPpaYxOA5ina7RrdZZp%2Bkp5tBvBpnc1GXQ2AOvueGLu7eQp3KwEnGkWPyYWn%2FFoOkU9D9353D340vpHfD1QX8fxcNH73TqjzUMixmvR3JuoqvCZeyHLdEqUozD4cG9IiqToeaXPydtdrtc6UuETepU%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW X5 E53 2000 - 2006 Workshop Manual Service Repair Guide ON CD + WIRING DIAGS Opens in a new window or tab" [level=3] [ref=e2534]:
+                      - text: BMW X5 E53 2000 - 2006 Workshop Manual Service Repair Guide ON CD + WIRING DIAGS
+                      - generic [ref=e2535]: Opens in a new window or tab
+                  - generic [ref=e2537]: Brand New
+                - generic [ref=e2538]:
+                  - generic [ref=e2539]:
+                    - generic [ref=e2540]: $7.57
+                    - generic [ref=e2541]: Buy It Now
+                    - generic [ref=e2542]: +$4.69 delivery
+                    - generic [ref=e2543]: Located in United Kingdom
+                    - generic [ref=e2544]: 44 sold
+                  - generic [ref=e2546]: starsolutions2011 98.8% positive (1.8K)
+                - generic [ref=e2547]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2548]: Sponsored
+          - listitem [ref=e2549]:
+            - generic [ref=e2550]:
+              - generic [ref=e2552]:
+                - link "BMW X3 (2014 - 2017) OWNERS MANUAL INC NAV HANDBOOK. FAST POST" [ref=e2556] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/236607371318?_skw=BMW+manual&itmmeta=01KG5PXRBFNG70A31N1C2S8SZX&hash=item3716e5f836:g:6tEAAeSwrj9pe35M&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr%2Bh1U83X2QPWbXW6RTbFIUiMkBpQLMcLbEAUc%2FFO7Dz3rfUVS0d5obiw2oApkavHsLTZdxpAolpQFDuRCZRkZQaL%2BsH9aMFNSu75HmS9tGsVQCfhnAPcFmx5hIKD35JPU4AHwMBL19tzUqKr%2BFUifVK8CEbTET93%2FrjzX8EW5OpU3s0127DXzMVEowM9sGprgGzFUHBPSUd1i4qYxfwENQhdf%2B2EoyS5%2FvQew7VRFKmkQHeTlQO%2B3H4SuzRyzm4AU%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X3 (2014 - 2017) OWNERS MANUAL INC NAV HANDBOOK. FAST POST"
+                - link "watch BMW X3 (2014 - 2017) OWNERS MANUAL INC NAV HANDBOOK. FAST POST" [ref=e2558] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=236607371318&pt=null&srt=01000b00000050e18c7cb1077364979466016308ee36cfbdb92f7a507de6c6ff197fc51fa33e8f1122904026b8c5f76ad4f7de90564c6fafd5f4ddbec16822bd207e40ff6dd95b36e6c709e6676f579527c4db62e2d70c&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2559]:
+                    - img
+              - generic [ref=e2560]:
+                - generic [ref=e2561]:
+                  - link "New Listing BMW X3 (2014 - 2017) OWNERS MANUAL INC NAV HANDBOOK. FAST POST Opens in a new window or tab" [ref=e2562] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/236607371318?_skw=BMW+manual&itmmeta=01KG5PXRBFNG70A31N1C2S8SZX&hash=item3716e5f836:g:6tEAAeSwrj9pe35M&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr%2Bh1U83X2QPWbXW6RTbFIUiMkBpQLMcLbEAUc%2FFO7Dz3rfUVS0d5obiw2oApkavHsLTZdxpAolpQFDuRCZRkZQaL%2BsH9aMFNSu75HmS9tGsVQCfhnAPcFmx5hIKD35JPU4AHwMBL19tzUqKr%2BFUifVK8CEbTET93%2FrjzX8EW5OpU3s0127DXzMVEowM9sGprgGzFUHBPSUd1i4qYxfwENQhdf%2B2EoyS5%2FvQew7VRFKmkQHeTlQO%2B3H4SuzRyzm4AU%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "New Listing BMW X3 (2014 - 2017) OWNERS MANUAL INC NAV HANDBOOK. FAST POST Opens in a new window or tab" [level=3] [ref=e2563]:
+                      - generic [ref=e2564]: New Listing
+                      - text: BMW X3 (2014 - 2017) OWNERS MANUAL INC NAV HANDBOOK. FAST POST
+                      - generic [ref=e2565]: Opens in a new window or tab
+                  - generic [ref=e2567]: Pre-Owned
+                - generic [ref=e2568]:
+                  - generic [ref=e2569]:
+                    - generic [ref=e2570]: $31.74
+                    - generic [ref=e2571]: Buy It Now
+                    - generic [ref=e2572]: +$30.93 shipping estimate
+                    - generic [ref=e2573]: Located in United Kingdom
+                  - generic [ref=e2574]:
+                    - generic [ref=e2575]: Customs services and international tracking provided
+                    - generic [ref=e2576]: the-music-hunter 100% positive (1.1K)
+                - generic [ref=e2577]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2578]: Sponsored
+          - listitem [ref=e2579]:
+            - generic [ref=e2580]:
+              - generic [ref=e2582]:
+                - link "BMW X2 PLUG IN HYBRID OWNERS / HANDBOOK / MANUAL + WALLET 2022 PRINT" [ref=e2586] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/317816446873?_skw=BMW+manual&itmmeta=01KG5PXRBFMF7VAJJ4AJ9WDV19&hash=item49ff561f99:g:X8cAAOSwSjZoLGYb&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr5498s%2Fc87OqP7FFMvYANGmW8RM88EMmDVv2UDEL9QpMpVSktmFuIyAUex7%2Fk3aAqrN3TY8GqajrdlzUOqdc6vIxCarVXVKA3nHaDSQWzPPR275wG6ubILxKNrqGD0oO6JBydDzfLSY7d664iR1IsTbcuPDVVJLV4PKkJ3RzjKAHGcldqn0j34QE8gztn66HZT75ZUoVeTakCIJd%2BnnSzYXHw7aCnqQxg7MFyWy3zZ2kPb%2FRG9bcsY1Lw9IzC%2Ft%2Fs%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW X2 PLUG IN HYBRID OWNERS / HANDBOOK / MANUAL + WALLET 2022 PRINT"
+                - link "watch BMW X2 PLUG IN HYBRID OWNERS / HANDBOOK / MANUAL + WALLET 2022 PRINT" [ref=e2588] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=317816446873&pt=null&srt=01000b00000050524345982eeddd5a07cd6b2db731c1031ea18d266e07d60b28d9770cbda3e61aea808bae50c499ce67093b2f8d31c6f32549edd8a46834c57aa9a747710b79f7c4c3069e5956acc677941adc99d0ed64&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2589]:
+                    - img
+              - generic [ref=e2590]:
+                - generic [ref=e2591]:
+                  - link "New Listing BMW X2 PLUG IN HYBRID OWNERS / HANDBOOK / MANUAL + WALLET 2022 PRINT Opens in a new window or tab" [ref=e2592] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/317816446873?_skw=BMW+manual&itmmeta=01KG5PXRBFMF7VAJJ4AJ9WDV19&hash=item49ff561f99:g:X8cAAOSwSjZoLGYb&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr5498s%2Fc87OqP7FFMvYANGmW8RM88EMmDVv2UDEL9QpMpVSktmFuIyAUex7%2Fk3aAqrN3TY8GqajrdlzUOqdc6vIxCarVXVKA3nHaDSQWzPPR275wG6ubILxKNrqGD0oO6JBydDzfLSY7d664iR1IsTbcuPDVVJLV4PKkJ3RzjKAHGcldqn0j34QE8gztn66HZT75ZUoVeTakCIJd%2BnnSzYXHw7aCnqQxg7MFyWy3zZ2kPb%2FRG9bcsY1Lw9IzC%2Ft%2Fs%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "New Listing BMW X2 PLUG IN HYBRID OWNERS / HANDBOOK / MANUAL + WALLET 2022 PRINT Opens in a new window or tab" [level=3] [ref=e2593]:
+                      - generic [ref=e2594]: New Listing
+                      - text: BMW X2 PLUG IN HYBRID OWNERS / HANDBOOK / MANUAL + WALLET 2022 PRINT
+                      - generic [ref=e2595]: Opens in a new window or tab
+                  - generic [ref=e2597]: Pre-Owned
+                - generic [ref=e2598]:
+                  - generic [ref=e2599]:
+                    - generic [ref=e2600]: $34.45
+                    - generic [ref=e2601]: Buy It Now
+                    - generic [ref=e2602]: +$31.03 shipping estimate
+                    - generic [ref=e2603]: Located in United Kingdom
+                  - generic [ref=e2604]:
+                    - generic [ref=e2605]: Customs services and international tracking provided
+                    - generic [ref=e2606]: wyfieldbooks 100% positive (852)
+                - generic [ref=e2607]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2608]: Sponsored
+          - listitem [ref=e2609]:
+            - generic [ref=e2610]:
+              - generic [ref=e2612]:
+                - link "Owner Manual for 2006 BMW Z4 Owner's Manual Factory Glovebox Book" [ref=e2616] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/155706902026?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBF2XEN6N8YRQ8AQN46&hash=item2440dac60a:g:UDcAAOSwJSJmzhrk&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fp0xiXgENS6TlcamB7j2kVud18dtYs9VNZfx%2FeMiItOdh5R9gTohtnl1hdlfO2BeQKIgecNhpQSnSjDk4ZFjCXBuCsDYrk1xFd8%2BjiftgajXtINDMwKMCF8tXeYA%2FpyvzWb39RtcxOhjNhNtIcLrFvvRfVC2eXcOd0btLWvaUVkriuMSQgcQ%2BPwqhNVevgWi3vNk8jgzQr4FzuU4BvFl3CAPzQ1v6aPe7LcIhRyFJHVqHfrOxxhpHpMNc3uPE0L4aQ%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "Owner Manual for 2006 BMW Z4 Owner's Manual Factory Glovebox Book"
+                - link "watch Owner Manual for 2006 BMW Z4 Owner's Manual Factory Glovebox Book" [ref=e2618] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=155706902026&pt=null&srt=01000b00000050f9a0a93fc48611cbd7a2d0d80b2d3fa7ef89edd97bf340e6932e00a352bd8e3054494779a2ad9ccd992f345f3cc823a0c238fe18514a8b3fee9c590d27c8d95b337766aad5009cbfea47a8d2fe29c44d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2619]:
+                    - img
+              - generic [ref=e2620]:
+                - generic [ref=e2621]:
+                  - 'link "Owner Manual for 2006 BMW Z4 Owner''s Manual Factory Glovebox Book (For: BMW) Opens in a new window or tab" [ref=e2622] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/155706902026?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBF2XEN6N8YRQ8AQN46&hash=item2440dac60a:g:UDcAAOSwJSJmzhrk&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fp0xiXgENS6TlcamB7j2kVud18dtYs9VNZfx%2FeMiItOdh5R9gTohtnl1hdlfO2BeQKIgecNhpQSnSjDk4ZFjCXBuCsDYrk1xFd8%2BjiftgajXtINDMwKMCF8tXeYA%2FpyvzWb39RtcxOhjNhNtIcLrFvvRfVC2eXcOd0btLWvaUVkriuMSQgcQ%2BPwqhNVevgWi3vNk8jgzQr4FzuU4BvFl3CAPzQ1v6aPe7LcIhRyFJHVqHfrOxxhpHpMNc3uPE0L4aQ%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - 'heading "Owner Manual for 2006 BMW Z4 Owner''s Manual Factory Glovebox Book (For: BMW) Opens in a new window or tab" [level=3] [ref=e2623]':
+                      - text: "Owner Manual for 2006 BMW Z4 Owner's Manual Factory Glovebox Book (For: BMW)"
+                      - generic [ref=e2624]: Opens in a new window or tab
+                  - generic [ref=e2626]: Brand New
+                - generic [ref=e2627]:
+                  - generic [ref=e2628]:
+                    - generic [ref=e2629]: $69.95
+                    - generic [ref=e2630]: Buy It Now
+                    - generic [ref=e2631]: +$30.74 delivery
+                    - generic [ref=e2632]: Located in United States
+                    - generic [ref=e2633]: Benefits charity
+                    - generic [ref=e2634]: Last one
+                  - generic [ref=e2636]: owner-manual-network 99.7% positive (8.6K)
+                - generic [ref=e2637]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2638]: Sponsored
+          - listitem [ref=e2639]:
+            - generic [ref=e2640]:
+              - generic [ref=e2642]:
+                - link "Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual" [ref=e2646] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/287107458864?_skw=BMW+manual&itmmeta=01KG5PXRBFH6STVZBDT14T2E5V&hash=item42d8f02730:g:HqIAAeSwq~ppev9G&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fq8I0JxQBxkMj9%2FFO51e08D8ukXXcpEGsp%2BA%2Flu1vaMbBUcd3gsqrrS2YxYhueTGtBQnGWyWOMZQpWGBCzO5fP8HXRu1J7LPW5VZw5hw8S8weX48whFpX362ZFai1CrM9pdUnTnhfUlGQiwPTTe7R6AmF66Aa%2BqCKA24rVJ1tNDyf5779dnUvfrC9FxXB7MPD6CegVVjh2n4%2BbtjQZlfkyM823POsFui0%2FU0aKWs9qkrg%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual"
+                - link "watch Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual" [ref=e2648] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=287107458864&pt=null&srt=01000b000000503c609d337ded0cd5f6af3c9736c2e82321628eff724104c619b8780d823f0d69197b053335f2d5b25dc97a0fb5712ca002c536d793f9ce54513fbc832289709475be79a981e010ec2340d36b7e1058ee&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2649]:
+                    - img
+                - button "Open product gallery Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual" [ref=e2650]:
+                  - img
+              - generic [ref=e2651]:
+                - generic [ref=e2652]:
+                  - link "New Listing Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual Opens in a new window or tab" [ref=e2653] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287107458864?_skw=BMW+manual&itmmeta=01KG5PXRBFH6STVZBDT14T2E5V&hash=item42d8f02730:g:HqIAAeSwq~ppev9G&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fq8I0JxQBxkMj9%2FFO51e08D8ukXXcpEGsp%2BA%2Flu1vaMbBUcd3gsqrrS2YxYhueTGtBQnGWyWOMZQpWGBCzO5fP8HXRu1J7LPW5VZw5hw8S8weX48whFpX362ZFai1CrM9pdUnTnhfUlGQiwPTTe7R6AmF66Aa%2BqCKA24rVJ1tNDyf5779dnUvfrC9FxXB7MPD6CegVVjh2n4%2BbtjQZlfkyM823POsFui0%2FU0aKWs9qkrg%3D%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "New Listing Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual Opens in a new window or tab" [level=3] [ref=e2654]:
+                      - generic [ref=e2655]: New Listing
+                      - text: Vintage 1991 Clymer 1985-1989 BMW K75 & K100 Service Repair Workshop Manual
+                      - generic [ref=e2656]: Opens in a new window or tab
+                  - generic [ref=e2658]: Pre-Owned
+                - generic [ref=e2659]:
+                  - generic [ref=e2660]:
+                    - generic [ref=e2661]: $21.12
+                    - generic [ref=e2662]:
+                      - text: 0 bids ·
+                      - generic [ref=e2663]:
+                        - generic [ref=e2664]: Time left
+                        - generic [ref=e2665]: 9d 12h left
+                        - generic [ref=e2666]: (02/08, 02:20 AM)
+                    - generic [ref=e2667]: +$54.68 delivery
+                    - generic [ref=e2668]: Located in Australia
+                  - generic [ref=e2670]: chequered.past 99.9% positive (12.1K)
+                - generic [ref=e2671]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2672]: Sponsored
+          - listitem [ref=e2673]:
+            - generic [ref=e2674]:
+              - generic [ref=e2676]:
+                - link "BMW E34 M5 Style Shift Surround black left Hand Drive Manual abs plastic" [ref=e2680] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/352702954333?_skw=BMW+manual&itmmeta=01KG5PXRBF29A3H6MSHDZY6T0E&hash=item521ebbfb5d:g:FZYAAOSw5W5j6VcH&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrcLDKgei%2FjYKCQWER7Rq9BJ%2BwPjHm2v%2BJr8zGZKXG1YSPDdgmIzJM2rNQDgGRloLjR9T%2F7x31wyI%2FKeatNeWygZjIJTl6WdalnGEbIyz4YghStuJFtMAH8titOfPbFA6BJsSLbufa5sSBp26GfUSoXRt6HGJo8LiGpOpeFn2F7ovHAnD8LCsTH%2FFtS%2BOGikg9nIqN%2Bpi1g1lfGrp271kD4j1UzFMw%2BAvoBpgKDUqs5T2EbNA%2BAMt1UOqzjDDT1E%2BI%3D%7Ctkp%3ABk9SR_qF97aBZw
+                  - img "BMW E34 M5 Style Shift Surround black left Hand Drive Manual abs plastic"
+                - link "watch BMW E34 M5 Style Shift Surround black left Hand Drive Manual abs plastic" [ref=e2682] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=352702954333&pt=null&srt=01000b00000050fc913a603ceaa904dc96f9d20d144c6f9392931311f15fa810b94f413b2c3773ef59c1a68d30a533100884a9a560c24398bd424454a6d1b5d99c76ea66f1c82a223a734b7373eb1e85a6a01cf6b9843d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2683]:
+                    - img
+              - generic [ref=e2684]:
+                - generic [ref=e2685]:
+                  - link "BMW E34 M5 Style Shift Surround black left Hand Drive Manual abs plastic Opens in a new window or tab" [ref=e2686] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/352702954333?_skw=BMW+manual&itmmeta=01KG5PXRBF29A3H6MSHDZY6T0E&hash=item521ebbfb5d:g:FZYAAOSw5W5j6VcH&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrcLDKgei%2FjYKCQWER7Rq9BJ%2BwPjHm2v%2BJr8zGZKXG1YSPDdgmIzJM2rNQDgGRloLjR9T%2F7x31wyI%2FKeatNeWygZjIJTl6WdalnGEbIyz4YghStuJFtMAH8titOfPbFA6BJsSLbufa5sSBp26GfUSoXRt6HGJo8LiGpOpeFn2F7ovHAnD8LCsTH%2FFtS%2BOGikg9nIqN%2Bpi1g1lfGrp271kD4j1UzFMw%2BAvoBpgKDUqs5T2EbNA%2BAMt1UOqzjDDT1E%2BI%3D%7Ctkp%3ABk9SR_qF97aBZw
+                    - heading "BMW E34 M5 Style Shift Surround black left Hand Drive Manual abs plastic Opens in a new window or tab" [level=3] [ref=e2687]:
+                      - text: BMW E34 M5 Style Shift Surround black left Hand Drive Manual abs plastic
+                      - generic [ref=e2688]: Opens in a new window or tab
+                  - generic [ref=e2690]: Brand New
+                - generic [ref=e2691]:
+                  - generic [ref=e2692]:
+                    - generic [ref=e2693]:
+                      - text: $30.16
+                      - text: $31.75
+                    - generic [ref=e2694]: Buy It Now
+                    - generic [ref=e2695]: +$15.00 delivery
+                    - generic [ref=e2696]: Located in Ukraine
+                    - generic [ref=e2697]: Free returns
+                    - generic [ref=e2698]: 230 sold
+                  - generic [ref=e2700]: zavizion_denis 100% positive (1.2K)
+                - generic [ref=e2701]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading [level=6]:
+                          - generic [ref=e2702]: Sponsored
+          - listitem [ref=e2703]:
+            - generic [ref=e2704]:
+              - generic [ref=e2706]:
+                - link "BMW Z4 2002-2008 Factory Repair Manual USB" [ref=e2710] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/394419938015?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBF68S0C9WVCQYXJ60D&hash=item5bd542a2df:g:hQ4AAOSwMthjwjIH&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FoiW6AkGBQjtlZ074io%2BrV5AtdJCISXNm6PrNoTqrgL5sEHuP8UT2QTM%2FDa%2BZH%2FiD4gqx5gnxQ3mqdTFKwAyq4juTV1R%2FR9nOrpGKkHL1jmoVKAoUMJ0ZQuk1y5hDxuypNEnVRmILp%2F8LmjM6b0GmdLD29ur2SNdxQdRxnOUMQQJaNrJy%2Fy8xf5N%2BvrPZmrFwAIJZO55GIN9W4KyiDdCFvpZeOhw5P9m%2Fay9HVZIDRNcIZcRh2grJD4XOgbxAdRyiim%2Fwp1IqNGAJWMxXD6o273%7Ctkp%3ABFBM-oX3toFn
+                  - img "BMW Z4 2002-2008 Factory Repair Manual USB"
+                - link "watch BMW Z4 2002-2008 Factory Repair Manual USB" [ref=e2712] [cursor=pointer]:
+                  - /url: https://www.ebay.com/myb/WatchListAdd?item=394419938015&pt=null&srt=01000b00000050d18a49a59eb3395acc8a67f06da6953a51648fb0c4950f704d08f27bb27f70ee4e106f14818ebde16818ed305b0f39b50cd5ccde5b2fda38a8024bfe3a2e4ab94ca3b850914b8bb0b1a48704ac7e1184&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DBMW%2Bmanual%26_sacat%3D0%26_from%3DR40
+                  - generic [ref=e2713]:
+                    - img
+              - generic [ref=e2714]:
+                - generic [ref=e2715]:
+                  - 'link "BMW Z4 2002-2008 Factory Repair Manual USB (For: BMW) Opens in a new window or tab" [ref=e2716] [cursor=pointer]':
+                    - /url: https://www.ebay.com/itm/394419938015?fits=Make%3ABMW&_skw=BMW+manual&itmmeta=01KG5PXRBF68S0C9WVCQYXJ60D&hash=item5bd542a2df:g:hQ4AAOSwMthjwjIH&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FoiW6AkGBQjtlZ074io%2BrV5AtdJCISXNm6PrNoTqrgL5sEHuP8UT2QTM%2FDa%2BZH%2FiD4gqx5gnxQ3mqdTFKwAyq4juTV1R%2FR9nOrpGKkHL1jmoVKAoUMJ0ZQuk1y5hDxuypNEnVRmILp%2F8LmjM6b0GmdLD29ur2SNdxQdRxnOUMQQJaNrJy%2Fy8xf5N%2BvrPZmrFwAIJZO55GIN9W4KyiDdCFvpZeOhw5P9m%2Fay9HVZIDRNcIZcRh2grJD4XOgbxAdRyiim%2Fwp1IqNGAJWMxXD6o273%7Ctkp%3ABFBM-oX3toFn
+                    - 'heading "BMW Z4 2002-2008 Factory Repair Manual USB (For: BMW) Opens in a new window or tab" [level=3] [ref=e2717]':
+                      - text: "BMW Z4 2002-2008 Factory Repair Manual USB (For: BMW)"
+                      - generic [ref=e2718]: Opens in a new window or tab
+                  - generic [ref=e2720]: Brand New
+                - generic [ref=e2721]:
+                  - generic [ref=e2722]:
+                    - generic [ref=e2723]: $16.49
+                    - generic [ref=e2724]: Buy It Now
+                    - generic [ref=e2725]: +$14.00 delivery
+                    - generic [ref=e2726]: Located in United States
+                    - generic [ref=e2727]: Almost gone
+                    - generic [ref=e2728]: 61 sold
+                  - generic [ref=e2730]: vort_8275 97.1% positive (8.6K)
+                - generic [ref=e2731]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2732]: Sponsored
+          - listitem [ref=e2733]:
+            - generic [ref=e2734]:
+              - link "BMW 2 SERIES (F45) ACTIVE TOURER - FACTORY workshop service MANUAL" [ref=e2740] [cursor=pointer]:
+                - /url: https://www.ebay.com/itm/167893977940?_skw=BMW+manual&itmmeta=01KG5PXRBFB83F4024NKPZCE63&hash=item271742cb54:g:52YAAeSwLSdpAx4E&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Fo5G42GwJJhyCfws2fk0lZ%2FLYbUOjsdTeF1cWN0RJqyjHt0xClFZjxoTvWWQ6Cud7WhEqZSl8v38Od0JbgbBJ%2BcksvmmtdJUKcezKjvnBdMTrqTjKHtiaSsFwTNanYPVdfWfHEOcU29kc2JTLgo7Y7xMHjVMAV67ftNz7EgXJpoEW0KLXipdZWLix3VaP25y72VirM90IAFGGf%2BLZqiSwN%2FETnw68Qh5PgjU%2F2O%2FvPCaPg%2BxoZJaBV1f9HR2mTQyrwDcpDUbg%2Fi1EYAsmLQovol%7Ctkp%3ABFBM-oX3toFn
+                - img "BMW 2 SERIES (F45) ACTIVE TOURER - FACTORY workshop service MANUAL"
+              - generic [ref=e2741]:
+                - generic [ref=e2742]:
+                  - link "BMW 2 SERIES (F45) ACTIVE TOURER - FACTORY workshop service MANUAL Opens in a new window or tab" [ref=e2743] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/167893977940?_skw=BMW+manual&itmmeta=01KG5PXRBFB83F4024NKPZCE63&hash=item271742cb54:g:52YAAeSwLSdpAx4E&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2Fo5G42GwJJhyCfws2fk0lZ%2FLYbUOjsdTeF1cWN0RJqyjHt0xClFZjxoTvWWQ6Cud7WhEqZSl8v38Od0JbgbBJ%2BcksvmmtdJUKcezKjvnBdMTrqTjKHtiaSsFwTNanYPVdfWfHEOcU29kc2JTLgo7Y7xMHjVMAV67ftNz7EgXJpoEW0KLXipdZWLix3VaP25y72VirM90IAFGGf%2BLZqiSwN%2FETnw68Qh5PgjU%2F2O%2FvPCaPg%2BxoZJaBV1f9HR2mTQyrwDcpDUbg%2Fi1EYAsmLQovol%7Ctkp%3ABFBM-oX3toFn
+                    - heading "BMW 2 SERIES (F45) ACTIVE TOURER - FACTORY workshop service MANUAL Opens in a new window or tab" [level=3] [ref=e2744]:
+                      - text: BMW 2 SERIES (F45) ACTIVE TOURER - FACTORY workshop service MANUAL
+                      - generic [ref=e2745]: Opens in a new window or tab
+                  - generic [ref=e2747]: Brand New
+                - generic [ref=e2748]:
+                  - generic [ref=e2749]:
+                    - generic [ref=e2750]: $17.25 to $110.45
+                    - generic [ref=e2751]: Buy It Now
+                    - generic [ref=e2752]: +$29.85 shipping estimate
+                    - generic [ref=e2753]: Located in United Kingdom
+                  - generic [ref=e2754]:
+                    - generic [ref=e2755]: Customs services and international tracking provided
+                    - generic [ref=e2756]: manual_prints 99.7% positive (8.6K)
+                - generic [ref=e2757]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - heading "Sponsored" [level=6]:
+                          - generic [ref=e2758]: Sponsored
+          - listitem [ref=e2759]:
+            - generic [ref=e2760]:
+              - navigation "Results Pagination - Page 1" [ref=e2762]:
+                - status:
+                  - heading "Results Pagination - Page 1" [level=2] [ref=e2763]
+                - button "Go to previous search page" [disabled]:
+                  - img
+                - list [ref=e2764]:
+                  - listitem [ref=e2765]:
+                    - link "1" [ref=e2766] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&_pgn=1
+                  - listitem [ref=e2767]:
+                    - link "2" [ref=e2768] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&_pgn=2
+                  - listitem [ref=e2769]:
+                    - link "3" [ref=e2770] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&_pgn=3
+                  - listitem [ref=e2771]:
+                    - link "4" [ref=e2772] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&_pgn=4
+                  - listitem [ref=e2773]:
+                    - link "5" [ref=e2774] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&_pgn=5&rt=nc
+                - link "Go to next search page" [ref=e2775] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=BMW+manual&_sacat=0&_from=R40&_pgn=2
+                  - img
+              - generic [ref=e2776]:
+                - generic [ref=e2777]: Items Per Page
+                - group "Items Per Page" [ref=e2778]:
+                  - button "60" [ref=e2779]:
+                    - generic [ref=e2780]:
+                      - generic [ref=e2781]: "60"
+                      - img
+      - generic [ref=e2783]:
+        - generic [ref=e2784]:
+          - heading "Related Searches" [level=2] [ref=e2785]
+          - group "Related Searches" [ref=e2788]:
+            - generic [ref=e2789]:
+              - button "Go to previous slide - Related Searches" [disabled] [ref=e2790]:
+                - img
+              - list [ref=e2792]:
+                - listitem [ref=e2793]:
+                  - link "bmw manual transmission" [ref=e2795] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=bmw+manual+transmission
+                    - generic [ref=e2796]: bmw manual transmission
+                - listitem [ref=e2797]:
+                  - link "bmw motorcycle manual" [ref=e2799] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=bmw+motorcycle+manual
+                    - generic [ref=e2800]: bmw motorcycle manual
+                - listitem [ref=e2801]:
+                  - link "bmw e30 manual transmission" [ref=e2803] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=bmw+e30+manual+transmission
+                    - generic [ref=e2804]: bmw e30 manual transmission
+              - button "Go to next slide - Related Searches" [disabled] [ref=e2805]:
+                - img
+        - img "Busy" [ref=e2808]:
+          - img
+  - generic [ref=e2809]:
+    - contentinfo [ref=e2812]:
+      - list [ref=e2813]:
+        - listitem [ref=e2814]:
+          - link "About eBay" [ref=e2815] [cursor=pointer]:
+            - /url: https://www.ebayinc.com
+        - listitem [ref=e2816]:
+          - link "Announcements" [ref=e2817] [cursor=pointer]:
+            - /url: https://community.ebay.com/t5/Announcements/bg-p/Announcements
+        - listitem [ref=e2818]:
+          - link "Community" [ref=e2819] [cursor=pointer]:
+            - /url: https://community.ebay.com
+        - listitem [ref=e2820]:
+          - link "Security Center" [ref=e2821] [cursor=pointer]:
+            - /url: https://pages.ebay.com/securitycenter/index.html
+        - listitem [ref=e2822]:
+          - link "Seller Center" [ref=e2823] [cursor=pointer]:
+            - /url: https://www.ebay.com/sellercenter
+        - listitem [ref=e2824]:
+          - link "Policies" [ref=e2825] [cursor=pointer]:
+            - /url: https://www.ebay.com/help/policies/default/ebays-rules-policies?id=4205
+        - listitem [ref=e2826]:
+          - link "Affiliates" [ref=e2827] [cursor=pointer]:
+            - /url: https://partnernetwork.ebay.com/
+        - listitem [ref=e2828]:
+          - link "Help & Contact" [ref=e2829] [cursor=pointer]:
+            - /url: https://www.ebay.com/help/home
+        - listitem [ref=e2830]:
+          - link "Site Map" [ref=e2831] [cursor=pointer]:
+            - /url: https://pages.ebay.com/sitemap.html
+      - generic [ref=e2832]:
+        - text: Copyright © 1995-2026 eBay Inc. All Rights Reserved.
+        - link "Accessibility" [ref=e2833] [cursor=pointer]:
+          - /url: https://www.ebayinc.com/accessibility/
+        - text: ","
+        - link "User Agreement" [ref=e2834] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259
+        - text: ","
+        - link "Privacy" [ref=e2835] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260
+        - text: ","
+        - link "Consumer Health Data" [ref=e2836] [cursor=pointer]:
+          - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/consumer-health-data-privacy-policy/
+        - text: ","
+        - link "Payments Terms of Use" [ref=e2837] [cursor=pointer]:
+          - /url: https://pages.ebay.com/payment/2.0/terms.html
+        - text: ","
+        - link "Cookies" [ref=e2838] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/policies/member-behaviour-policies/ebay-cookie-notice?id=4267
+        - text: ","
+        - link "CA Privacy Notice" [ref=e2839] [cursor=pointer]:
+          - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/state-privacy-disclosures/#california
+        - text: ","
+        - link "Your Privacy Choices" [ref=e2840] [cursor=pointer]:
+          - /url: https://www.ebay.com/adchoice/ccpa
+        - text: and
+        - link "AdChoice" [ref=e2841] [cursor=pointer]:
+          - /url: https://www.ebay.com/adchoice
+          - text: AdChoice
+          - img
+    - generic [ref=e2843]:
+      - link "*Learn about pricing" [ref=e2845] [cursor=pointer]:
+        - /url: https://pages.ebay.com/buy/popup/pricing.html
+      - generic [ref=e2846]: "This page was last updated: Jan-29 13:25. Number of bids and bid amounts may be slightly out of date. See each listing for international shipping options and costs."
+  - img
+```

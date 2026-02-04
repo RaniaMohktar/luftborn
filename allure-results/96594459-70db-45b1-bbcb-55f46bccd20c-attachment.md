@@ -1,0 +1,3777 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - img
+  - img
+  - banner [ref=e5]:
+    - link "Skip to main content" [ref=e7] [cursor=pointer]:
+      - /url: "#mainContent"
+    - navigation [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e11]:
+          - text: Hi!
+          - link "Sign in" [ref=e12] [cursor=pointer]:
+            - /url: https://signin.ebay.com/ws/eBayISAPI.dll?SignIn&sgfl=gh&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40%26_trksid%3Dm570.l1313
+          - generic [ref=e13]:
+            - text: or
+            - link "register" [ref=e14] [cursor=pointer]:
+              - /url: https://signup.ebay.com/pa/crte?ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40%26_trksid%3Dm570.l1313
+        - link "Daily Deals" [ref=e16] [cursor=pointer]:
+          - /url: https://www.ebay.com/deals
+        - link "Brand Outlet" [ref=e18] [cursor=pointer]:
+          - /url: https://www.ebay.com/b/Brand-Outlet/bn_7115532402
+        - link "Gift Cards" [ref=e20] [cursor=pointer]:
+          - /url: https://www.ebay.com/giftcards
+        - link "Help & Contact" [ref=e22] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/home
+      - generic [ref=e23]:
+        - button "Ship to" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: Ship to
+        - link "Sell" [ref=e28] [cursor=pointer]:
+          - /url: https://www.ebay.com/sl/sell
+        - generic [ref=e29]:
+          - link "Watchlist" [ref=e30] [cursor=pointer]:
+            - /url: https://www.ebay.com/mye/myebay/watchlist
+            - generic [ref=e31]: Watchlist
+            - img
+          - button "Expand Watch List" [ref=e32]
+        - generic [ref=e33]:
+          - link "My eBay" [ref=e34] [cursor=pointer]:
+            - /url: https://www.ebay.com/mys/home?source=GBH
+            - generic [ref=e35]: My eBay
+            - img
+          - button "Expand My eBay" [ref=e36]
+        - button "Expand Notifications" [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: Expand Notifications
+          - img
+        - generic [ref=e42]:
+          - link "Your shopping cart contains 0 items" [ref=e43] [cursor=pointer]:
+            - /url: https://cart.ebay.com
+            - generic "Your shopping cart contains 0 items" [ref=e44]:
+              - img
+          - button "Expand Cart" [ref=e45]
+    - generic [ref=e46]:
+      - generic [ref=e47]:
+        - link "eBay Home" [ref=e48] [cursor=pointer]:
+          - /url: https://www.ebay.com
+          - img "eBay Home" [ref=e49]
+        - button "Shop by category" [ref=e57] [cursor=pointer]:
+          - generic [ref=e58]: Shop by category
+          - img
+      - generic [ref=e59]:
+        - status [ref=e60]
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - combobox "Search for anything" [ref=e64]: Chevrolet
+            - img
+          - combobox "Select a category for search" [ref=e65]:
+            - option "Chevrolet" [selected]
+            - option "└ Cars & Trucks"
+            - option "└ eBay Motors"
+            - option "All Categories"
+            - option "Antiques"
+            - option "Art"
+            - option "Baby"
+            - option "Books & Magazines"
+            - option "Business & Industrial"
+            - option "Cameras & Photo"
+            - option "Cell Phones & Accessories"
+            - option "Clothing, Shoes & Accessories"
+            - option "Coins & Paper Money"
+            - option "Collectibles"
+            - option "Computers/Tablets & Networking"
+            - option "Consumer Electronics"
+            - option "Crafts"
+            - option "Dolls & Bears"
+            - option "Entertainment Memorabilia"
+            - option "Everything Else"
+            - option "Gift Cards & Coupons"
+            - option "Health & Beauty"
+            - option "Home & Garden"
+            - option "Jewelry & Watches"
+            - option "Movies & TV"
+            - option "Music"
+            - option "Musical Instruments & Gear"
+            - option "Pet Supplies"
+            - option "Pottery & Glass"
+            - option "Real Estate"
+            - option "Specialty Services"
+            - option "Sporting Goods"
+            - option "Sports Mem, Cards & Fan Shop"
+            - option "Stamps"
+            - option "Tickets & Experiences"
+            - option "Toys & Hobbies"
+            - option "Travel"
+            - option "Video Games & Consoles"
+        - generic [ref=e66]:
+          - button "Search" [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]: Search
+          - link "Advanced" [ref=e69] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/ebayadvsearch?_nkw=Chevrolet&_sacat=0&_from=R40&_trksid=m570.l1313
+  - generic [ref=e70]:
+    - generic [ref=e71]:
+      - generic [ref=e72]:
+        - text: "Related:"
+        - generic [ref=e73]:
+          - link "ford" [ref=e74] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=ford&_sop=12
+          - link "chevrolet corvette" [ref=e75] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=chevrolet+corvette&_sop=12
+          - link "gmc" [ref=e76] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=gmc&_sop=12
+          - link "chevrolet camaro" [ref=e77] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=chevrolet+camaro&_sop=12
+          - link "dodge" [ref=e78] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=dodge&_sop=12
+          - link "chevrolet impala" [ref=e79] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=chevrolet+impala&_sop=12
+          - link "pontiac" [ref=e80] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=pontiac&_sop=12
+          - link "chevrolet chevelle" [ref=e81] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=chevrolet+chevelle&_sop=12
+          - link "cadillac" [ref=e82] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=cadillac&_sop=12
+          - link "chevrolet c10" [ref=e83] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=chevrolet+c10&_sop=12
+          - link "chevrolet bel air" [ref=e84] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=chevrolet+bel+air&_sop=12
+          - link "buick" [ref=e85] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/i.html?_nkw=buick&_sop=12
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - checkbox "Include description" [ref=e89]
+          - generic [ref=e90]:
+            - img
+        - text: Include description
+    - generic [ref=e92]:
+      - heading "Filter" [level=2] [ref=e93]
+      - list [ref=e94]:
+        - listitem [ref=e95]:
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - heading "Category" [level=3] [ref=e98]:
+                - button "Category" [expanded] [ref=e99] [cursor=pointer]:
+                  - text: Category
+                  - generic [ref=e100]:
+                    - img
+              - list [ref=e102]:
+                - listitem [ref=e103]:
+                  - link "All" [ref=e104] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_from=R40&_oac=1
+                  - list [ref=e105]:
+                    - listitem [ref=e106]:
+                      - link "eBay Motors" [ref=e107] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/6000/i.html?_nkw=Chevrolet&_from=R40
+                    - listitem [ref=e108]:
+                      - link "Cars & Trucks" [ref=e109] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/6001/i.html?_nkw=Chevrolet&_from=R40
+                    - listitem [ref=e110]:
+                      - generic [ref=e111]:
+                        - generic [ref=e112]: Selected category
+                        - text: Chevrolet
+                      - list [ref=e113]:
+                        - listitem [ref=e114]:
+                          - link "Other" [ref=e115] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6173/i.html?_nkw=Chevrolet&_from=R40
+                        - listitem [ref=e116]:
+                          - link "Corvette" [ref=e117] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6168/i.html?_nkw=Chevrolet&_from=R40
+                        - listitem [ref=e118]:
+                          - link "Camaro" [ref=e119] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6161/i.html?_nkw=Chevrolet&_from=R40
+                        - listitem [ref=e120]:
+                          - link "Impala" [ref=e121] [cursor=pointer]:
+                            - /url: https://www.ebay.com/sch/6169/i.html?_nkw=Chevrolet&_from=R40
+                        - listitem [ref=e122]:
+                          - button "More of category - Chevrolet" [ref=e124] [cursor=pointer]:
+                            - generic [ref=e125]: More
+                            - generic [ref=e126]:
+                              - img
+                    - listitem [ref=e127]:
+                      - link "Toys & Hobbies" [ref=e128] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/220/i.html?_nkw=Chevrolet&_from=R40
+                    - listitem [ref=e129]:
+                      - link "Clothing, Shoes & Accessories" [ref=e130] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/11450/i.html?_nkw=Chevrolet&_from=R40
+                    - listitem [ref=e131]:
+                      - link "Collectibles" [ref=e132] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/1/i.html?_nkw=Chevrolet&_from=R40
+                    - listitem [ref=e133]:
+                      - button "Show more - All" [ref=e135] [cursor=pointer]:
+                        - generic [ref=e136]: Show More
+                        - generic [ref=e137]:
+                          - img
+            - listitem [ref=e138]:
+              - button "Update your location Shipping to Egypt" [ref=e142] [cursor=pointer]:
+                - generic [ref=e143]: Update your location
+                - img
+                - text: Shipping to
+                - generic [ref=e144]: Egypt
+            - listitem [ref=e145]:
+              - heading "Shipping and pickup" [level=3] [ref=e146]:
+                - button "Shipping and pickup" [expanded] [ref=e147] [cursor=pointer]:
+                  - text: Shipping and pickup
+                  - generic [ref=e148]:
+                    - img
+              - list [ref=e150]:
+                - listitem [ref=e151]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - checkbox
+                        - generic:
+                          - img
+                      - generic:
+                        - generic:
+                          - generic: Arrives in 2-4 days
+                - listitem [ref=e152]:
+                  - link "Free International Shipping" [ref=e154] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_FS=1
+                    - generic [ref=e155]:
+                      - generic [ref=e156]:
+                        - checkbox [ref=e157]
+                        - generic [ref=e158]:
+                          - img
+                      - generic [ref=e161]: Free International Shipping
+                - listitem [ref=e164]:
+                  - generic [ref=e166] [cursor=pointer]:
+                    - generic [ref=e167]:
+                      - checkbox [ref=e168]
+                      - generic [ref=e169]:
+                        - img
+                    - button "Local Pickup" [ref=e170]:
+                      - generic [ref=e172]: Local Pickup
+            - listitem [ref=e173]:
+              - list [ref=e174]:
+                - listitem [ref=e175]:
+                  - heading "Model Year" [level=3] [ref=e176]:
+                    - button "Model Year" [expanded] [ref=e177] [cursor=pointer]:
+                      - text: Model Year
+                      - generic [ref=e178]:
+                        - img
+                  - generic [ref=e179]:
+                    - list [ref=e180]:
+                      - listitem [ref=e181]:
+                        - link "1955 (10) Items" [ref=e183] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1955&_dcat=5346
+                          - generic [ref=e184]:
+                            - generic [ref=e185]:
+                              - checkbox [ref=e186]
+                              - generic [ref=e187]:
+                                - img
+                            - generic [ref=e189]:
+                              - generic [ref=e190]:
+                                - text: "1955"
+                                - generic [ref=e191]: (10) Items
+                              - generic [ref=e193]: (10)
+                      - listitem [ref=e194]:
+                        - link "1957 (9) Items" [ref=e196] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1957&_dcat=5346
+                          - generic [ref=e197]:
+                            - generic [ref=e198]:
+                              - checkbox [ref=e199]
+                              - generic [ref=e200]:
+                                - img
+                            - generic [ref=e202]:
+                              - generic [ref=e203]:
+                                - text: "1957"
+                                - generic [ref=e204]: (9) Items
+                              - generic [ref=e206]: (9)
+                      - listitem [ref=e207]:
+                        - link "1970 (31) Items" [ref=e209] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1970&_dcat=5346
+                          - generic [ref=e210]:
+                            - generic [ref=e211]:
+                              - checkbox [ref=e212]
+                              - generic [ref=e213]:
+                                - img
+                            - generic [ref=e215]:
+                              - generic [ref=e216]:
+                                - text: "1970"
+                                - generic [ref=e217]: (31) Items
+                              - generic [ref=e219]: (31)
+                      - listitem [ref=e220]:
+                        - link "1969 (37) Items" [ref=e222] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1969&_dcat=5346
+                          - generic [ref=e223]:
+                            - generic [ref=e224]:
+                              - checkbox [ref=e225]
+                              - generic [ref=e226]:
+                                - img
+                            - generic [ref=e228]:
+                              - generic [ref=e229]:
+                                - text: "1969"
+                                - generic [ref=e230]: (37) Items
+                              - generic [ref=e232]: (37)
+                      - listitem [ref=e233]:
+                        - link "1972 (25) Items" [ref=e235] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1972&_dcat=5346
+                          - generic [ref=e236]:
+                            - generic [ref=e237]:
+                              - checkbox [ref=e238]
+                              - generic [ref=e239]:
+                                - img
+                            - generic [ref=e241]:
+                              - generic [ref=e242]:
+                                - text: "1972"
+                                - generic [ref=e243]: (25) Items
+                              - generic [ref=e245]: (25)
+                      - listitem [ref=e246]:
+                        - link "1956 (9) Items" [ref=e248] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1956&_dcat=5346
+                          - generic [ref=e249]:
+                            - generic [ref=e250]:
+                              - checkbox [ref=e251]
+                              - generic [ref=e252]:
+                                - img
+                            - generic [ref=e254]:
+                              - generic [ref=e255]:
+                                - text: "1956"
+                                - generic [ref=e256]: (9) Items
+                              - generic [ref=e258]: (9)
+                      - listitem [ref=e259]:
+                        - link "1967 (29) Items" [ref=e261] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1967&_dcat=5346
+                          - generic [ref=e262]:
+                            - generic [ref=e263]:
+                              - checkbox [ref=e264]
+                              - generic [ref=e265]:
+                                - img
+                            - generic [ref=e267]:
+                              - generic [ref=e268]:
+                                - text: "1967"
+                                - generic [ref=e269]: (29) Items
+                              - generic [ref=e271]: (29)
+                      - listitem [ref=e272]:
+                        - link "2022 (16) Items" [ref=e274] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=2022&_dcat=5346
+                          - generic [ref=e275]:
+                            - generic [ref=e276]:
+                              - checkbox [ref=e277]
+                              - generic [ref=e278]:
+                                - img
+                            - generic [ref=e280]:
+                              - generic [ref=e281]:
+                                - text: "2022"
+                                - generic [ref=e282]: (16) Items
+                              - generic [ref=e284]: (16)
+                    - button "see all - Model Year - opens dialog" [ref=e287] [cursor=pointer]:
+                      - generic [ref=e288]: see all
+                - listitem [ref=e289]:
+                  - heading "Body Type" [level=3] [ref=e290]:
+                    - button "Body Type" [expanded] [ref=e291] [cursor=pointer]:
+                      - text: Body Type
+                      - generic [ref=e292]:
+                        - img
+                  - generic [ref=e293]:
+                    - list [ref=e294]:
+                      - listitem [ref=e295]:
+                        - link "Convertible (138) Items" [ref=e297] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Convertible&_dcat=5346
+                          - generic [ref=e298]:
+                            - generic [ref=e299]:
+                              - checkbox [ref=e300]
+                              - generic [ref=e301]:
+                                - img
+                            - generic [ref=e303]:
+                              - generic [ref=e304]:
+                                - text: Convertible
+                                - generic [ref=e305]: (138) Items
+                              - generic [ref=e307]: (138)
+                      - listitem [ref=e308]:
+                        - link "Coupe (211) Items" [ref=e310] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Coupe&_dcat=5346
+                          - generic [ref=e311]:
+                            - generic [ref=e312]:
+                              - checkbox [ref=e313]
+                              - generic [ref=e314]:
+                                - img
+                            - generic [ref=e316]:
+                              - generic [ref=e317]:
+                                - text: Coupe
+                                - generic [ref=e318]: (211) Items
+                              - generic [ref=e320]: (211)
+                      - listitem [ref=e321]:
+                        - link "Crew Cab Pickup (10) Items" [ref=e323] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Crew%2520Cab%2520Pickup&_dcat=5346
+                          - generic [ref=e324]:
+                            - generic [ref=e325]:
+                              - checkbox [ref=e326]
+                              - generic [ref=e327]:
+                                - img
+                            - generic [ref=e329]:
+                              - generic [ref=e330]:
+                                - text: Crew Cab Pickup
+                                - generic [ref=e331]: (10) Items
+                              - generic [ref=e333]: (10)
+                      - listitem [ref=e334]:
+                        - link "Extended Cab Pickup (1) Items" [ref=e336] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Extended%2520Cab%2520Pickup&_dcat=5346
+                          - generic [ref=e337]:
+                            - generic [ref=e338]:
+                              - checkbox [ref=e339]
+                              - generic [ref=e340]:
+                                - img
+                            - generic [ref=e342]:
+                              - generic [ref=e343]:
+                                - text: Extended Cab Pickup
+                                - generic [ref=e344]: (1) Items
+                              - generic [ref=e346]: (1)
+                      - listitem [ref=e347]:
+                        - link "Sedan (22) Items" [ref=e349] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Sedan&_dcat=5346
+                          - generic [ref=e350]:
+                            - generic [ref=e351]:
+                              - checkbox [ref=e352]
+                              - generic [ref=e353]:
+                                - img
+                            - generic [ref=e355]:
+                              - generic [ref=e356]:
+                                - text: Sedan
+                                - generic [ref=e357]: (22) Items
+                              - generic [ref=e359]: (22)
+                      - listitem [ref=e360]:
+                        - link "Standard Cab Pickup (10) Items" [ref=e362] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Standard%2520Cab%2520Pickup&_dcat=5346
+                          - generic [ref=e363]:
+                            - generic [ref=e364]:
+                              - checkbox [ref=e365]
+                              - generic [ref=e366]:
+                                - img
+                            - generic [ref=e368]:
+                              - generic [ref=e369]:
+                                - text: Standard Cab Pickup
+                                - generic [ref=e370]: (10) Items
+                              - generic [ref=e372]: (10)
+                      - listitem [ref=e373]:
+                        - link "SUV (37) Items" [ref=e375] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=SUV&_dcat=5346
+                          - generic [ref=e376]:
+                            - generic [ref=e377]:
+                              - checkbox [ref=e378]
+                              - generic [ref=e379]:
+                                - img
+                            - generic [ref=e381]:
+                              - generic [ref=e382]:
+                                - text: SUV
+                                - generic [ref=e383]: (37) Items
+                              - generic [ref=e385]: (37)
+                      - listitem [ref=e386]:
+                        - link "Wagon (6) Items" [ref=e388] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Wagon&_dcat=5346
+                          - generic [ref=e389]:
+                            - generic [ref=e390]:
+                              - checkbox [ref=e391]
+                              - generic [ref=e392]:
+                                - img
+                            - generic [ref=e394]:
+                              - generic [ref=e395]:
+                                - text: Wagon
+                                - generic [ref=e396]: (6) Items
+                              - generic [ref=e398]: (6)
+                    - button "see all - Body Type - opens dialog" [ref=e401] [cursor=pointer]:
+                      - generic [ref=e402]: see all
+                - listitem [ref=e403]:
+                  - heading "Transmission" [level=3] [ref=e404]:
+                    - button "Transmission" [expanded] [ref=e405] [cursor=pointer]:
+                      - text: Transmission
+                      - generic [ref=e406]:
+                        - img
+                  - list [ref=e408]:
+                    - listitem [ref=e409]:
+                      - link "Automatic (444) Items" [ref=e411] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Transmission=Automatic&_dcat=5346
+                        - generic [ref=e412]:
+                          - generic [ref=e413]:
+                            - checkbox [ref=e414]
+                            - generic [ref=e415]:
+                              - img
+                          - generic [ref=e417]:
+                            - generic [ref=e418]:
+                              - text: Automatic
+                              - generic [ref=e419]: (444) Items
+                            - generic [ref=e421]: (444)
+                    - listitem [ref=e422]:
+                      - link "Manual (200) Items" [ref=e424] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Transmission=Manual&_dcat=5346
+                        - generic [ref=e425]:
+                          - generic [ref=e426]:
+                            - checkbox [ref=e427]
+                            - generic [ref=e428]:
+                              - img
+                          - generic [ref=e430]:
+                            - generic [ref=e431]:
+                              - text: Manual
+                              - generic [ref=e432]: (200) Items
+                            - generic [ref=e434]: (200)
+                    - listitem [ref=e435]:
+                      - link "Not Specified (84) Items" [ref=e437] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Transmission=%21&_dcat=5346
+                        - generic [ref=e438]:
+                          - generic [ref=e439]:
+                            - checkbox [ref=e440]
+                            - generic [ref=e441]:
+                              - img
+                          - generic [ref=e443]:
+                            - generic [ref=e444]:
+                              - text: Not Specified
+                              - generic [ref=e445]: (84) Items
+                            - generic [ref=e447]: (84)
+                - listitem [ref=e448]:
+                  - heading "Drive Type" [level=3] [ref=e449]:
+                    - button "Drive Type" [expanded] [ref=e450] [cursor=pointer]:
+                      - text: Drive Type
+                      - generic [ref=e451]:
+                        - img
+                  - list [ref=e453]:
+                    - listitem [ref=e454]:
+                      - link "2WD (6) Items" [ref=e456] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Drive%2520Type=2WD&_dcat=5346
+                        - generic [ref=e457]:
+                          - generic [ref=e458]:
+                            - checkbox [ref=e459]
+                            - generic [ref=e460]:
+                              - img
+                          - generic [ref=e462]:
+                            - generic [ref=e463]:
+                              - text: 2WD
+                              - generic [ref=e464]: (6) Items
+                            - generic [ref=e466]: (6)
+                    - listitem [ref=e467]:
+                      - link "4WD (33) Items" [ref=e469] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Drive%2520Type=4WD&_dcat=5346
+                        - generic [ref=e470]:
+                          - generic [ref=e471]:
+                            - checkbox [ref=e472]
+                            - generic [ref=e473]:
+                              - img
+                          - generic [ref=e475]:
+                            - generic [ref=e476]:
+                              - text: 4WD
+                              - generic [ref=e477]: (33) Items
+                            - generic [ref=e479]: (33)
+                    - listitem [ref=e480]:
+                      - link "AWD (5) Items" [ref=e482] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Drive%2520Type=AWD&_dcat=5346
+                        - generic [ref=e483]:
+                          - generic [ref=e484]:
+                            - checkbox [ref=e485]
+                            - generic [ref=e486]:
+                              - img
+                          - generic [ref=e488]:
+                            - generic [ref=e489]:
+                              - text: AWD
+                              - generic [ref=e490]: (5) Items
+                            - generic [ref=e492]: (5)
+                    - listitem [ref=e493]:
+                      - link "RWD (309) Items" [ref=e495] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Drive%2520Type=RWD&_dcat=5346
+                        - generic [ref=e496]:
+                          - generic [ref=e497]:
+                            - checkbox [ref=e498]
+                            - generic [ref=e499]:
+                              - img
+                          - generic [ref=e501]:
+                            - generic [ref=e502]:
+                              - text: RWD
+                              - generic [ref=e503]: (309) Items
+                            - generic [ref=e505]: (309)
+                    - listitem [ref=e506]:
+                      - link "FWD (27) Items" [ref=e508] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Drive%2520Type=FWD&_dcat=5346
+                        - generic [ref=e509]:
+                          - generic [ref=e510]:
+                            - checkbox [ref=e511]
+                            - generic [ref=e512]:
+                              - img
+                          - generic [ref=e514]:
+                            - generic [ref=e515]:
+                              - text: FWD
+                              - generic [ref=e516]: (27) Items
+                            - generic [ref=e518]: (27)
+                    - listitem [ref=e519]:
+                      - link "Not Specified (349) Items" [ref=e521] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Drive%2520Type=%21&_dcat=5346
+                        - generic [ref=e522]:
+                          - generic [ref=e523]:
+                            - checkbox [ref=e524]
+                            - generic [ref=e525]:
+                              - img
+                          - generic [ref=e527]:
+                            - generic [ref=e528]:
+                              - text: Not Specified
+                              - generic [ref=e529]: (349) Items
+                            - generic [ref=e531]: (349)
+                - listitem [ref=e532]:
+                  - heading "Model" [level=3] [ref=e533]:
+                    - button "Model" [expanded] [ref=e534] [cursor=pointer]:
+                      - text: Model
+                      - generic [ref=e535]:
+                        - img
+                  - generic [ref=e536]:
+                    - list [ref=e537]:
+                      - listitem [ref=e538]:
+                        - link "Bel Air/150/210 (14) Items" [ref=e540] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Bel%2520Air%252F150%252F210&_dcat=5346
+                          - generic [ref=e541]:
+                            - generic [ref=e542]:
+                              - checkbox [ref=e543]
+                              - generic [ref=e544]:
+                                - img
+                            - generic [ref=e546]:
+                              - generic [ref=e547]:
+                                - text: Bel Air/150/210
+                                - generic [ref=e548]: (14) Items
+                              - generic [ref=e550]: (14)
+                      - listitem [ref=e551]:
+                        - link "C-10 (21) Items" [ref=e553] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=C%252D10&_dcat=5346
+                          - generic [ref=e554]:
+                            - generic [ref=e555]:
+                              - checkbox [ref=e556]
+                              - generic [ref=e557]:
+                                - img
+                            - generic [ref=e559]:
+                              - generic [ref=e560]:
+                                - text: C-10
+                                - generic [ref=e561]: (21) Items
+                              - generic [ref=e563]: (21)
+                      - listitem [ref=e564]:
+                        - link "Camaro (101) Items" [ref=e566] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Camaro&_dcat=5346
+                          - generic [ref=e567]:
+                            - generic [ref=e568]:
+                              - checkbox [ref=e569]
+                              - generic [ref=e570]:
+                                - img
+                            - generic [ref=e572]:
+                              - generic [ref=e573]:
+                                - text: Camaro
+                                - generic [ref=e574]: (101) Items
+                              - generic [ref=e576]: (101)
+                      - listitem [ref=e577]:
+                        - link "Chevelle (50) Items" [ref=e579] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Chevelle&_dcat=5346
+                          - generic [ref=e580]:
+                            - generic [ref=e581]:
+                              - checkbox [ref=e582]
+                              - generic [ref=e583]:
+                                - img
+                            - generic [ref=e585]:
+                              - generic [ref=e586]:
+                                - text: Chevelle
+                                - generic [ref=e587]: (50) Items
+                              - generic [ref=e589]: (50)
+                      - listitem [ref=e590]:
+                        - link "Corvette (213) Items" [ref=e592] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Corvette&_dcat=5346
+                          - generic [ref=e593]:
+                            - generic [ref=e594]:
+                              - checkbox [ref=e595]
+                              - generic [ref=e596]:
+                                - img
+                            - generic [ref=e598]:
+                              - generic [ref=e599]:
+                                - text: Corvette
+                                - generic [ref=e600]: (213) Items
+                              - generic [ref=e602]: (213)
+                      - listitem [ref=e603]:
+                        - link "Impala (40) Items" [ref=e605] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Impala&_dcat=5346
+                          - generic [ref=e606]:
+                            - generic [ref=e607]:
+                              - checkbox [ref=e608]
+                              - generic [ref=e609]:
+                                - img
+                            - generic [ref=e611]:
+                              - generic [ref=e612]:
+                                - text: Impala
+                                - generic [ref=e613]: (40) Items
+                              - generic [ref=e615]: (40)
+                      - listitem [ref=e616]:
+                        - link "Silverado 1500 (21) Items" [ref=e618] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Silverado%25201500&_dcat=5346
+                          - generic [ref=e619]:
+                            - generic [ref=e620]:
+                              - checkbox [ref=e621]
+                              - generic [ref=e622]:
+                                - img
+                            - generic [ref=e624]:
+                              - generic [ref=e625]:
+                                - text: Silverado 1500
+                                - generic [ref=e626]: (21) Items
+                              - generic [ref=e628]: (21)
+                      - listitem [ref=e629]:
+                        - link "Suburban (7) Items" [ref=e631] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model=Suburban&_dcat=5346
+                          - generic [ref=e632]:
+                            - generic [ref=e633]:
+                              - checkbox [ref=e634]
+                              - generic [ref=e635]:
+                                - img
+                            - generic [ref=e637]:
+                              - generic [ref=e638]:
+                                - text: Suburban
+                                - generic [ref=e639]: (7) Items
+                              - generic [ref=e641]: (7)
+                    - button "see all - Model - opens dialog" [ref=e644] [cursor=pointer]:
+                      - generic [ref=e645]: see all
+                - listitem [ref=e646]:
+                  - heading "Fuel Type" [level=3] [ref=e647]:
+                    - button "Fuel Type" [ref=e648] [cursor=pointer]:
+                      - text: Fuel Type
+                      - generic [ref=e649]:
+                        - img
+                - listitem [ref=e650]:
+                  - heading "Exterior Color" [level=3] [ref=e651]:
+                    - button "Exterior Color" [ref=e652] [cursor=pointer]:
+                      - text: Exterior Color
+                      - generic [ref=e653]:
+                        - img
+                - listitem [ref=e654]:
+                  - heading "Interior Color" [level=3] [ref=e655]:
+                    - button "Interior Color" [ref=e656] [cursor=pointer]:
+                      - text: Interior Color
+                      - generic [ref=e657]:
+                        - img
+                - listitem [ref=e658]:
+                  - heading "Vehicle Title" [level=3] [ref=e659]:
+                    - button "Vehicle Title" [ref=e660] [cursor=pointer]:
+                      - text: Vehicle Title
+                      - generic [ref=e661]:
+                        - img
+            - listitem [ref=e662]:
+              - heading "Price" [level=3] [ref=e663]:
+                - button "Price" [expanded] [ref=e664] [cursor=pointer]:
+                  - text: Price
+                  - generic [ref=e665]:
+                    - img
+              - generic [ref=e667]:
+                - list [ref=e669]:
+                  - listitem [ref=e670]:
+                    - link "Under $13,900.00" [ref=e671] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&_udhi=13%2C900
+                      - generic [ref=e672]:
+                        - generic [ref=e673]:
+                          - checkbox [ref=e674]
+                          - generic [ref=e675]:
+                            - img
+                        - generic [ref=e678]: Under $13,900.00
+                  - listitem [ref=e681]:
+                    - link "$13,900.00 to $33,900.00" [ref=e682] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&_udlo=13%2C900&_udhi=33%2C900
+                      - generic [ref=e683]:
+                        - generic [ref=e684]:
+                          - checkbox [ref=e685]
+                          - generic [ref=e686]:
+                            - img
+                        - generic [ref=e689]: $13,900.00 to $33,900.00
+                  - listitem [ref=e692]:
+                    - link "Over $33,900.00" [ref=e693] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&_udlo=33%2C900
+                      - generic [ref=e694]:
+                        - generic [ref=e695]:
+                          - checkbox [ref=e696]
+                          - generic [ref=e697]:
+                            - img
+                        - generic [ref=e700]: Over $33,900.00
+                - generic [ref=e703]:
+                  - generic [ref=e705]:
+                    - generic [ref=e706]:
+                      - generic [ref=e708]: $
+                      - generic [ref=e710]:
+                        - generic: Min
+                        - textbox "Minimum Value in $" [ref=e712]
+                    - generic [ref=e713]: to
+                    - generic [ref=e714]:
+                      - generic [ref=e716]: $
+                      - generic [ref=e718]:
+                        - generic: Max
+                        - textbox "Maximum Value in $" [ref=e720]
+                    - generic [ref=e721]:
+                      - button "Submit price range" [disabled]:
+                        - img
+                  - alert
+            - listitem [ref=e722]:
+              - heading "Condition" [level=3] [ref=e723]:
+                - button "Condition" [expanded] [ref=e724] [cursor=pointer]:
+                  - text: Condition
+                  - generic [ref=e725]:
+                    - img
+              - generic [ref=e726]:
+                - list [ref=e727]:
+                  - listitem [ref=e728]:
+                    - link "New (13) Items" [ref=e730] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_ItemCondition=1000
+                      - generic [ref=e731]:
+                        - generic [ref=e732]:
+                          - checkbox [ref=e733]
+                          - generic [ref=e734]:
+                            - img
+                        - generic [ref=e736]:
+                          - generic [ref=e737]:
+                            - text: New
+                            - generic [ref=e738]: (13) Items
+                          - generic [ref=e740]: (13)
+                  - listitem [ref=e741]:
+                    - link "Used (715) Items" [ref=e743] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_ItemCondition=3000
+                      - generic [ref=e744]:
+                        - generic [ref=e745]:
+                          - checkbox [ref=e746]
+                          - generic [ref=e747]:
+                            - img
+                        - generic [ref=e749]:
+                          - generic [ref=e750]:
+                            - text: Used
+                            - generic [ref=e751]: (715) Items
+                          - generic [ref=e753]: (715)
+                - button "see all - Condition - opens dialog" [ref=e756] [cursor=pointer]:
+                  - generic [ref=e757]: see all
+            - listitem [ref=e758]:
+              - heading "Buying Format" [level=3] [ref=e759]:
+                - button "Buying Format" [expanded] [ref=e760] [cursor=pointer]:
+                  - text: Buying Format
+                  - generic [ref=e761]:
+                    - img
+              - list [ref=e763]:
+                - listitem [ref=e764]:
+                  - link "All Listings (728) Items Filter Applied" [ref=e766] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc
+                    - generic [ref=e767]:
+                      - generic [ref=e768]:
+                        - generic [ref=e769]:
+                          - radio [checked] [ref=e770]
+                          - generic [ref=e771]:
+                            - img
+                        - generic [ref=e772]:
+                          - text: All Listings
+                          - generic "(728) Items" [ref=e773]: (728)
+                      - generic [ref=e774]: Filter Applied
+                - listitem [ref=e775]:
+                  - link "Auction (191) Items" [ref=e777] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_Auction=1
+                    - generic [ref=e779]:
+                      - generic [ref=e780]:
+                        - radio [ref=e781]
+                        - generic [ref=e782]:
+                          - img
+                      - generic [ref=e783]:
+                        - text: Auction
+                        - generic "(191) Items" [ref=e784]: (191)
+                - listitem [ref=e785]:
+                  - link "Buy It Now (632) Items" [ref=e787] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_BIN=1
+                    - generic [ref=e789]:
+                      - generic [ref=e790]:
+                        - radio [ref=e791]
+                        - generic [ref=e792]:
+                          - img
+                      - generic [ref=e793]:
+                        - text: Buy It Now
+                        - generic "(632) Items" [ref=e794]: (632)
+                - listitem [ref=e795]:
+                  - link "Accepts Offers (484) Items" [ref=e797] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_BO=1
+                    - generic [ref=e799]:
+                      - generic [ref=e800]:
+                        - radio [ref=e801]
+                        - generic [ref=e802]:
+                          - img
+                      - generic [ref=e803]:
+                        - text: Accepts Offers
+                        - generic "(484) Items" [ref=e804]: (484)
+            - listitem [ref=e805]:
+              - heading "Item Location" [level=3] [ref=e806]:
+                - button "Item Location" [expanded] [ref=e807] [cursor=pointer]:
+                  - text: Item Location
+                  - generic [ref=e808]:
+                    - img
+              - list [ref=e810]:
+                - listitem [ref=e811]:
+                  - link "Default Filter Applied" [ref=e813] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=98
+                    - generic [ref=e814]:
+                      - generic [ref=e815]:
+                        - generic [ref=e816]:
+                          - radio [checked] [ref=e817]
+                          - generic [ref=e818]:
+                            - img
+                        - generic [ref=e819]: Default
+                      - generic [ref=e820]: Filter Applied
+                - listitem [ref=e821]:
+                  - link "US Only" [ref=e823] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=3
+                    - generic [ref=e825]:
+                      - generic [ref=e826]:
+                        - radio [ref=e827]
+                        - generic [ref=e828]:
+                          - img
+                      - generic [ref=e829]: US Only
+                - listitem [ref=e830]:
+                  - link "North America" [ref=e832] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=4
+                    - generic [ref=e834]:
+                      - generic [ref=e835]:
+                        - radio [ref=e836]
+                        - generic [ref=e837]:
+                          - img
+                      - generic [ref=e838]: North America
+                - listitem [ref=e839]:
+                  - link "Europe" [ref=e841] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=5
+                    - generic [ref=e843]:
+                      - generic [ref=e844]:
+                        - radio [ref=e845]
+                        - generic [ref=e846]:
+                          - img
+                      - generic [ref=e847]: Europe
+                - listitem [ref=e848]:
+                  - link "Asia" [ref=e850] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_PrefLoc=6
+                    - generic [ref=e852]:
+                      - generic [ref=e853]:
+                        - radio [ref=e854]
+                        - generic [ref=e855]:
+                          - img
+                      - generic [ref=e856]: Asia
+            - listitem [ref=e857]:
+              - heading "Show only" [level=3] [ref=e858]:
+                - button "Show only" [expanded] [ref=e859] [cursor=pointer]:
+                  - text: Show only
+                  - generic [ref=e860]:
+                    - img
+              - generic [ref=e861]:
+                - list [ref=e862]:
+                  - listitem [ref=e863]:
+                    - link "Free Returns" [ref=e865] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_FR=1
+                      - generic [ref=e866]:
+                        - generic [ref=e867]:
+                          - checkbox [ref=e868]
+                          - generic [ref=e869]:
+                            - img
+                        - generic [ref=e872]: Free Returns
+                  - listitem [ref=e875]:
+                    - link "Returns Accepted" [ref=e877] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_RPA=1
+                      - generic [ref=e878]:
+                        - generic [ref=e879]:
+                          - checkbox [ref=e880]
+                          - generic [ref=e881]:
+                            - img
+                        - generic [ref=e884]: Returns Accepted
+                  - listitem [ref=e887]:
+                    - link "Authorized Seller" [ref=e889] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_AS=1
+                      - generic [ref=e890]:
+                        - generic [ref=e891]:
+                          - checkbox [ref=e892]
+                          - generic [ref=e893]:
+                            - img
+                        - generic [ref=e896]: Authorized Seller
+                  - listitem [ref=e899]:
+                    - link "Completed Items" [ref=e901] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_Complete=1
+                      - generic [ref=e902]:
+                        - generic [ref=e903]:
+                          - checkbox [ref=e904]
+                          - generic [ref=e905]:
+                            - img
+                        - generic [ref=e908]: Completed Items
+                  - listitem [ref=e911]:
+                    - link "Sold Items" [ref=e913] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_Sold=1
+                      - generic [ref=e914]:
+                        - generic [ref=e915]:
+                          - checkbox [ref=e916]
+                          - generic [ref=e917]:
+                            - img
+                        - generic [ref=e920]: Sold Items
+                  - listitem [ref=e923]:
+                    - link "Deals & Savings" [ref=e925] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_Savings=1
+                      - generic [ref=e926]:
+                        - generic [ref=e927]:
+                          - checkbox [ref=e928]
+                          - generic [ref=e929]:
+                            - img
+                        - generic [ref=e932]: Deals & Savings
+                - button "see all - Show only - opens dialog" [ref=e937] [cursor=pointer]:
+                  - generic [ref=e938]: see all
+        - listitem [ref=e939]:
+          - button "More filters..." [ref=e941] [cursor=pointer]:
+            - generic [ref=e942]: More filters...
+    - main [ref=e943]:
+      - generic [ref=e945]:
+        - generic [ref=e947]:
+          - heading "726 results for Chevrolet" [level=1] [ref=e949]
+          - button "Save this search Chevrolet search" [ref=e953] [cursor=pointer]:
+            - generic [ref=e954]:
+              - img
+            - text: Save this search
+        - generic [ref=e955]:
+          - generic [ref=e956]:
+            - list [ref=e959]:
+              - listitem [ref=e960]:
+                - link "All selected" [ref=e961] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_All=1
+                  - generic "All selected" [ref=e962]: All
+              - listitem [ref=e963]:
+                - link "Auction" [ref=e964] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_Auction=1
+                  - generic [ref=e965]: Auction
+              - listitem [ref=e966]:
+                - link "Buy It Now" [ref=e967] [cursor=pointer]:
+                  - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&rt=nc&LH_BIN=1
+                  - generic [ref=e968]: Buy It Now
+            - generic [ref=e969]:
+              - button "Condition" [ref=e971]:
+                - generic [ref=e972]:
+                  - generic [ref=e973]: Condition
+                  - img
+              - button "Item Location" [ref=e975]:
+                - generic [ref=e976]:
+                  - generic [ref=e977]: Item Location
+                  - img
+          - generic [ref=e978]:
+            - button "Sort. Best Match selected." [ref=e982]:
+              - generic [ref=e983]:
+                - generic [ref=e984]: "Sort: Best Match"
+                - img
+            - button "Listing options selector. List View selected." [ref=e988]:
+              - generic [ref=e989]:
+                - img
+                - img
+      - generic [ref=e991]:
+        - listitem [ref=e993]:
+          - generic [ref=e994]:
+            - link [ref=e1000] [cursor=pointer]:
+              - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+            - generic [ref=e1001]:
+              - generic [ref=e1002]:
+                - link [ref=e1003] [cursor=pointer]:
+                  - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+                  - heading [level=3] [ref=e1004]: Shop on eBay
+                - generic [ref=e1006]: Brand New
+              - generic [ref=e1008]:
+                - generic [ref=e1009]: $20.00
+                - generic [ref=e1010]: or Best Offer
+              - generic [ref=e1012]: Sponsored
+        - listitem [ref=e1014]:
+          - generic [ref=e1015]:
+            - link [ref=e1021] [cursor=pointer]:
+              - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+            - generic [ref=e1022]:
+              - generic [ref=e1023]:
+                - link [ref=e1024] [cursor=pointer]:
+                  - /url: https://ebay.com/itm/123456?itmmeta=012DEW30YG0MEEKND7NH&hash=item123546:g:acwAA9KNiJowH:sc:ShippingMethodStandard!95008!US!-1&itmprp=enc%3AbgepL1tlUHjMGCVfSTGJh%2BzsVKeJ3CQk7NizDI4BZeppuFnmyS6Ijyp8lh%2FnEw%2BWqO7uTV1Q6izE1R0T54aV8j71F4xlWfVcGft4%2FiOQhtqVXA1rW6M1atPARQRmhqUxtEPJKhKtSFgI%2Bvwlzb0GwVCtkp%3ABlBMUObkmabpYw
+                  - heading [level=3] [ref=e1025]: Shop on eBay
+                - generic [ref=e1027]: Brand New
+              - generic [ref=e1029]:
+                - generic [ref=e1030]: $20.00
+                - generic [ref=e1031]: or Best Offer
+              - generic [ref=e1033]: Sponsored
+        - generic [ref=e1034]:
+          - group "Multi-Aspect Guidance" [ref=e1039]:
+            - generic [ref=e1040]:
+              - button "Go to previous slide - Multi-Aspect Guidance Carousel" [disabled] [ref=e1041]:
+                - img
+              - list [ref=e1043]:
+                - listitem [ref=e1044]:
+                  - generic [ref=e1045]:
+                    - heading "Model Year" [level=2] [ref=e1046]
+                    - link "1955 - apply Model Year filter" [ref=e1047] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1955&_dcat=5346
+                      - generic [ref=e1048]:
+                        - text: "1955"
+                        - generic [ref=e1049]: "- apply Model Year filter"
+                - listitem [ref=e1050]:
+                  - link "1956 - apply Model Year filter" [ref=e1052] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1956&_dcat=5346
+                    - generic [ref=e1053]:
+                      - text: "1956"
+                      - generic [ref=e1054]: "- apply Model Year filter"
+                - listitem [ref=e1055]:
+                  - link "1957 - apply Model Year filter" [ref=e1057] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1957&_dcat=5346
+                    - generic [ref=e1058]:
+                      - text: "1957"
+                      - generic [ref=e1059]: "- apply Model Year filter"
+                - listitem [ref=e1060]:
+                  - link "1969 - apply Model Year filter" [ref=e1062] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1969&_dcat=5346
+                    - generic [ref=e1063]:
+                      - text: "1969"
+                      - generic [ref=e1064]: "- apply Model Year filter"
+                - listitem [ref=e1065]:
+                  - link "1970 - apply Model Year filter" [ref=e1067] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1970&_dcat=5346
+                    - generic [ref=e1068]:
+                      - text: "1970"
+                      - generic [ref=e1069]: "- apply Model Year filter"
+                - listitem [ref=e1070]:
+                  - link "1972 - apply Model Year filter" [ref=e1072] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1972&_dcat=5346
+                    - generic [ref=e1073]:
+                      - text: "1972"
+                      - generic [ref=e1074]: "- apply Model Year filter"
+                - listitem [ref=e1075]:
+                  - link "2022 - apply Model Year filter" [ref=e1077] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=2022&_dcat=5346
+                    - generic [ref=e1078]:
+                      - text: "2022"
+                      - generic [ref=e1079]: "- apply Model Year filter"
+                - listitem [ref=e1080]:
+                  - generic [ref=e1081]:
+                    - heading "Body Type" [level=2] [ref=e1082]
+                    - link "Convertible - apply Body Type filter" [ref=e1083] [cursor=pointer]:
+                      - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Convertible&_dcat=5346
+                      - generic [ref=e1084]:
+                        - text: Convertible
+                        - generic [ref=e1085]: "- apply Body Type filter"
+                - listitem [ref=e1086]:
+                  - link "Coupe - apply Body Type filter" [ref=e1088] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Coupe&_dcat=5346
+                    - generic [ref=e1089]:
+                      - text: Coupe
+                      - generic [ref=e1090]: "- apply Body Type filter"
+                - listitem [ref=e1091]:
+                  - link [ref=e1093] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Crew%2520Cab%2520Pickup&_dcat=5346
+                    - generic [ref=e1094]:
+                      - text: Crew Cab Pickup
+                      - generic [ref=e1095]: "- apply Body Type filter"
+                - listitem [ref=e1096]:
+                  - link [ref=e1098] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Sedan&_dcat=5346
+                    - generic [ref=e1099]:
+                      - text: Sedan
+                      - generic [ref=e1100]: "- apply Body Type filter"
+                - listitem [ref=e1101]:
+                  - link [ref=e1103] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Standard%2520Cab%2520Pickup&_dcat=5346
+                    - generic [ref=e1104]:
+                      - text: Standard Cab Pickup
+                      - generic [ref=e1105]: "- apply Body Type filter"
+                - listitem [ref=e1106]:
+                  - link [ref=e1108] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=SUV&_dcat=5346
+                    - generic [ref=e1109]:
+                      - text: SUV
+                      - generic [ref=e1110]: "- apply Body Type filter"
+                - listitem [ref=e1111]:
+                  - link [ref=e1113] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Wagon&_dcat=5346
+                    - generic [ref=e1114]:
+                      - text: Wagon
+                      - generic [ref=e1115]: "- apply Body Type filter"
+              - button "Go to next slide - Multi-Aspect Guidance Carousel" [ref=e1116]:
+                - img
+          - list [ref=e1117]:
+            - listitem [ref=e1118]:
+              - generic [ref=e1119]:
+                - generic [ref=e1121]:
+                  - generic [ref=e1122]:
+                    - group [ref=e1124]:
+                      - generic [ref=e1125]:
+                        - button "Previous Slide" [disabled] [ref=e1126]:
+                          - img
+                        - list [ref=e1128]:
+                          - listitem [ref=e1129]:
+                            - link "1982 Chevrolet Corvette Image 1 of 2" [ref=e1131] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/287108792770?_skw=Chevrolet&itmmeta=01KG5RB1Z9RQEDWP14T2GDRP5E&hash=item42d90481c2:g:qMwAAeSwRGVpU1yt&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo4WuHCBy3eRaNChkCvTDQd9yykhDtssx7bc%2FOVh4C9zZ4p0yu3N6FpIlxrDEkIMSxBO0QOnduqznutFFcTccfuiLQQXgEiLJW2pf0hXC%2BjfDLzSzafT2hMaudNBFIJ55dvAMuUG9%2Bt8emRo8taOWjOSKHaXBs1yCx86jL5iQXpe9TRz1bnJa9JQKgY%2FMK1WMepqFkNhxSw49aPxsbCyM48a8jb9xuiHrpqtxMzPqDsF8ntY%2Fh1qkLVJJ9hHrd%2FKA4%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img "1982 Chevrolet Corvette Image 1 of 2" [ref=e1132]
+                          - listitem [ref=e1133]:
+                            - link [ref=e1135] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/287108792770?_skw=Chevrolet&itmmeta=01KG5RB1Z9RQEDWP14T2GDRP5E&hash=item42d90481c2:g:qMwAAeSwRGVpU1yt&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo4WuHCBy3eRaNChkCvTDQd9yykhDtssx7bc%2FOVh4C9zZ4p0yu3N6FpIlxrDEkIMSxBO0QOnduqznutFFcTccfuiLQQXgEiLJW2pf0hXC%2BjfDLzSzafT2hMaudNBFIJ55dvAMuUG9%2Bt8emRo8taOWjOSKHaXBs1yCx86jL5iQXpe9TRz1bnJa9JQKgY%2FMK1WMepqFkNhxSw49aPxsbCyM48a8jb9xuiHrpqtxMzPqDsF8ntY%2Fh1qkLVJJ9hHrd%2FKA4%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img [ref=e1136]
+                        - button "Next Slide" [ref=e1137]:
+                          - img
+                    - img [ref=e1138]
+                  - link "watch 1982 Chevrolet Corvette" [ref=e1143] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287108792770&pt=null&srt=01000b00000050887e56291e7774549d0831c898cbfde0794b3332f9078e177ba108ed3ac23ca7e13dd0ea514f075747ab1afef863247b00ec99e84812fd0577709dcf58aff28977a97518b54228bf0c99f0e1064e03af&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1144]:
+                      - img
+                - generic [ref=e1145]:
+                  - generic [ref=e1146]:
+                    - link "New Listing 1982 Chevrolet Corvette Opens in a new window or tab" [ref=e1147] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287108792770?_skw=Chevrolet&itmmeta=01KG5RB1Z9RQEDWP14T2GDRP5E&hash=item42d90481c2:g:qMwAAeSwRGVpU1yt&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo4WuHCBy3eRaNChkCvTDQd9yykhDtssx7bc%2FOVh4C9zZ4p0yu3N6FpIlxrDEkIMSxBO0QOnduqznutFFcTccfuiLQQXgEiLJW2pf0hXC%2BjfDLzSzafT2hMaudNBFIJ55dvAMuUG9%2Bt8emRo8taOWjOSKHaXBs1yCx86jL5iQXpe9TRz1bnJa9JQKgY%2FMK1WMepqFkNhxSw49aPxsbCyM48a8jb9xuiHrpqtxMzPqDsF8ntY%2Fh1qkLVJJ9hHrd%2FKA4%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 1982 Chevrolet Corvette Opens in a new window or tab" [level=3] [ref=e1148]:
+                        - generic [ref=e1149]: New Listing
+                        - text: 1982 Chevrolet Corvette
+                        - generic [ref=e1150]: Opens in a new window or tab
+                    - generic [ref=e1152]: Ferco Motors Miami
+                    - generic [ref=e1154]: Pre-Owned
+                  - generic [ref=e1155]:
+                    - generic [ref=e1156]:
+                      - generic [ref=e1157]: $32,899.00
+                      - generic [ref=e1158]: or Best Offer
+                      - generic [ref=e1159]: Shipping not specified
+                      - generic [ref=e1160]: Located in United States
+                    - generic [ref=e1161]:
+                      - generic [ref=e1162]: "Year: 1982"
+                      - generic [ref=e1163]: "Miles: 24,641"
+                      - generic [ref=e1164]: "Brand: Chevrolet"
+                      - generic [ref=e1165]: gableselite2 100% positive (2K)
+                  - generic [ref=e1166]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1167]: Sponsored
+            - listitem [ref=e1168]:
+              - generic [ref=e1169]:
+                - generic [ref=e1171]:
+                  - generic [ref=e1172]:
+                    - group [ref=e1174]:
+                      - generic [ref=e1175]:
+                        - button "Previous Slide" [disabled] [ref=e1176]:
+                          - img
+                        - list [ref=e1178]:
+                          - listitem [ref=e1179]:
+                            - link "1964 Chevrolet Chevelle SS Image 1 of 2" [ref=e1181] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/198047125403?_skw=Chevrolet&itmmeta=01KG5RB1Z98NM9JGY8H2KB52T7&hash=item2e1c874f9b:g:KfsAAeSwUyFpX-PK&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fq3ZxZffKNvzouskC3COUUR5pVY06bKdyc8gBYpR4ehxJOHHzqz4IeSGDm9F%2Fh98JilxcJRm%2FdAMq9MTIJ63gY2i%2BHkIYjn8JwKVqnti0n%2FAMoaQbsa%2BCNMb%2FG7TWx9j7yRAB9JkTNmjpuOlA1ISuAIMGWlkPtphtJYvEFFDAa4DNYxD%2B3pgOlXx%2Ftkq2wIPrRksqZppbrHtZmImoqP3TNIlDhK6n5nR3D3qigkxL8w0V%2BTt6iLjboaWVa9I1Hz2YImHzyFCUrmZfA%2FrX8YAPsOmL9iQ6k9Fxgmn%2Bg4L9xglg%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img "1964 Chevrolet Chevelle SS Image 1 of 2" [ref=e1182]
+                          - listitem [ref=e1183]:
+                            - link [ref=e1185] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/198047125403?_skw=Chevrolet&itmmeta=01KG5RB1Z98NM9JGY8H2KB52T7&hash=item2e1c874f9b:g:KfsAAeSwUyFpX-PK&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fq3ZxZffKNvzouskC3COUUR5pVY06bKdyc8gBYpR4ehxJOHHzqz4IeSGDm9F%2Fh98JilxcJRm%2FdAMq9MTIJ63gY2i%2BHkIYjn8JwKVqnti0n%2FAMoaQbsa%2BCNMb%2FG7TWx9j7yRAB9JkTNmjpuOlA1ISuAIMGWlkPtphtJYvEFFDAa4DNYxD%2B3pgOlXx%2Ftkq2wIPrRksqZppbrHtZmImoqP3TNIlDhK6n5nR3D3qigkxL8w0V%2BTt6iLjboaWVa9I1Hz2YImHzyFCUrmZfA%2FrX8YAPsOmL9iQ6k9Fxgmn%2Bg4L9xglg%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img [ref=e1186]
+                        - button "Next Slide" [ref=e1187]:
+                          - img
+                    - img [ref=e1188]
+                  - link "watch 1964 Chevrolet Chevelle SS" [ref=e1193] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198047125403&pt=null&srt=01000b00000050fd34a120823070d3aaafe22cfbc38b98ea46fc90e1638d6f7b5c961c3354f84f377f7e3cc6980a93ebf44d69ec4c3a28c47130a1fe61c5cae2fa05740f907cb20d47e98bfa77d90c8835c2af448a209f&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1194]:
+                      - img
+                - generic [ref=e1195]:
+                  - generic [ref=e1196]:
+                    - link "1964 Chevrolet Chevelle SS Opens in a new window or tab" [ref=e1197] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198047125403?_skw=Chevrolet&itmmeta=01KG5RB1Z98NM9JGY8H2KB52T7&hash=item2e1c874f9b:g:KfsAAeSwUyFpX-PK&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fq3ZxZffKNvzouskC3COUUR5pVY06bKdyc8gBYpR4ehxJOHHzqz4IeSGDm9F%2Fh98JilxcJRm%2FdAMq9MTIJ63gY2i%2BHkIYjn8JwKVqnti0n%2FAMoaQbsa%2BCNMb%2FG7TWx9j7yRAB9JkTNmjpuOlA1ISuAIMGWlkPtphtJYvEFFDAa4DNYxD%2B3pgOlXx%2Ftkq2wIPrRksqZppbrHtZmImoqP3TNIlDhK6n5nR3D3qigkxL8w0V%2BTt6iLjboaWVa9I1Hz2YImHzyFCUrmZfA%2FrX8YAPsOmL9iQ6k9Fxgmn%2Bg4L9xglg%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1964 Chevrolet Chevelle SS Opens in a new window or tab" [level=3] [ref=e1198]:
+                        - text: 1964 Chevrolet Chevelle SS
+                        - generic [ref=e1199]: Opens in a new window or tab
+                    - generic [ref=e1201]: 1964 Chevrolet Chevelle SS
+                    - generic [ref=e1203]: Pre-Owned
+                  - generic [ref=e1204]:
+                    - generic [ref=e1205]:
+                      - generic [ref=e1206]: $22,322.00
+                      - generic [ref=e1207]:
+                        - text: 45 bids ·
+                        - generic [ref=e1208]:
+                          - generic [ref=e1209]: Time left
+                          - generic [ref=e1210]: 36m left
+                          - generic [ref=e1211]: (Today 11:26 PM)
+                      - generic [ref=e1212]: Shipping not specified
+                      - generic [ref=e1213]: Located in United States
+                    - generic [ref=e1214]:
+                      - generic [ref=e1215]: "Year: 1964"
+                      - generic [ref=e1216]: "Miles: 28,469"
+                      - generic [ref=e1217]: "Brand: Chevrolet"
+                      - generic [ref=e1218]: proteng 100% positive (985)
+                  - generic [ref=e1219]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1220]: Sponsored
+            - listitem [ref=e1221]:
+              - generic [ref=e1222]:
+                - generic [ref=e1224]:
+                  - generic [ref=e1225]:
+                    - group [ref=e1227]:
+                      - generic [ref=e1228]:
+                        - button "Previous Slide" [disabled] [ref=e1229]:
+                          - img
+                        - list [ref=e1231]:
+                          - listitem [ref=e1232]:
+                            - link "2024 Chevrolet 5500 Image 1 of 2" [ref=e1234] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/206030807691?_skw=Chevrolet&itmmeta=01KG5RB1Z9RX46V6241SN17NBZ&hash=item2ff864a28b:g:0yQAAeSwKGxpeTHP&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrXZWw0u%2BDkdvECy3uUYrncvbYdNn6d4Af0N8MqS82bsF03IOoSW2inmu08gjHcPcI%2F1qGri8EBjQtEiQ6f3UVvI3YdKg06y86b7YpaR5iVhxNw82AeM0zRCxRLQfO9V9PznTF0MA6skQFrRnD%2FkZiocTTrQELqKpI8hvNVoifatG1iwQps%2BF0z%2FGkW2xWEgAePfYEFsKX2mC6OfLU32g%2FQOQKzkxcOerA9FDIl1mIaUzjqeCFqV5FsKOUsjU9LI8I%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img "2024 Chevrolet 5500 Image 1 of 2" [ref=e1235]
+                          - listitem [ref=e1236]:
+                            - link [ref=e1238] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/206030807691?_skw=Chevrolet&itmmeta=01KG5RB1Z9RX46V6241SN17NBZ&hash=item2ff864a28b:g:0yQAAeSwKGxpeTHP&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrXZWw0u%2BDkdvECy3uUYrncvbYdNn6d4Af0N8MqS82bsF03IOoSW2inmu08gjHcPcI%2F1qGri8EBjQtEiQ6f3UVvI3YdKg06y86b7YpaR5iVhxNw82AeM0zRCxRLQfO9V9PznTF0MA6skQFrRnD%2FkZiocTTrQELqKpI8hvNVoifatG1iwQps%2BF0z%2FGkW2xWEgAePfYEFsKX2mC6OfLU32g%2FQOQKzkxcOerA9FDIl1mIaUzjqeCFqV5FsKOUsjU9LI8I%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img [ref=e1239]
+                        - button "Next Slide" [ref=e1240]:
+                          - img
+                    - img [ref=e1241]
+                  - link "watch 2024 Chevrolet 5500" [ref=e1246] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=206030807691&pt=null&srt=01000b00000050b36b59118ca8803d53eba0af68a83454826fb0fc8f5dd06edfa6a1f3ec4e53bc684b115af3a3ba05d13a5fd92e86473e5cc76ea41298df2291cbd01f21fce4a15784761a1f3f9b8038b887d74911e8c0&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1247]:
+                      - img
+                - generic [ref=e1248]:
+                  - generic [ref=e1249]:
+                    - link "2024 Chevrolet 5500 Opens in a new window or tab" [ref=e1250] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/206030807691?_skw=Chevrolet&itmmeta=01KG5RB1Z9RX46V6241SN17NBZ&hash=item2ff864a28b:g:0yQAAeSwKGxpeTHP&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrXZWw0u%2BDkdvECy3uUYrncvbYdNn6d4Af0N8MqS82bsF03IOoSW2inmu08gjHcPcI%2F1qGri8EBjQtEiQ6f3UVvI3YdKg06y86b7YpaR5iVhxNw82AeM0zRCxRLQfO9V9PznTF0MA6skQFrRnD%2FkZiocTTrQELqKpI8hvNVoifatG1iwQps%2BF0z%2FGkW2xWEgAePfYEFsKX2mC6OfLU32g%2FQOQKzkxcOerA9FDIl1mIaUzjqeCFqV5FsKOUsjU9LI8I%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "2024 Chevrolet 5500 Opens in a new window or tab" [level=3] [ref=e1251]:
+                        - text: 2024 Chevrolet 5500
+                        - generic [ref=e1252]: Opens in a new window or tab
+                    - generic [ref=e1254]: CALIFORNIA - NO RESERVE - TRUCK FINANCING
+                    - generic [ref=e1256]: Pre-Owned
+                  - generic [ref=e1257]:
+                    - generic [ref=e1258]:
+                      - generic [ref=e1259]: $10,600.00
+                      - generic [ref=e1260]:
+                        - text: 41 bids ·
+                        - generic [ref=e1261]:
+                          - generic [ref=e1262]: Time left
+                          - generic [ref=e1263]: 5d left
+                          - generic [ref=e1264]: (Tue, 11:48 PM)
+                      - generic [ref=e1265]: Shipping not specified
+                      - generic [ref=e1266]: Located in United States
+                    - generic [ref=e1267]:
+                      - generic [ref=e1268]: "Year: 2024"
+                      - generic [ref=e1269]: "Brand: Chevrolet"
+                      - generic [ref=e1270]: bidadoo_business 100% positive (36.2K)
+                  - generic [ref=e1271]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1272]: Sponsored
+            - listitem [ref=e1273]:
+              - generic [ref=e1274]:
+                - generic [ref=e1276]:
+                  - generic [ref=e1277]:
+                    - group [ref=e1279]:
+                      - generic [ref=e1280]:
+                        - button "Previous Slide" [disabled] [ref=e1281]:
+                          - img
+                        - list [ref=e1283]:
+                          - listitem [ref=e1284]:
+                            - link "1957 Bel Air Image 1 of 2" [ref=e1286] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/267559176157?_skw=Chevrolet&itmmeta=01KG5RB1Z9P79SXE03515PJ7A3&hash=item3e4bc507dd:g:bNAAAeSw0MNpeRHx&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Foxu41cJ%2FlBgoR4Cpb%2B%2FyHawOeWnSo6n1ckRLLPiCoje1kVUrIR%2BIv%2BjdjdsRGw4sEnKQEvA19vdo2raRtgpUzt29OTG6tgz%2Bx9Ytu06WumYLITwSIKvaHSWIRoUke%2Fqr9ar9m3wwQ2bGSF%2FEL0eSRybCeDfh0Iy2DDvRoIVwiDpPsVFkk8bkWqzCr1XSIKuwqrMb93QbLLr9cLEzbOXd5FeSO7akmq%2FhI2Mw1PszJj7uiAV9FKZeJTd3Y2J%2BivdV1YSWl9xk2HjLmMREj4yprZO9fI5enaK8VhtaHTVQXcJw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img "1957 Bel Air Image 1 of 2" [ref=e1287]
+                          - listitem [ref=e1288]:
+                            - link [ref=e1290] [cursor=pointer]:
+                              - /url: https://www.ebay.com/itm/267559176157?_skw=Chevrolet&itmmeta=01KG5RB1Z9P79SXE03515PJ7A3&hash=item3e4bc507dd:g:bNAAAeSw0MNpeRHx&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Foxu41cJ%2FlBgoR4Cpb%2B%2FyHawOeWnSo6n1ckRLLPiCoje1kVUrIR%2BIv%2BjdjdsRGw4sEnKQEvA19vdo2raRtgpUzt29OTG6tgz%2Bx9Ytu06WumYLITwSIKvaHSWIRoUke%2Fqr9ar9m3wwQ2bGSF%2FEL0eSRybCeDfh0Iy2DDvRoIVwiDpPsVFkk8bkWqzCr1XSIKuwqrMb93QbLLr9cLEzbOXd5FeSO7akmq%2FhI2Mw1PszJj7uiAV9FKZeJTd3Y2J%2BivdV1YSWl9xk2HjLmMREj4yprZO9fI5enaK8VhtaHTVQXcJw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                              - img [ref=e1291]
+                        - button "Next Slide" [ref=e1292]:
+                          - img
+                    - img [ref=e1293]
+                  - link "watch 1957 Bel Air" [ref=e1298] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=267559176157&pt=null&srt=01000b00000050d5726d81c593fd5755a91cf7d1cf42ab8d445d8e7784c99fc16ccb1a9a9da048f6743522b22cbec4bd14fef943f87b5b13de68edc5eb42bab7cfe7c79ee710f00e245d9a2ae55faae61bf6be7ab6f31a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1299]:
+                      - img
+                - generic [ref=e1300]:
+                  - generic [ref=e1301]:
+                    - link "1957 Bel Air Opens in a new window or tab" [ref=e1302] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/267559176157?_skw=Chevrolet&itmmeta=01KG5RB1Z9P79SXE03515PJ7A3&hash=item3e4bc507dd:g:bNAAAeSw0MNpeRHx&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Foxu41cJ%2FlBgoR4Cpb%2B%2FyHawOeWnSo6n1ckRLLPiCoje1kVUrIR%2BIv%2BjdjdsRGw4sEnKQEvA19vdo2raRtgpUzt29OTG6tgz%2Bx9Ytu06WumYLITwSIKvaHSWIRoUke%2Fqr9ar9m3wwQ2bGSF%2FEL0eSRybCeDfh0Iy2DDvRoIVwiDpPsVFkk8bkWqzCr1XSIKuwqrMb93QbLLr9cLEzbOXd5FeSO7akmq%2FhI2Mw1PszJj7uiAV9FKZeJTd3Y2J%2BivdV1YSWl9xk2HjLmMREj4yprZO9fI5enaK8VhtaHTVQXcJw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1957 Bel Air Opens in a new window or tab" [level=3] [ref=e1303]:
+                        - text: 1957 Bel Air
+                        - generic [ref=e1304]: Opens in a new window or tab
+                    - generic [ref=e1306]: Pre-Owned
+                  - generic [ref=e1307]:
+                    - generic [ref=e1308]:
+                      - generic [ref=e1309]: $39,900.00
+                      - generic [ref=e1310]: or Best Offer
+                      - generic [ref=e1311]: Shipping not specified
+                      - generic [ref=e1312]: Located in United States
+                      - generic [ref=e1313]: 10 watchers
+                    - generic [ref=e1314]:
+                      - generic [ref=e1315]: "Year: 1957"
+                      - generic [ref=e1316]: "Miles: 61,286"
+                      - generic [ref=e1317]: "Brand: Chevrolet"
+                      - generic [ref=e1318]: mershons 100% positive (378)
+                  - generic [ref=e1319]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1320]: Sponsored
+            - listitem [ref=e1321]:
+              - generic [ref=e1322]:
+                - generic [ref=e1324]:
+                  - link "2024 Chevrolet Blazer EV POLICE BLAZER EV AWD 500HP BRAND NEW! CARFAX CERT" [ref=e1328] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/236604333572?_skw=Chevrolet&itmmeta=01KG5RB1Z9CXT5BA53XRKHCP84&hash=item3716b79e04:g:qwYAAeSwyZ9peRXs&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpALEck9%2FfruOjTyMqwSrGHqHl5JP1iJS34LxQuJA%2Bv9CDvgH1O%2F0qv1cGX49r8v4pqvGTzLyz6mJREJphkKb9ZW8VI3WQAfSqy3qtOqNQMhj3yM4ALxRPd9YAA5alp3BkRnSV8hlVHLjndhuSY5Y42USxvuI0Od8UeLcSWsWfTA0aU%2BPuwkJ1etmfHZYsUCXGsF%2FELx3bmFhvIina%2F0ubvC3zG3CYnYxGspbZRDXVtYguOSJ5oXjfok5z8rwUzuuCyEWnUYuVF1%2Bq7bgxirx49AHzun0TXr60artEvaht2Tw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "2024 Chevrolet Blazer EV POLICE BLAZER EV AWD 500HP BRAND NEW! CARFAX CERT" [ref=e1329]
+                  - link "watch 2024 Chevrolet Blazer EV POLICE BLAZER EV AWD 500HP BRAND NEW! CARFAX CERT" [ref=e1331] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=236604333572&pt=null&srt=01000b000000508c6e6b3f2cd154dc1e8ed4f7215bc71d3f3726bb0a9a6259bfa0e034b9c369f6db4da055ec01e85f17e4e209a72f9aaef29654284ee22835405f27cff8ba28736a27e1303c3849559bf8a7775dfbe1fb&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1332]:
+                      - img
+                - generic [ref=e1333]:
+                  - generic [ref=e1334]:
+                    - link "2024 Chevrolet Blazer EV POLICE BLAZER EV AWD 500HP BRAND NEW! CARFAX CERT Opens in a new window or tab" [ref=e1335] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/236604333572?_skw=Chevrolet&itmmeta=01KG5RB1Z9CXT5BA53XRKHCP84&hash=item3716b79e04:g:qwYAAeSwyZ9peRXs&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpALEck9%2FfruOjTyMqwSrGHqHl5JP1iJS34LxQuJA%2Bv9CDvgH1O%2F0qv1cGX49r8v4pqvGTzLyz6mJREJphkKb9ZW8VI3WQAfSqy3qtOqNQMhj3yM4ALxRPd9YAA5alp3BkRnSV8hlVHLjndhuSY5Y42USxvuI0Od8UeLcSWsWfTA0aU%2BPuwkJ1etmfHZYsUCXGsF%2FELx3bmFhvIina%2F0ubvC3zG3CYnYxGspbZRDXVtYguOSJ5oXjfok5z8rwUzuuCyEWnUYuVF1%2Bq7bgxirx49AHzun0TXr60artEvaht2Tw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "2024 Chevrolet Blazer EV POLICE BLAZER EV AWD 500HP BRAND NEW! CARFAX CERT Opens in a new window or tab" [level=3] [ref=e1336]:
+                        - text: 2024 Chevrolet Blazer EV POLICE BLAZER EV AWD 500HP BRAND NEW! CARFAX CERT
+                        - generic [ref=e1337]: Opens in a new window or tab
+                    - generic [ref=e1339]: Pre-Owned
+                  - generic [ref=e1340]:
+                    - generic [ref=e1341]:
+                      - generic [ref=e1342]: $29,890.00
+                      - generic [ref=e1343]: Buy It Now
+                      - generic [ref=e1344]: Shipping not specified
+                      - generic [ref=e1345]: Located in United States
+                      - generic [ref=e1346]: 10 watchers
+                    - generic [ref=e1347]:
+                      - generic [ref=e1348]: "Year: 2024"
+                      - generic [ref=e1349]: "Miles: 54"
+                      - generic [ref=e1350]: "Brand: Chevrolet"
+                      - generic [ref=e1351]: bayshoreautomotive 100% positive (2.1K)
+                  - generic [ref=e1352]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1353]: Sponsored
+            - listitem [ref=e1354]:
+              - generic [ref=e1355]:
+                - generic [ref=e1357]:
+                  - link "2019 Chevrolet Silverado 3500 HD High Country" [ref=e1361] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/168120415006?_skw=Chevrolet&itmmeta=01KG5RB1Z9XCEDBX6RTVGSCFRQ&hash=item2724c1f31e:g:0UwAAeSw5VFpP~UO&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoRY9NEy6j9K0mFW3te%2Bip2YygZPfpj5OYFdyfzytTL5%2FMacYM5IlUSNy1%2FUZJukFQA3q0xN9YFpgWr37103IRQQ3Rg2twpmQwJo9B5rdQ8Mhpy2Qkuhw8Hgrut4QLwd2QTrVk%2BpiDceGDtaggmgbHasmtvOY1d25KXS4BvLmxk4Ue3LDb00mckQjemww8cr1v016cGI4DELJ%2B%2Bz6AKI6dMxc8OdPwYN7OLZLMjOQbloBmwAOoC9u3jm2e9mJkwWHI%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "2019 Chevrolet Silverado 3500 HD High Country" [ref=e1362]
+                  - link "watch 2019 Chevrolet Silverado 3500 HD High Country" [ref=e1364] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=168120415006&pt=null&srt=01000b000000507ac9eaa28e98a8753134ee08ad93d98a41450615e090c5a33873d3f6b4024b22a4917192afb3b073204baf4fb03b2973a3ef21f2773e02f46739b70396358ceaa01a77c20bdd67580cb7c58b66eb0368&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1365]:
+                      - img
+                - generic [ref=e1366]:
+                  - generic [ref=e1367]:
+                    - link "New Listing 2019 Chevrolet Silverado 3500 HD High Country Opens in a new window or tab" [ref=e1368] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/168120415006?_skw=Chevrolet&itmmeta=01KG5RB1Z9XCEDBX6RTVGSCFRQ&hash=item2724c1f31e:g:0UwAAeSw5VFpP~UO&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoRY9NEy6j9K0mFW3te%2Bip2YygZPfpj5OYFdyfzytTL5%2FMacYM5IlUSNy1%2FUZJukFQA3q0xN9YFpgWr37103IRQQ3Rg2twpmQwJo9B5rdQ8Mhpy2Qkuhw8Hgrut4QLwd2QTrVk%2BpiDceGDtaggmgbHasmtvOY1d25KXS4BvLmxk4Ue3LDb00mckQjemww8cr1v016cGI4DELJ%2B%2Bz6AKI6dMxc8OdPwYN7OLZLMjOQbloBmwAOoC9u3jm2e9mJkwWHI%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 2019 Chevrolet Silverado 3500 HD High Country Opens in a new window or tab" [level=3] [ref=e1369]:
+                        - generic [ref=e1370]: New Listing
+                        - text: 2019 Chevrolet Silverado 3500 HD High Country
+                        - generic [ref=e1371]: Opens in a new window or tab
+                    - generic [ref=e1373]: Illinois Motors Cary
+                    - generic [ref=e1375]: Pre-Owned
+                  - generic [ref=e1376]:
+                    - generic [ref=e1377]:
+                      - generic [ref=e1378]: $42,800.00
+                      - generic [ref=e1379]: or Best Offer
+                      - generic [ref=e1380]: Shipping not specified
+                      - generic [ref=e1381]: Located in United States
+                    - generic [ref=e1382]:
+                      - generic [ref=e1383]: "Year: 2019"
+                      - generic [ref=e1384]: "Miles: 137,099"
+                      - generic [ref=e1385]: "Brand: Chevrolet"
+                      - generic [ref=e1386]: ilmotors 100% positive (296)
+                  - generic [ref=e1387]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1388]: Sponsored
+            - listitem [ref=e1389]:
+              - generic [ref=e1390]:
+                - generic [ref=e1392]:
+                  - link "1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color!" [ref=e1396] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397550036897?_skw=Chevrolet&itmmeta=01KG5RB1Z9K074565N3P6PR7WM&hash=item5c8fd427a1:g:PdEAAeSwodJpeN3A&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr9XimXzMFb5rKayhcL%2BpjsOSE3KzLcxbmOL%2FGxrKQOJ8Z2%2BwmBqhBG3yh813T8ABfasP4BhO5mtAOdJQHerIoeyNbONijvWRXUSDPrcIKXzXhbII1fTmgSC%2Fn2%2F%2BTVzfmNwESZw7ZRIQ4WiZdVnqCOK%2FLyGOtzHUF8hBWq5ErfUc7Qqx2cALbJi4VzAScTKEqJH4YY3tUUPs0Pbre0SXgQZ6SE638W4wH%2BsyiE9dbDl9ckwx%2BbWGAp7DQMODNp3Sc%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color!" [ref=e1397]
+                  - link "watch 1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color!" [ref=e1399] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397550036897&pt=null&srt=01000b00000050c36305d93b7bcdf0c7506c1168ea50d7af28acd8b3bccae8fd954f50f3da27b83e0d80d1ad0e4927202aa53d445f8ae363c2fbe9730818ccb8d3ce8c6318f0d5b2ea3db3dbbf5ef1eb1b8e967ddf08dc&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1400]:
+                      - img
+                  - button "Open product gallery 1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color!" [ref=e1401]:
+                    - img
+                - generic [ref=e1402]:
+                  - generic [ref=e1403]:
+                    - link "New Listing 1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color! Opens in a new window or tab" [ref=e1404] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397550036897?_skw=Chevrolet&itmmeta=01KG5RB1Z9K074565N3P6PR7WM&hash=item5c8fd427a1:g:PdEAAeSwodJpeN3A&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fr9XimXzMFb5rKayhcL%2BpjsOSE3KzLcxbmOL%2FGxrKQOJ8Z2%2BwmBqhBG3yh813T8ABfasP4BhO5mtAOdJQHerIoeyNbONijvWRXUSDPrcIKXzXhbII1fTmgSC%2Fn2%2F%2BTVzfmNwESZw7ZRIQ4WiZdVnqCOK%2FLyGOtzHUF8hBWq5ErfUc7Qqx2cALbJi4VzAScTKEqJH4YY3tUUPs0Pbre0SXgQZ6SE638W4wH%2BsyiE9dbDl9ckwx%2BbWGAp7DQMODNp3Sc%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color! Opens in a new window or tab" [level=3] [ref=e1405]:
+                        - generic [ref=e1406]: New Listing
+                        - text: 1956 Chevrolet Bel Air/150/210 Impeccable Restoration Rare Color!
+                        - generic [ref=e1407]: Opens in a new window or tab
+                    - generic [ref=e1409]: Call Dan at (863)226-8590 or Monica 863-899-1565
+                    - generic [ref=e1411]: Pre-Owned
+                  - generic [ref=e1412]:
+                    - generic [ref=e1413]:
+                      - generic [ref=e1414]: $40,000.00
+                      - generic [ref=e1415]:
+                        - text: 0 bids ·
+                        - generic [ref=e1416]:
+                          - generic [ref=e1417]: Time left
+                          - generic [ref=e1418]: 6d 23h left
+                          - generic [ref=e1419]: (Thu, 10:00 PM)
+                      - generic [ref=e1420]: Shipping not specified
+                      - generic [ref=e1421]: Located in United States
+                    - generic [ref=e1422]:
+                      - generic [ref=e1423]: "Year: 1956"
+                      - generic [ref=e1424]: "Miles: 97,679"
+                      - generic [ref=e1425]: "Brand: Chevrolet"
+                      - generic [ref=e1426]: primoclassicsint 100% positive (2.3K)
+                  - generic [ref=e1427]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1428]: Sponsored
+            - listitem [ref=e1429]:
+              - generic [ref=e1430]:
+                - generic [ref=e1432]:
+                  - link "2009 Chevrolet Express 2500" [ref=e1436] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/168115802625?_skw=Chevrolet&itmmeta=01KG5RB1Z9XNBQY3D02CAT8AQW&hash=item27247b9201:g:DmIAAeSwYippeP3X&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FqKEoBI4d0tETorFCHYAa4TI93SPr92c732adEfXfY4v%2Bto2M5rCvnnhvJy0AaDom5jt1q04ml0VOP8%2BUlgC%2F2wltpiNJ5E7Vsudi826cQYuymAX4ElQ0%2B4NJGzB%2B5lDG1TZwT2vlHzHORrApR%2BpSsCPiXcNxUp2ASYiK9Ja%2BEGy0kshnKRMGZSOgCCAFvyC6VozaoZLL6Co47U8IBmOQUEJwo%2FDn12peRVJo14OBe6rA%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "2009 Chevrolet Express 2500" [ref=e1437]
+                  - link "watch 2009 Chevrolet Express 2500" [ref=e1439] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=168115802625&pt=null&srt=01000b00000050317ad505453ded1eae1ea8c8bc7f76c62f1dcfb1a4ea23ff74dad97c04337f276a6c193e501fec2ef430cd196dc93ab46fefe27d57ec8f865ade46c6e33a7b1b34efa56203a51f0aef4953fa7edfdb19&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1440]:
+                      - img
+                - generic [ref=e1441]:
+                  - generic [ref=e1442]:
+                    - link "2009 Chevrolet Express 2500 Opens in a new window or tab" [ref=e1443] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/168115802625?_skw=Chevrolet&itmmeta=01KG5RB1Z9XNBQY3D02CAT8AQW&hash=item27247b9201:g:DmIAAeSwYippeP3X&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2FqKEoBI4d0tETorFCHYAa4TI93SPr92c732adEfXfY4v%2Bto2M5rCvnnhvJy0AaDom5jt1q04ml0VOP8%2BUlgC%2F2wltpiNJ5E7Vsudi826cQYuymAX4ElQ0%2B4NJGzB%2B5lDG1TZwT2vlHzHORrApR%2BpSsCPiXcNxUp2ASYiK9Ja%2BEGy0kshnKRMGZSOgCCAFvyC6VozaoZLL6Co47U8IBmOQUEJwo%2FDn12peRVJo14OBe6rA%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "2009 Chevrolet Express 2500 Opens in a new window or tab" [level=3] [ref=e1444]:
+                        - text: 2009 Chevrolet Express 2500
+                        - generic [ref=e1445]: Opens in a new window or tab
+                    - generic [ref=e1447]: CALIFORNIA - NO RESERVE - GLOBAL SHIPPING - VIDEO
+                    - generic [ref=e1449]: Pre-Owned
+                  - generic [ref=e1450]:
+                    - generic [ref=e1451]:
+                      - generic [ref=e1452]: $530.00
+                      - generic [ref=e1453]:
+                        - text: 20 bids ·
+                        - generic [ref=e1454]:
+                          - generic [ref=e1455]: Time left
+                          - generic [ref=e1456]: 5d left
+                          - generic [ref=e1457]: (Tue, 11:24 PM)
+                      - generic [ref=e1458]: Shipping not specified
+                      - generic [ref=e1459]: Located in United States
+                    - generic [ref=e1460]:
+                      - generic [ref=e1461]: "Year: 2009"
+                      - generic [ref=e1462]: "Miles: 252,409"
+                      - generic [ref=e1463]: "Brand: Chevrolet"
+                      - generic [ref=e1464]: bidadoo_business 100% positive (36.2K)
+                  - generic [ref=e1465]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1466]: Sponsored
+            - listitem [ref=e1467]:
+              - generic [ref=e1468]:
+                - generic [ref=e1470]:
+                  - link "2022 Chevrolet 2LT" [ref=e1474] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/297981174594?_skw=Chevrolet&itmmeta=01KG5RB1Z93V4PZB3ET7ZP2CYK&hash=item45610fe342:g:32gAAeSwo-Rpe6FD&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpzXsEeP13FTkc2xIsF00TKNG%2F72K6Msr9jEE1gX7wgsWpD9JszWxwvgTRy1Dx5tAHDRXI7LIb8X8T4bugGzxE1Xb6zFrVysIlYAPNFQFrHjZRCI9nn%2FirUG8KdO3Tz5Hgr5wiKXCmKLG9kFlbOtG5ShkV9g3TCCXp2WN0r3pt0Sn0a8OdRlej0aXpFkn05AiueHsLf4pgfFxiEgObZpBhifIpmbxTmWUwBprjifBJYhGgCJPJixichIrbAjiLOOFA%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "2022 Chevrolet 2LT" [ref=e1475]
+                  - link "watch 2022 Chevrolet 2LT" [ref=e1477] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=297981174594&pt=null&srt=01000b00000050496157d24b68cdf9d22b0ef2a79f774b51e605652a1ef10f3a816a397168d62cc34bf43ef0135df080e5d564f94cdcbb963419b53ffe796f706b4d34ba63ce105a94ce96d1ddcd52f86f9cdae3e57928&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1478]:
+                      - img
+                - generic [ref=e1479]:
+                  - generic [ref=e1480]:
+                    - link "New Listing 2022 Chevrolet 2LT Opens in a new window or tab" [ref=e1481] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/297981174594?_skw=Chevrolet&itmmeta=01KG5RB1Z93V4PZB3ET7ZP2CYK&hash=item45610fe342:g:32gAAeSwo-Rpe6FD&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpzXsEeP13FTkc2xIsF00TKNG%2F72K6Msr9jEE1gX7wgsWpD9JszWxwvgTRy1Dx5tAHDRXI7LIb8X8T4bugGzxE1Xb6zFrVysIlYAPNFQFrHjZRCI9nn%2FirUG8KdO3Tz5Hgr5wiKXCmKLG9kFlbOtG5ShkV9g3TCCXp2WN0r3pt0Sn0a8OdRlej0aXpFkn05AiueHsLf4pgfFxiEgObZpBhifIpmbxTmWUwBprjifBJYhGgCJPJixichIrbAjiLOOFA%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 2022 Chevrolet 2LT Opens in a new window or tab" [level=3] [ref=e1482]:
+                        - generic [ref=e1483]: New Listing
+                        - text: 2022 Chevrolet 2LT
+                        - generic [ref=e1484]: Opens in a new window or tab
+                    - generic [ref=e1486]: Pre-Owned
+                  - generic [ref=e1487]:
+                    - generic [ref=e1488]:
+                      - generic [ref=e1489]: $84,999.00
+                      - generic [ref=e1490]: or Best Offer
+                      - generic [ref=e1491]: Shipping not specified
+                      - generic [ref=e1492]: Located in United States
+                    - generic [ref=e1493]:
+                      - generic [ref=e1494]: "Year: 2022"
+                      - generic [ref=e1495]: "Miles: 10,095"
+                      - generic [ref=e1496]: "Brand: Chevrolet"
+                      - generic [ref=e1497]: netcarshowroom 100% positive (34)
+                  - generic [ref=e1498]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1499]: Sponsored
+            - listitem [ref=e1500]:
+              - generic [ref=e1501]:
+                - generic [ref=e1503]:
+                  - link "1966 CHEVROLET NOVA" [ref=e1507] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198062218278?_skw=Chevrolet&itmmeta=01KG5RB1Z9EBKR67ANP9VMZH3R&hash=item2e1d6d9c26:g:5OQAAeSwgEBo2X1g&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoHyWcs48OXtXWSUnxut0GtAWiUFuOC3HqrrF28Cs6goAgG%2FMlFqkXeyQl1y704qwqA%2BsK%2FX%2FkqHyfIT2ZHTVt7GtxU%2By%2FXCIR%2F6bvwvgCb--LcpJENveTvyBLaS9r0JOZWhkH3zGjGufVkriE84DM4441E85nYKkqR9vwk7y3LmxDFToWVSRAjXCw6bw3G7748UzqZW49Uc%2F49io42a0QXtEKT8BEJpdKxeAF0MSUFyfr2CbGdk7Xsi4b2SKRogmlJlmOhVqJ0mzmyaveux1nK%2BcDl1bJQ6XuiocZr7Wp5Gw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1966 CHEVROLET NOVA" [ref=e1508]
+                  - link "watch 1966 CHEVROLET NOVA" [ref=e1510] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198062218278&pt=null&srt=01000b00000050e5189d725dd90db855452b32d6bb7fbf0ab144805e04946a1fd952cda9459a31580144ac17e1465d86b341f5b5558027f4245e8805164bc704d6f1166d2b1f15748a60cdc848fd658a88b3708b31b803&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1511]:
+                      - img
+                - generic [ref=e1512]:
+                  - generic [ref=e1513]:
+                    - link "New Listing 1966 CHEVROLET NOVA Opens in a new window or tab" [ref=e1514] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198062218278?_skw=Chevrolet&itmmeta=01KG5RB1Z9EBKR67ANP9VMZH3R&hash=item2e1d6d9c26:g:5OQAAeSwgEBo2X1g&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoHyWcs48OXtXWSUnxut0GtAWiUFuOC3HqrrF28Cs6goAgG%2FMlFqkXeyQl1y704qwqA%2BsK%2FX%2FkqHyfIT2ZHTVt7GtxU%2By%2FXCIR%2F6bvwvgCb--LcpJENveTvyBLaS9r0JOZWhkH3zGjGufVkriE84DM4441E85nYKkqR9vwk7y3LmxDFToWVSRAjXCw6bw3G7748UzqZW49Uc%2F49io42a0QXtEKT8BEJpdKxeAF0MSUFyfr2CbGdk7Xsi4b2SKRogmlJlmOhVqJ0mzmyaveux1nK%2BcDl1bJQ6XuiocZr7Wp5Gw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 1966 CHEVROLET NOVA Opens in a new window or tab" [level=3] [ref=e1515]:
+                        - generic [ref=e1516]: New Listing
+                        - text: 1966 CHEVROLET NOVA
+                        - generic [ref=e1517]: Opens in a new window or tab
+                    - generic [ref=e1519]: "{year} {model} {engine} {trans} {SUBMODEL}"
+                    - generic [ref=e1521]: Pre-Owned
+                  - generic [ref=e1522]:
+                    - generic [ref=e1523]:
+                      - generic [ref=e1524]: $15,100.00
+                      - generic [ref=e1525]:
+                        - text: 3 bids ·
+                        - generic [ref=e1526]:
+                          - generic [ref=e1527]: Time left
+                          - generic [ref=e1528]: 2d 2h left
+                          - generic [ref=e1529]: (Sun, 01:47 AM)
+                      - generic [ref=e1530]: Shipping not specified
+                      - generic [ref=e1531]: Located in United States
+                    - generic [ref=e1532]:
+                      - generic [ref=e1533]: "Year: 1966"
+                      - generic [ref=e1534]: "Miles: 19,076"
+                      - generic [ref=e1535]: "Brand: Chevrolet"
+                      - generic [ref=e1536]: dpfaff400 100% positive (1.2K)
+                  - generic [ref=e1537]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1538]: Sponsored
+            - listitem [ref=e1539]:
+              - generic [ref=e1540]:
+                - generic [ref=e1542]:
+                  - link "1957 Chevrolet Bel Air/150/210" [ref=e1546] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/389527131337?_skw=Chevrolet&itmmeta=01KG5RB1Z9FG3ZM0JNGF09GN83&hash=item5ab1a054c9:g:wR4AAeSw0pJo8ZWb&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpIINIAH8Phdmgw3sJ9ICTXgN5byOU44WxSSRn0zICU1rnaKGIcoFTu3iW1fpCxWHzYmsqbCxQk9TriXQj0E6L8zW16HmznvQmxssWWimeeHIsQNIcW%2BUqxeaJsxawp1TB66pTDjEUshcBmB9PsVsRQCnf7h%2BMM6xEDT5eWJgo3bsjbcx6EQl9pIc6Ev1WBTT3UCX8oPfXiYzUv%2FqVUCtsSPtmKYtH6rrerHrV7zrg3OL%2FBSawrRMPL8oQMD4gCiSqdgKY2JhMNz412ubtRlHefJLvk6C1T4f07uQvNsC60xA%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1957 Chevrolet Bel Air/150/210" [ref=e1547]
+                  - link "watch 1957 Chevrolet Bel Air/150/210" [ref=e1549] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=389527131337&pt=null&srt=01000b000000508e2bc067567e1a5e3dbcc6ae52df6b48d79b420a4d7cf1b00a0a6447285526ad4617e95460a19fb326fd96d4befddb878adb96488f7b411589b91a5f53b41c9a1f28f6408b94058aed2f5affb6645c18&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1550]:
+                      - img
+                - generic [ref=e1551]:
+                  - generic [ref=e1552]:
+                    - link "1957 Chevrolet Bel Air/150/210 Opens in a new window or tab" [ref=e1553] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/389527131337?_skw=Chevrolet&itmmeta=01KG5RB1Z9FG3ZM0JNGF09GN83&hash=item5ab1a054c9:g:wR4AAeSw0pJo8ZWb&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpIINIAH8Phdmgw3sJ9ICTXgN5byOU44WxSSRn0zICU1rnaKGIcoFTu3iW1fpCxWHzYmsqbCxQk9TriXQj0E6L8zW16HmznvQmxssWWimeeHIsQNIcW%2BUqxeaJsxawp1TB66pTDjEUshcBmB9PsVsRQCnf7h%2BMM6xEDT5eWJgo3bsjbcx6EQl9pIc6Ev1WBTT3UCX8oPfXiYzUv%2FqVUCtsSPtmKYtH6rrerHrV7zrg3OL%2FBSawrRMPL8oQMD4gCiSqdgKY2JhMNz412ubtRlHefJLvk6C1T4f07uQvNsC60xA%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1957 Chevrolet Bel Air/150/210 Opens in a new window or tab" [level=3] [ref=e1554]:
+                        - text: 1957 Chevrolet Bel Air/150/210
+                        - generic [ref=e1555]: Opens in a new window or tab
+                    - generic [ref=e1557]: Pre-Owned
+                  - generic [ref=e1558]:
+                    - generic [ref=e1559]:
+                      - generic [ref=e1560]: $15,000.00
+                      - generic [ref=e1561]:
+                        - text: 4 bids ·
+                        - generic [ref=e1562]:
+                          - generic [ref=e1563]: Time left
+                          - generic [ref=e1564]: 4h 16m left
+                          - generic [ref=e1565]: (Fri, 03:07 AM)
+                      - generic [ref=e1566]: $45,900.00
+                      - generic [ref=e1567]: Buy It Now
+                      - generic [ref=e1568]: Shipping not specified
+                      - generic [ref=e1569]: Located in United States
+                    - generic [ref=e1570]:
+                      - generic [ref=e1571]: "Year: 1957"
+                      - generic [ref=e1572]: "Miles: 2,500"
+                      - generic [ref=e1573]: "Brand: Chevrolet"
+                      - generic [ref=e1574]: stomp632 100% positive (585)
+                  - generic [ref=e1575]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1576]: Sponsored
+            - listitem [ref=e1577]:
+              - generic [ref=e1578]:
+                - generic [ref=e1580]:
+                  - link "1970 Chevrolet Chevelle SS Rare 396/375 HP with Build Sheet" [ref=e1584] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397544324244?_skw=Chevrolet&itmmeta=01KG5RB1Z9WAVBFXWKQPG3RWXM&hash=item5c8f7cfc94:g:EYAAAeSw4iNpZUQc&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo2a2046X9MIBddzTjKVCK2xvYpLdtDO%2BR44YSvoz8LcrL1NsMiwyhqpET4n9NB7ibYe%2FRMJ6ZeVSYRnGC%2BW2d2baZL%2FfcQvr%2Bt6VFS2Ma0hhVv5wdfMmO%2F4qosCvL5dPMQVibyQG6ZUjnwpGjFQ%2FLCp0kpFJwiduKnb%2BDsokgCDkUtgB3evSec0w%2B%2BeksPbf7gRhffp0bhEgx%2BCeuOZBbVBNpfcocqcplELZdKwB5azqqu17b9GrmnxJJtJD5%2BK2g%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1970 Chevrolet Chevelle SS Rare 396/375 HP with Build Sheet"
+                  - link "watch 1970 Chevrolet Chevelle SS Rare 396/375 HP with Build Sheet" [ref=e1586] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397544324244&pt=null&srt=01000b00000050ea8993d5f130ea7b99e07cba9b7e93043344a29b6b3c3e82875fd17944133d8e5ca9d41ef384253c2d7d5f774648fa26decae001722cb51bcd14d92ed7043fdc7b93cf76fdec36b3e53cfcbae5d13f2d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1587]:
+                      - img
+                - generic [ref=e1588]:
+                  - generic [ref=e1589]:
+                    - link "1970 Chevrolet Chevelle SS Rare 396/375 HP with Build Sheet Opens in a new window or tab" [ref=e1590] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397544324244?_skw=Chevrolet&itmmeta=01KG5RB1Z9WAVBFXWKQPG3RWXM&hash=item5c8f7cfc94:g:EYAAAeSw4iNpZUQc&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fo2a2046X9MIBddzTjKVCK2xvYpLdtDO%2BR44YSvoz8LcrL1NsMiwyhqpET4n9NB7ibYe%2FRMJ6ZeVSYRnGC%2BW2d2baZL%2FfcQvr%2Bt6VFS2Ma0hhVv5wdfMmO%2F4qosCvL5dPMQVibyQG6ZUjnwpGjFQ%2FLCp0kpFJwiduKnb%2BDsokgCDkUtgB3evSec0w%2B%2BeksPbf7gRhffp0bhEgx%2BCeuOZBbVBNpfcocqcplELZdKwB5azqqu17b9GrmnxJJtJD5%2BK2g%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1970 Chevrolet Chevelle SS Rare 396/375 HP with Build Sheet Opens in a new window or tab" [level=3] [ref=e1591]:
+                        - text: 1970 Chevrolet Chevelle SS Rare 396/375 HP with Build Sheet
+                        - generic [ref=e1592]: Opens in a new window or tab
+                    - generic [ref=e1594]: Chevelle SS Rare 396/375 HP with Build Sheet Tuxedo
+                    - generic [ref=e1596]: Pre-Owned
+                  - generic [ref=e1597]:
+                    - generic [ref=e1598]:
+                      - generic [ref=e1599]: $23,994.00
+                      - generic [ref=e1600]:
+                        - text: 0 bids ·
+                        - generic [ref=e1601]:
+                          - generic [ref=e1602]: Time left
+                          - generic [ref=e1603]: 5d 9h left
+                          - generic [ref=e1604]: (Wed, 08:46 AM)
+                      - generic [ref=e1605]: Shipping not specified
+                      - generic [ref=e1606]: Located in United States
+                    - generic [ref=e1607]:
+                      - generic [ref=e1608]: "Year: 1970"
+                      - generic [ref=e1609]: "Miles: 308"
+                      - generic [ref=e1610]: "Brand: Chevrolet"
+                      - generic [ref=e1611]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e1612]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1613]: Sponsored
+            - listitem [ref=e1614]:
+              - generic [ref=e1615]:
+                - generic [ref=e1617]:
+                  - link "1976 Chevrolet Corvette Stingray" [ref=e1621] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/227194455750?_skw=Chevrolet&itmmeta=01KG5RB1Z9T0DQKB7QZ4P450YF&hash=item34e5d846c6:g:qSEAAeSwTqNpe8CC&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqdMZ%2BOJ9AeFIRwUh5oZGw%2BCNJwwtZzYY9K6O9ICr4eyjEBGK6rbcxmRVsHiNIshEsrpI8ahRHa9mb53YE%2FqhEogHzEQXx34bMPMTvcof6ifCgZ6q%2FcgHy2pd4SD%2BtuLkjoj%2Ft41vfskuz2%2F9sTUWUgpUQvpEsVWsEzHxD9WjI4wAtvJmLZSkX1JfwBO%2Brok%2FRvJDdpHkeg2sF5MMSRUUNXXJKHI449nUaS6P4Ru8M2uthQ5weVUKKO3vuviP76mwQ%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1976 Chevrolet Corvette Stingray"
+                  - link "watch 1976 Chevrolet Corvette Stingray" [ref=e1623] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=227194455750&pt=null&srt=01000b000000508e5926668271b49f1cfca9b13e6030a789ac365093a3735e86fed2647353ddeb733f0adf7ce79eb0725f92e475d28b23686f615e61fe6ba0a908250c51fc3e0759b43d60b6bbd0c3e343f2dab1d44083&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1624]:
+                      - img
+                - generic [ref=e1625]:
+                  - generic [ref=e1626]:
+                    - link "New Listing 1976 Chevrolet Corvette Stingray Opens in a new window or tab" [ref=e1627] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/227194455750?_skw=Chevrolet&itmmeta=01KG5RB1Z9T0DQKB7QZ4P450YF&hash=item34e5d846c6:g:qSEAAeSwTqNpe8CC&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqdMZ%2BOJ9AeFIRwUh5oZGw%2BCNJwwtZzYY9K6O9ICr4eyjEBGK6rbcxmRVsHiNIshEsrpI8ahRHa9mb53YE%2FqhEogHzEQXx34bMPMTvcof6ifCgZ6q%2FcgHy2pd4SD%2BtuLkjoj%2Ft41vfskuz2%2F9sTUWUgpUQvpEsVWsEzHxD9WjI4wAtvJmLZSkX1JfwBO%2Brok%2FRvJDdpHkeg2sF5MMSRUUNXXJKHI449nUaS6P4Ru8M2uthQ5weVUKKO3vuviP76mwQ%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 1976 Chevrolet Corvette Stingray Opens in a new window or tab" [level=3] [ref=e1628]:
+                        - generic [ref=e1629]: New Listing
+                        - text: 1976 Chevrolet Corvette Stingray
+                        - generic [ref=e1630]: Opens in a new window or tab
+                    - generic [ref=e1632]: Pre-Owned
+                  - generic [ref=e1633]:
+                    - generic [ref=e1634]:
+                      - generic [ref=e1635]: $7,200.00
+                      - generic [ref=e1636]:
+                        - text: 0 bids ·
+                        - generic [ref=e1637]:
+                          - generic [ref=e1638]: Time left
+                          - generic [ref=e1639]: 6d 23h left
+                          - generic [ref=e1640]: (Thu, 10:18 PM)
+                      - generic [ref=e1641]: $9,999.00
+                      - generic [ref=e1642]: Buy It Now
+                      - generic [ref=e1643]: Shipping not specified
+                      - generic [ref=e1644]: Located in United States
+                    - generic [ref=e1645]:
+                      - generic [ref=e1646]: "Year: 1976"
+                      - generic [ref=e1647]: "Miles: 61,817"
+                      - generic [ref=e1648]: "Brand: Chevrolet"
+                      - generic [ref=e1649]: druk_auto_sales 100% positive (41)
+                  - generic [ref=e1650]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1651]: Sponsored
+            - listitem [ref=e1652]:
+              - generic [ref=e1653]:
+                - generic [ref=e1655]:
+                  - link "1993 Chevrolet Gmt-400 4 Wheel Drive Regular Cab" [ref=e1659] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397528655302?_skw=Chevrolet&itmmeta=01KG5RB1Z96TR55DAC1YTXG9G1&hash=item5c8e8de5c6:g:0x8AAeSwjddpc-8w&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrUSSCPW7IMogrdeRzRKfwyUCjZ6zJPVL3Phqb1rtP7iM3WmwuihPsf--vp8OM0mvu5qqvR7ZpCuYH8rqr%2BOcxIvhs3ljF7Fv85LqvEpxh2u0fQfpTJheqbprMkKuKtwX5ECyxZbfQUz5kDkYQtgUb82Lwp00bvxDoOgUutUzZqnxlRUgBIgpdMH0CqgIfI0t3k1g9yMcy2iXbamS4IQXdHzWoIfjFRHQowQoCxivVyIBf%2FRq1ww%2BjiA5cPx7ydoCWppqKpH%2BRDKG%2FZOhHM2MJF28fmOklGsScmzEN86xIIXQ%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1993 Chevrolet Gmt-400 4 Wheel Drive Regular Cab"
+                  - link "watch 1993 Chevrolet Gmt-400 4 Wheel Drive Regular Cab" [ref=e1661] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397528655302&pt=null&srt=01000b0000005023b59ed9e3b496fce1aedce5013d92bba11c5071cc721458a3988a9965733420d9271057f9e97d3e5e743c1ccd533cded62b3efbd7f7605a9682923e332d8b31e09217a9eec4a94fa228c10b43371c1a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1662]:
+                      - img
+                - generic [ref=e1663]:
+                  - generic [ref=e1664]:
+                    - link "1993 Chevrolet Gmt-400 4 Wheel Drive Regular Cab Opens in a new window or tab" [ref=e1665] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397528655302?_skw=Chevrolet&itmmeta=01KG5RB1Z96TR55DAC1YTXG9G1&hash=item5c8e8de5c6:g:0x8AAeSwjddpc-8w&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrUSSCPW7IMogrdeRzRKfwyUCjZ6zJPVL3Phqb1rtP7iM3WmwuihPsf--vp8OM0mvu5qqvR7ZpCuYH8rqr%2BOcxIvhs3ljF7Fv85LqvEpxh2u0fQfpTJheqbprMkKuKtwX5ECyxZbfQUz5kDkYQtgUb82Lwp00bvxDoOgUutUzZqnxlRUgBIgpdMH0CqgIfI0t3k1g9yMcy2iXbamS4IQXdHzWoIfjFRHQowQoCxivVyIBf%2FRq1ww%2BjiA5cPx7ydoCWppqKpH%2BRDKG%2FZOhHM2MJF28fmOklGsScmzEN86xIIXQ%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1993 Chevrolet Gmt-400 4 Wheel Drive Regular Cab Opens in a new window or tab" [level=3] [ref=e1666]:
+                        - text: 1993 Chevrolet Gmt-400 4 Wheel Drive Regular Cab
+                        - generic [ref=e1667]: Opens in a new window or tab
+                    - generic [ref=e1669]: Gmt-400 4 Wheel Drive Regular Cab Black 5.7L Gas V8
+                    - generic [ref=e1671]: Pre-Owned
+                  - generic [ref=e1672]:
+                    - generic [ref=e1673]:
+                      - generic [ref=e1674]: $25,993.00
+                      - generic [ref=e1675]: or Best Offer
+                      - generic [ref=e1676]: Shipping not specified
+                      - generic [ref=e1677]: Located in United States
+                    - generic [ref=e1678]:
+                      - generic [ref=e1679]: "Year: 1993"
+                      - generic [ref=e1680]: "Miles: 56,272"
+                      - generic [ref=e1681]: "Brand: Chevrolet"
+                      - generic [ref=e1682]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e1683]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1684]: Sponsored
+            - listitem [ref=e1685]:
+              - generic [ref=e1686]:
+                - generic [ref=e1688]:
+                  - link "1968 Chevrolet El Camino" [ref=e1692] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/406645579603?_skw=Chevrolet&itmmeta=01KG5RB1Z9MW55637RCSF084NX&hash=item5eadf71f53:g:EgEAAeSwbHFpcX2X&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqE9cFZ2AkMKgldu86dZ2XIZwU66QB7lUYxozpZmcWFGi8e8VjamZL2iWx6KFdAktB%2BXlBMY1A2JLrJYUCpLkWfScO%2F1CxItGKC3zCefAZjkLVYTl6ZTgSKx8nT%2Fl3zsAE5LJfIfJYvq%2FN4nzYPM4OTzwMgbNdgNFqMLJCt6TXUabDZ50z5Itcxm7hnKzGJEMgvXzb4KpLQHhJIVqV6zMFvz6qw1QEXW3HevcTavzW8fjFBv65K31Ce%2B0Fk7wRDshXkmf02buqD7eJ5LrBedMiLqapf0YjgUe5BiHcm5o0IJw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1968 Chevrolet El Camino"
+                  - link "watch 1968 Chevrolet El Camino" [ref=e1694] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=406645579603&pt=null&srt=01000b000000505cd87b1572502cd726fe7fb70782de8197666c98a6af7be40d502cc5ec63e2264fee77e4f57bd8ef809fef41d4b0b5cde924eee23feefb58d9610309d0533fb98ad5e1c5bff0bf17241943f5d7a81566&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1695]:
+                      - img
+                - generic [ref=e1696]:
+                  - generic [ref=e1697]:
+                    - link "1968 Chevrolet El Camino Opens in a new window or tab" [ref=e1698] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/406645579603?_skw=Chevrolet&itmmeta=01KG5RB1Z9MW55637RCSF084NX&hash=item5eadf71f53:g:EgEAAeSwbHFpcX2X&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqE9cFZ2AkMKgldu86dZ2XIZwU66QB7lUYxozpZmcWFGi8e8VjamZL2iWx6KFdAktB%2BXlBMY1A2JLrJYUCpLkWfScO%2F1CxItGKC3zCefAZjkLVYTl6ZTgSKx8nT%2Fl3zsAE5LJfIfJYvq%2FN4nzYPM4OTzwMgbNdgNFqMLJCt6TXUabDZ50z5Itcxm7hnKzGJEMgvXzb4KpLQHhJIVqV6zMFvz6qw1QEXW3HevcTavzW8fjFBv65K31Ce%2B0Fk7wRDshXkmf02buqD7eJ5LrBedMiLqapf0YjgUe5BiHcm5o0IJw%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1968 Chevrolet El Camino Opens in a new window or tab" [level=3] [ref=e1699]:
+                        - text: 1968 Chevrolet El Camino
+                        - generic [ref=e1700]: Opens in a new window or tab
+                    - generic [ref=e1702]: Classic Car Addict Mesa
+                    - generic [ref=e1704]: Pre-Owned
+                  - generic [ref=e1705]:
+                    - generic [ref=e1706]:
+                      - generic [ref=e1707]: $3,500.00
+                      - generic [ref=e1708]:
+                        - text: 1 bid ·
+                        - generic [ref=e1709]:
+                          - generic [ref=e1710]: Time left
+                          - generic [ref=e1711]: 5d 4h left
+                          - generic [ref=e1712]: (Wed, 03:28 AM)
+                      - generic [ref=e1713]: $22,994.00
+                      - generic [ref=e1714]: Buy It Now
+                      - generic [ref=e1715]: Shipping not specified
+                      - generic [ref=e1716]: Located in United States
+                    - generic [ref=e1717]:
+                      - generic [ref=e1718]: "Year: 1968"
+                      - generic [ref=e1719]: "Miles: 59,549"
+                      - generic [ref=e1720]: "Brand: Chevrolet"
+                      - generic [ref=e1721]: classic_car_addict 100% positive (23)
+                  - generic [ref=e1722]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1723]: Sponsored
+            - listitem [ref=e1724]:
+              - generic [ref=e1725]:
+                - generic [ref=e1727]:
+                  - link "1967 Chevrolet El Camino 396 Big Block, Automatic" [ref=e1731] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397536636696?_skw=Chevrolet&itmmeta=01KG5RB1Z9MCQR7PBQ3Y6870E7&hash=item5c8f07af18:g:-OgAAeSwEvRpZUQQ&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpqPN3ITch5YZFdQ4GEbJn0kja%2BZ98P9toRJTqyBUCHKRohBjoH6F%2BBNhB5vLTlVL7rus7mSY8EaHj7fR%2F6gM7pdN24DTcvyKDaII4Crl1ggmEiDEk42WvRl2Lh2%2FdWmabbpXcSr26QU2HxPAv5mIstA%2FyHSlXE2cTN19tYe2XV0L13T44IL9wYYh8fVA%2Bep2lD%2BxKr%2BljBdDTBplMdiM56s2oUB5cOEgmQp2OWTepcxCvh1oIBtoT3aXXID%2BMrRlypZ8%2BsPtnc6Mil9QAZE4eMsiiCx2E%2Fif2KWtnBg1%2Fr2g%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1967 Chevrolet El Camino 396 Big Block, Automatic"
+                  - link "watch 1967 Chevrolet El Camino 396 Big Block, Automatic" [ref=e1733] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397536636696&pt=null&srt=01000b0000005024b770404106e5bea8f9d85d8f03729db952b46e9659461e7050562f7ef36d0305748a06842cf9378f348eaf388edd4769af0ca56aed619748c1bd3b64ca04b02ea7e93e1e2d9822ab2be81c81716720&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1734]:
+                      - img
+                - generic [ref=e1735]:
+                  - generic [ref=e1736]:
+                    - link "1967 Chevrolet El Camino 396 Big Block, Automatic Opens in a new window or tab" [ref=e1737] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397536636696?_skw=Chevrolet&itmmeta=01KG5RB1Z9MCQR7PBQ3Y6870E7&hash=item5c8f07af18:g:-OgAAeSwEvRpZUQQ&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpqPN3ITch5YZFdQ4GEbJn0kja%2BZ98P9toRJTqyBUCHKRohBjoH6F%2BBNhB5vLTlVL7rus7mSY8EaHj7fR%2F6gM7pdN24DTcvyKDaII4Crl1ggmEiDEk42WvRl2Lh2%2FdWmabbpXcSr26QU2HxPAv5mIstA%2FyHSlXE2cTN19tYe2XV0L13T44IL9wYYh8fVA%2Bep2lD%2BxKr%2BljBdDTBplMdiM56s2oUB5cOEgmQp2OWTepcxCvh1oIBtoT3aXXID%2BMrRlypZ8%2BsPtnc6Mil9QAZE4eMsiiCx2E%2Fif2KWtnBg1%2Fr2g%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1967 Chevrolet El Camino 396 Big Block, Automatic Opens in a new window or tab" [level=3] [ref=e1738]:
+                        - text: 1967 Chevrolet El Camino 396 Big Block, Automatic
+                        - generic [ref=e1739]: Opens in a new window or tab
+                    - generic [ref=e1741]: El Camino 396 Big Block, Automatic Red Automatic
+                    - generic [ref=e1743]: Pre-Owned
+                  - generic [ref=e1744]:
+                    - generic [ref=e1745]:
+                      - generic [ref=e1746]: $7,593.40
+                      - generic [ref=e1747]:
+                        - text: 0 bids ·
+                        - generic [ref=e1748]:
+                          - generic [ref=e1749]: Time left
+                          - generic [ref=e1750]: 3d 6h left
+                          - generic [ref=e1751]: (Mon, 04:56 AM)
+                      - generic [ref=e1752]: Shipping not specified
+                      - generic [ref=e1753]: Located in United States
+                    - generic [ref=e1754]:
+                      - generic [ref=e1755]: "Year: 1967"
+                      - generic [ref=e1756]: "Miles: 52,142"
+                      - generic [ref=e1757]: "Brand: Chevrolet"
+                      - generic [ref=e1758]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e1759]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1760]: Sponsored
+            - listitem [ref=e1761]:
+              - generic [ref=e1762]:
+                - generic [ref=e1764]:
+                  - link "2024 Chevrolet Express G2500 LT Van 3D" [ref=e1768] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/177818791683?_skw=Chevrolet&itmmeta=01KG5RB1Z9J77CN3E1MESS9AV8&hash=item2966d36f03:g:LucAAeSwIidpevcu&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FojwCqTItTTmGw3OJhpH2fYvHGJs7QqGyh0WiTru0d6JPQ%2BrhGC%2BOvPxReBcBAaKkwOGEmdjMne%2BIk95oWxRSTcmdaOGbnoZL%2FQW%2Fy1e1aHDDi9ReROrIg8hWyCbgGycGmXt9zaLtaCMlnD1Hoj76cpU%2FitpSzO3IdNjcYqL4jXvmvfWMOmF2y0IzP%2FPNt37tnLE%2Bu%2BB8yZ3VZ3MB0ZJNuJHdCC%2BxidfVJOMnbev8atkpd0M%2F21y8j%2B1cVmh8n8xqM%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "2024 Chevrolet Express G2500 LT Van 3D"
+                  - link "watch 2024 Chevrolet Express G2500 LT Van 3D" [ref=e1770] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=177818791683&pt=null&srt=01000b0000005044b669503a0aa74c64063b4d05240878cca3b2aa081ddfd543655acb9140d646b1254664554e8ecc0e792ef9ad57a9d1bc3a70176313a737f8d5af360422214f1d833d671bcc3dcd59130d6da3f735b6&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1771]:
+                      - img
+                - generic [ref=e1772]:
+                  - generic [ref=e1773]:
+                    - link "New Listing 2024 Chevrolet Express G2500 LT Van 3D Opens in a new window or tab" [ref=e1774] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/177818791683?_skw=Chevrolet&itmmeta=01KG5RB1Z9J77CN3E1MESS9AV8&hash=item2966d36f03:g:LucAAeSwIidpevcu&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FojwCqTItTTmGw3OJhpH2fYvHGJs7QqGyh0WiTru0d6JPQ%2BrhGC%2BOvPxReBcBAaKkwOGEmdjMne%2BIk95oWxRSTcmdaOGbnoZL%2FQW%2Fy1e1aHDDi9ReROrIg8hWyCbgGycGmXt9zaLtaCMlnD1Hoj76cpU%2FitpSzO3IdNjcYqL4jXvmvfWMOmF2y0IzP%2FPNt37tnLE%2Bu%2BB8yZ3VZ3MB0ZJNuJHdCC%2BxidfVJOMnbev8atkpd0M%2F21y8j%2B1cVmh8n8xqM%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 2024 Chevrolet Express G2500 LT Van 3D Opens in a new window or tab" [level=3] [ref=e1775]:
+                        - generic [ref=e1776]: New Listing
+                        - text: 2024 Chevrolet Express G2500 LT Van 3D
+                        - generic [ref=e1777]: Opens in a new window or tab
+                    - generic [ref=e1779]: Repairable, Rebuidable, Low price, We Export worldwide!
+                    - generic [ref=e1781]: Pre-Owned
+                  - generic [ref=e1782]:
+                    - generic [ref=e1783]:
+                      - generic [ref=e1784]: $8,980.00
+                      - generic [ref=e1785]: or Best Offer
+                      - generic [ref=e1786]: Shipping not specified
+                      - generic [ref=e1787]: Located in United States
+                    - generic [ref=e1788]:
+                      - generic [ref=e1789]: "Year: 2024"
+                      - generic [ref=e1790]: "Miles: 1"
+                      - generic [ref=e1791]: "Brand: Chevrolet"
+                      - generic [ref=e1792]: aeofmiami 100% positive (2.1K)
+                  - generic [ref=e1793]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1794]: Sponsored
+            - listitem [ref=e1795]:
+              - generic [ref=e1796]:
+                - generic [ref=e1798]:
+                  - link "1965 Chevrolet Corvette Stingray Coupe Hard Top" [ref=e1802] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/187979908641?_skw=Chevrolet&itmmeta=01KG5RB1Z9262M90N69N37ADWP&hash=item2bc479c621:g:y30AAOSw22poWzZj&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrrklDOFjf6pmG92%2BLNkSui0wMoa6%2FmcWJOXol73tVOyPcEteZZ0uAJNzgEqduL2W6j6UEdlk5gI9lU%2FfEEjLeK8oxLiXWW8%2BYaG3LeNpRcRiJiMHePYfKs3MXIIzLOJ%2F6nJavxloycFgMP4UiM5s47Rbsq8QYZGLY9uoHCwe5QtMCtB--6UZVK3bM7IQXS9BGwru4zF%2FE4zU4qwqpTzqcaM7%2FxDSOasf7XiyehpnK6ge42qByh8pI7u9Pmu0u14Ag%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1965 Chevrolet Corvette Stingray Coupe Hard Top"
+                  - link "watch 1965 Chevrolet Corvette Stingray Coupe Hard Top" [ref=e1804] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=187979908641&pt=null&srt=01000b000000502dac5bd4a412a2ff9aa26c1e6d43835e05a83afd9020d432a680a14e5de125a64d50636577cd02b275ebbaf9162852e8cab0ebcb9e16c0e7101ea7f41ce6447b54253c0bc752d35405bb995a1c13f930&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1805]:
+                      - img
+                - generic [ref=e1806]:
+                  - generic [ref=e1807]:
+                    - link "1965 Chevrolet Corvette Stingray Coupe Hard Top Opens in a new window or tab" [ref=e1808] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/187979908641?_skw=Chevrolet&itmmeta=01KG5RB1Z9262M90N69N37ADWP&hash=item2bc479c621:g:y30AAOSw22poWzZj&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrrklDOFjf6pmG92%2BLNkSui0wMoa6%2FmcWJOXol73tVOyPcEteZZ0uAJNzgEqduL2W6j6UEdlk5gI9lU%2FfEEjLeK8oxLiXWW8%2BYaG3LeNpRcRiJiMHePYfKs3MXIIzLOJ%2F6nJavxloycFgMP4UiM5s47Rbsq8QYZGLY9uoHCwe5QtMCtB--6UZVK3bM7IQXS9BGwru4zF%2FE4zU4qwqpTzqcaM7%2FxDSOasf7XiyehpnK6ge42qByh8pI7u9Pmu0u14Ag%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1965 Chevrolet Corvette Stingray Coupe Hard Top Opens in a new window or tab" [level=3] [ref=e1809]:
+                        - text: 1965 Chevrolet Corvette Stingray Coupe Hard Top
+                        - generic [ref=e1810]: Opens in a new window or tab
+                    - generic [ref=e1812]: X2 Builders Granite City
+                    - generic [ref=e1814]: Pre-Owned
+                  - generic [ref=e1815]:
+                    - generic [ref=e1816]:
+                      - generic [ref=e1817]: $41,900.00
+                      - generic [ref=e1818]: or Best Offer
+                      - generic [ref=e1819]: Shipping not specified
+                      - generic [ref=e1820]: Located in United States
+                      - generic [ref=e1821]: 58 watchers
+                    - generic [ref=e1822]:
+                      - generic [ref=e1823]: "Year: 1965"
+                      - generic [ref=e1824]: "Miles: 61,933"
+                      - generic [ref=e1825]: "Brand: Chevrolet"
+                      - generic [ref=e1826]: x2builders 98.9% positive (3.1K)
+                  - generic [ref=e1827]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1828]: Sponsored
+            - listitem [ref=e1829]:
+              - generic [ref=e1830]:
+                - generic [ref=e1832]:
+                  - link "1966 Chevrolet Impala SS" [ref=e1836] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/168109980531?_skw=Chevrolet&itmmeta=01KG5RB1Z97JBNN9WQDBKH0TF0&hash=item272422bb73:g:fYAAAeSwjR1pZKX7&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrhTF8YMQrw1y59OUd6%2BZl5K0OhmYPChWbV1ko%2FqLWoHhA6L3PNQ61BCi3Z303CNw1d4uCNztNk9cRjeGIG5zVfDw9mrRIWzwdLTsl4aufvQc8A0026E9JB5Bnz2dEZnhPxlhCQev1HpOmksa5LWtg%2BGEnCQcozTrSLVVBBE9uOusTe0D52gv78FWdUTN61fI9NTjmjdwlwRwSm7noVXfTyL0cL0V2ul4VQm6cRcamzWRednJ3sIpXLILzMOB%2BO2zLXmp1%2FYaogWj%2B1LfFp8hNZnBJbxtJvl1FY8E2hlA5%2B2A%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1966 Chevrolet Impala SS"
+                  - link "watch 1966 Chevrolet Impala SS" [ref=e1838] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=168109980531&pt=null&srt=01000b00000050841ce4bd3de372c7f4c4b85310ebe8dbd408c96c6607878a382970a9ab6779fb8c71005614866410fcd28ec7109810911bf1a7b5b102133b3bc8b53a636088e0838eb3c8bd3b10645dca8e593a642a13&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1839]:
+                      - img
+                - generic [ref=e1840]:
+                  - generic [ref=e1841]:
+                    - link "1966 Chevrolet Impala SS Opens in a new window or tab" [ref=e1842] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/168109980531?_skw=Chevrolet&itmmeta=01KG5RB1Z97JBNN9WQDBKH0TF0&hash=item272422bb73:g:fYAAAeSwjR1pZKX7&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrhTF8YMQrw1y59OUd6%2BZl5K0OhmYPChWbV1ko%2FqLWoHhA6L3PNQ61BCi3Z303CNw1d4uCNztNk9cRjeGIG5zVfDw9mrRIWzwdLTsl4aufvQc8A0026E9JB5Bnz2dEZnhPxlhCQev1HpOmksa5LWtg%2BGEnCQcozTrSLVVBBE9uOusTe0D52gv78FWdUTN61fI9NTjmjdwlwRwSm7noVXfTyL0cL0V2ul4VQm6cRcamzWRednJ3sIpXLILzMOB%2BO2zLXmp1%2FYaogWj%2B1LfFp8hNZnBJbxtJvl1FY8E2hlA5%2B2A%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1966 Chevrolet Impala SS Opens in a new window or tab" [level=3] [ref=e1843]:
+                        - text: 1966 Chevrolet Impala SS
+                        - generic [ref=e1844]: Opens in a new window or tab
+                    - generic [ref=e1846]: Florida! Fly In Drive Home Or We Can Ship To Your Door!
+                    - generic [ref=e1848]: Pre-Owned
+                  - generic [ref=e1849]:
+                    - generic [ref=e1850]:
+                      - generic [ref=e1851]: $1,551.00
+                      - generic [ref=e1852]:
+                        - text: 25 bids ·
+                        - generic [ref=e1853]:
+                          - generic [ref=e1854]: Time left
+                          - generic [ref=e1855]: 5d 18h left
+                          - generic [ref=e1856]: (Wed, 05:44 PM)
+                      - generic [ref=e1857]: Shipping not specified
+                      - generic [ref=e1858]: Located in United States
+                    - generic [ref=e1859]:
+                      - generic [ref=e1860]: "Year: 1966"
+                      - generic [ref=e1861]: "Miles: 1,966"
+                      - generic [ref=e1862]: "Brand: Chevrolet"
+                      - generic [ref=e1863]: kds*auto*florida* 100% positive (987)
+                  - generic [ref=e1864]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1865]: Sponsored
+            - listitem [ref=e1866]:
+              - generic [ref=e1867]:
+                - generic [ref=e1869]:
+                  - link "1972 Chevrolet Pickup - K10 - 4X4 - 4 SPEED MANUAL -SEE VIDEO" [ref=e1873] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287095687779?_skw=Chevrolet&itmmeta=01KG5RB1Z9V1EPYPX0B2DKVYTM&hash=item42d83c8a63:g:yZ0AAeSwNn1pTsp4&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Freu1dIizDaIEzuXv9HveNJ3biKvOX5MTacDDMgedXPF3I1bYRby1TQBfKO7gNW5pkXEjaOZ1cWZi2l1VMsxraBuhSQFnfHrgw0jl%2FaleT8J9Nn01jvsiOZZgm75cCVtqDYYkkvwhXoRxC518kbKpt3ZYnVfMdRFEdGYClJRPTRNgBw5J4LqZvVWKsADOTo2WudxTf4hF5%2FZlJ96taqgE33WubQBfUSeZUJd9Lk3tb9q8qXK5qGZSxNIOwWRO%2Bjt4NVvFoPT0LfTtp4A4ufKo6JgWPt1lnfMghhxn5cEWWNoA%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1972 Chevrolet Pickup - K10 - 4X4 - 4 SPEED MANUAL -SEE VIDEO"
+                  - link "watch 1972 Chevrolet Pickup - K10 - 4X4 - 4 SPEED MANUAL -SEE VIDEO" [ref=e1875] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287095687779&pt=null&srt=01000b00000050cacd5e150f6e1e858b0e7fda7b870915a3aa7aed2583c1f0a1d7128fd99400f19a2ae9c13c94b476a89721feecea69767e97cf7cb57c963675a0406c111c6c90d09414f13b46db1105a7c585999ad13e&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1876]:
+                      - img
+                - generic [ref=e1877]:
+                  - generic [ref=e1878]:
+                    - link "1972 Chevrolet Pickup - K10 - 4X4 - 4 SPEED MANUAL -SEE VIDEO Opens in a new window or tab" [ref=e1879] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287095687779?_skw=Chevrolet&itmmeta=01KG5RB1Z9V1EPYPX0B2DKVYTM&hash=item42d83c8a63:g:yZ0AAeSwNn1pTsp4&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Freu1dIizDaIEzuXv9HveNJ3biKvOX5MTacDDMgedXPF3I1bYRby1TQBfKO7gNW5pkXEjaOZ1cWZi2l1VMsxraBuhSQFnfHrgw0jl%2FaleT8J9Nn01jvsiOZZgm75cCVtqDYYkkvwhXoRxC518kbKpt3ZYnVfMdRFEdGYClJRPTRNgBw5J4LqZvVWKsADOTo2WudxTf4hF5%2FZlJ96taqgE33WubQBfUSeZUJd9Lk3tb9q8qXK5qGZSxNIOwWRO%2Bjt4NVvFoPT0LfTtp4A4ufKo6JgWPt1lnfMghhxn5cEWWNoA%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1972 Chevrolet Pickup - K10 - 4X4 - 4 SPEED MANUAL -SEE VIDEO Opens in a new window or tab" [level=3] [ref=e1880]:
+                        - text: 1972 Chevrolet Pickup - K10 - 4X4 - 4 SPEED MANUAL -SEE VIDEO
+                        - generic [ref=e1881]: Opens in a new window or tab
+                    - generic [ref=e1883]: Pre-Owned
+                  - generic [ref=e1884]:
+                    - generic [ref=e1885]:
+                      - generic [ref=e1886]: $47,900.00
+                      - generic [ref=e1887]: or Best Offer
+                      - generic [ref=e1888]: Shipping not specified
+                      - generic [ref=e1889]: Located in United States
+                      - generic [ref=e1890]: 11 watchers
+                    - generic [ref=e1891]:
+                      - generic [ref=e1892]: "Year: 1972"
+                      - generic [ref=e1893]: "Miles: 1,445"
+                      - generic [ref=e1894]: "Brand: Chevrolet"
+                      - generic [ref=e1895]: northshoreclassics149 100% positive (274)
+                  - generic [ref=e1896]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1897]: Sponsored
+            - listitem [ref=e1898]:
+              - generic [ref=e1899]:
+                - generic [ref=e1901]:
+                  - link "1968 Corvette" [ref=e1905] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/297972098482?_skw=Chevrolet&itmmeta=01KG5RB1Z9HV39SE4VF45MHY4V&hash=item45608565b2:g:944AAeSwzXFpd9e1&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoWNEmcNyGjAs%2FbRJ0tCliHsJrpvy8wAiKMQgxSy6IWBAoejG9i2IO%2Fi0GEOq5mXWU6OJEooljvtDCUcsYnbsolvVP53jzXKiWs0jyS6tFxpc0PzzA92PQBEhf1wZDnbyHF8487XFsS59LY%2BxJ%2FTFJiaPqFTQHxkXKmJtAL%2BFvGh3u3AXIUpxdeb727IoLCGb6NwfBp3Duyp4g1lyv4JuOkyBZdAnJs1dkXgO4L%2BaZbIyszWzKChZk7IsWDxLlbxLr8IhRbQ3AUrMJosFuiA%2FU680fyHjx3irUhQ0%2BfaBTrEQ%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1968 Corvette"
+                  - link "watch 1968 Corvette" [ref=e1907] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=297972098482&pt=null&srt=01000b0000005006eb7ce30199951a64fca20e066db7d8e4a7ade1332c17d6d9ac4a0716dbd75886c706a6902785fd1d8a9758afc7db5e6f2835e92231bcef340a8b9307ab574022792c2b6026c393ca3a8ee792b49b9d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1908]:
+                      - img
+                - generic [ref=e1909]:
+                  - generic [ref=e1910]:
+                    - link "1968 Corvette Opens in a new window or tab" [ref=e1911] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/297972098482?_skw=Chevrolet&itmmeta=01KG5RB1Z9HV39SE4VF45MHY4V&hash=item45608565b2:g:944AAeSwzXFpd9e1&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoWNEmcNyGjAs%2FbRJ0tCliHsJrpvy8wAiKMQgxSy6IWBAoejG9i2IO%2Fi0GEOq5mXWU6OJEooljvtDCUcsYnbsolvVP53jzXKiWs0jyS6tFxpc0PzzA92PQBEhf1wZDnbyHF8487XFsS59LY%2BxJ%2FTFJiaPqFTQHxkXKmJtAL%2BFvGh3u3AXIUpxdeb727IoLCGb6NwfBp3Duyp4g1lyv4JuOkyBZdAnJs1dkXgO4L%2BaZbIyszWzKChZk7IsWDxLlbxLr8IhRbQ3AUrMJosFuiA%2FU680fyHjx3irUhQ0%2BfaBTrEQ%3D%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "1968 Corvette Opens in a new window or tab" [level=3] [ref=e1912]:
+                        - text: 1968 Corvette
+                        - generic [ref=e1913]: Opens in a new window or tab
+                    - generic [ref=e1915]: Pre-Owned
+                  - generic [ref=e1916]:
+                    - generic [ref=e1917]:
+                      - generic [ref=e1918]: $49,900.00
+                      - generic [ref=e1919]: or Best Offer
+                      - generic [ref=e1920]: Shipping not specified
+                      - generic [ref=e1921]: Located in United States
+                      - generic [ref=e1922]: 12 watchers
+                    - generic [ref=e1923]:
+                      - generic [ref=e1924]: "Year: 1968"
+                      - generic [ref=e1925]: "Miles: 80,887"
+                      - generic [ref=e1926]: "Brand: Chevrolet"
+                      - generic [ref=e1927]: mershons 100% positive (378)
+                  - generic [ref=e1928]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1929]: Sponsored
+            - listitem [ref=e1930]:
+              - generic [ref=e1931]:
+                - generic [ref=e1933]:
+                  - link "1963 Chevrolet Impala" [ref=e1937] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/358166920434?_skw=Chevrolet&itmmeta=01KG5RB1Z9TS6GYZHKQ9KXC4BK&hash=item5364697cf2:g:6RsAAeSwh5ZpKkt1&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoodqyNvDF%2FnMbQw35fT5JC2trkiOYPN2Yo9fIdTuRvbFpj76AFRPT8j7JeIHmYwHCJCRE4fYGHxN021i5RzKQHN2DjZWSp5lkc3eSgFbFw%2FnFWS5YEjzT4pRppZtG35VoLxXynBHRY%2FyVJeKmvotVS4N4tRosnnfTVe6YqcFGjeGuejrLyu7EN0VQpzFvreA0IKBkvrO%2FBllymgzCEcun1TfpkoYKn05bODcwo8qsoAoJm6X5BPd9V2AcIJAtAsNc%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                    - img "1963 Chevrolet Impala"
+                  - link "watch 1963 Chevrolet Impala" [ref=e1939] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=358166920434&pt=null&srt=01000b00000050ba37f123030bac8804f0bd325330fa73386701503fce8abc6d6348b18644dd33bf6836221be2d0c82a7ad6c27095be4d3048969a0fb5f69a151f3556c38dac3a18ad4649e49ec60f842e3211b8724525&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1940]:
+                      - img
+                - generic [ref=e1941]:
+                  - generic [ref=e1942]:
+                    - link "New Listing 1963 Chevrolet Impala Opens in a new window or tab" [ref=e1943] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/358166920434?_skw=Chevrolet&itmmeta=01KG5RB1Z9TS6GYZHKQ9KXC4BK&hash=item5364697cf2:g:6RsAAeSwh5ZpKkt1&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoodqyNvDF%2FnMbQw35fT5JC2trkiOYPN2Yo9fIdTuRvbFpj76AFRPT8j7JeIHmYwHCJCRE4fYGHxN021i5RzKQHN2DjZWSp5lkc3eSgFbFw%2FnFWS5YEjzT4pRppZtG35VoLxXynBHRY%2FyVJeKmvotVS4N4tRosnnfTVe6YqcFGjeGuejrLyu7EN0VQpzFvreA0IKBkvrO%2FBllymgzCEcun1TfpkoYKn05bODcwo8qsoAoJm6X5BPd9V2AcIJAtAsNc%3D%7Ctkp%3ABk9SR9ygrLiBZw
+                      - heading "New Listing 1963 Chevrolet Impala Opens in a new window or tab" [level=3] [ref=e1944]:
+                        - generic [ref=e1945]: New Listing
+                        - text: 1963 Chevrolet Impala
+                        - generic [ref=e1946]: Opens in a new window or tab
+                    - generic [ref=e1948]: Fast Lane Classic Cars Saint Charles
+                    - generic [ref=e1950]: Pre-Owned
+                  - generic [ref=e1951]:
+                    - generic [ref=e1952]:
+                      - generic [ref=e1953]: $34,995.00
+                      - generic [ref=e1954]: or Best Offer
+                      - generic [ref=e1955]: Shipping not specified
+                      - generic [ref=e1956]: Located in United States
+                    - generic [ref=e1957]:
+                      - generic [ref=e1958]: "Year: 1963"
+                      - generic [ref=e1959]: "Miles: 37,414"
+                      - generic [ref=e1960]: "Brand: Chevrolet"
+                      - generic [ref=e1961]: fastlaneclassiccars 100% positive (216)
+                  - generic [ref=e1962]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1963]: Sponsored
+            - listitem [ref=e1964]:
+              - generic [ref=e1965]:
+                - generic [ref=e1967]:
+                  - link "1927 Chevrolet Capital Tourer" [ref=e1971] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/157637547331?_skw=Chevrolet&itmmeta=01KG5RB1Z9P5B269V9G274ZATK&hash=item24b3ee1543:g:DFgAAeSw1u1pdp~q&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoQg60B0NLP19UhPOG6d3ucyldK6qdp9jEsyOlBrXf%2BnzL4pdSe3uKUANzQGOPvgznkctUMPBfk%2BqOGK3vbfDBOVUIjQRFecpXGJ%2FvhvuKWAUWe2Q%2BwPTki3VUwusk0Xk1CjkK00fDsvTQWpxPRJcwZe71zdNl%2B%2BnFmusS8XxA2LAPQJef%2FN5rCzz2OHlK8Fi8P399LwTv%2BqjjKO9EVwclP3of4%2FnoIwconjiDjzzIAYlcC8im6W3uas%2BB6urDnDFFZwZ1ugvwVbKT%2BWLuMW%2F7la2NByPPm%2FShThcNW3JTusA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1927 Chevrolet Capital Tourer"
+                  - link "watch 1927 Chevrolet Capital Tourer" [ref=e1973] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=157637547331&pt=null&srt=01000b00000050e55e2329d7709dac8935080a8d61777cb1ec1d4d8bed3445604c37314c452f0361b164cbe49285bb1d5ba60fe727c5c5711b0d513fa81fa5cc023e10decd76b38919a0fffda398b3ec2754cbd40c492d&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e1974]:
+                      - img
+                - generic [ref=e1975]:
+                  - generic [ref=e1976]:
+                    - link "1927 Chevrolet Capital Tourer Opens in a new window or tab" [ref=e1977] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/157637547331?_skw=Chevrolet&itmmeta=01KG5RB1Z9P5B269V9G274ZATK&hash=item24b3ee1543:g:DFgAAeSw1u1pdp~q&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoQg60B0NLP19UhPOG6d3ucyldK6qdp9jEsyOlBrXf%2BnzL4pdSe3uKUANzQGOPvgznkctUMPBfk%2BqOGK3vbfDBOVUIjQRFecpXGJ%2FvhvuKWAUWe2Q%2BwPTki3VUwusk0Xk1CjkK00fDsvTQWpxPRJcwZe71zdNl%2B%2BnFmusS8XxA2LAPQJef%2FN5rCzz2OHlK8Fi8P399LwTv%2BqjjKO9EVwclP3of4%2FnoIwconjiDjzzIAYlcC8im6W3uas%2BB6urDnDFFZwZ1ugvwVbKT%2BWLuMW%2F7la2NByPPm%2FShThcNW3JTusA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1927 Chevrolet Capital Tourer Opens in a new window or tab" [level=3] [ref=e1978]:
+                        - text: 1927 Chevrolet Capital Tourer
+                        - generic [ref=e1979]: Opens in a new window or tab
+                    - generic [ref=e1981]: Pre-Owned
+                  - generic [ref=e1982]:
+                    - generic [ref=e1983]:
+                      - generic [ref=e1984]: $12,900.00
+                      - generic [ref=e1985]: or Best Offer
+                      - generic [ref=e1986]: Shipping not specified
+                      - generic [ref=e1987]: Located in United States
+                      - generic [ref=e1988]: 20 watchers
+                    - generic [ref=e1989]:
+                      - generic [ref=e1990]: "Year: 1927"
+                      - generic [ref=e1991]: "Miles: 0"
+                      - generic [ref=e1992]: "Brand: Chevrolet"
+                      - generic [ref=e1993]: artandspeed 100% positive (260)
+                  - generic [ref=e1994]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e1995]: Sponsored
+            - listitem [ref=e1996]:
+              - generic [ref=e1997]:
+                - generic [ref=e1999]:
+                  - link "1951 Chevrolet 3100 5-Window Custom Pickup ? Big Block Power, Show-Stopping" [ref=e2003] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397529729752?_skw=Chevrolet&itmmeta=01KG5RB1Z93YRDBDAVN2PRZV7M&hash=item5c8e9e4ad8:g:M6YAAeSwXy9pZUQm&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqgH9B48g%2BHH6LTDZqw0iGA9e8mp6Uht%2FWIcPEXaNOjo%2FTaZB2H6Nn%2BKKT8HfVWmznsjM6r2AM9Eck0k2ZR4IT762ZrY0b%2F84dNcGMTER0EMY%2BzJAyLP2s5BHuNX5ajrBqTgaTOCyE%2B0tV%2FduTZwjq33OQkzYZ6nmIqyJ%2BdGdswCpqmlbnd2eJW%2FcC4oOxdrJYgch%2BsAJDCHAAmFK7G59mn3RHQjrNSdCN4VeWV%2BDDn4VWpFyvo9quJKsMCGL1clKg%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1951 Chevrolet 3100 5-Window Custom Pickup ? Big Block Power, Show-Stopping"
+                  - link "watch 1951 Chevrolet 3100 5-Window Custom Pickup ? Big Block Power, Show-Stopping" [ref=e2005] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397529729752&pt=null&srt=01000b00000050f42dd8262615e8b662b0dc1b94395b1e7c9f9af0733dc3a145949e5d29398f7fb44a84a954039a3aba660318e109e67a7203d9f0d46e3315fd700b6a795ad803da85275e551ccf1ae037c8538407033c&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2006]:
+                      - img
+                - generic [ref=e2007]:
+                  - generic [ref=e2008]:
+                    - link "1951 Chevrolet 3100 5-Window Custom Pickup ? Big Block Power, Show-Stopping Opens in a new window or tab" [ref=e2009] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397529729752?_skw=Chevrolet&itmmeta=01KG5RB1Z93YRDBDAVN2PRZV7M&hash=item5c8e9e4ad8:g:M6YAAeSwXy9pZUQm&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqgH9B48g%2BHH6LTDZqw0iGA9e8mp6Uht%2FWIcPEXaNOjo%2FTaZB2H6Nn%2BKKT8HfVWmznsjM6r2AM9Eck0k2ZR4IT762ZrY0b%2F84dNcGMTER0EMY%2BzJAyLP2s5BHuNX5ajrBqTgaTOCyE%2B0tV%2FduTZwjq33OQkzYZ6nmIqyJ%2BdGdswCpqmlbnd2eJW%2FcC4oOxdrJYgch%2BsAJDCHAAmFK7G59mn3RHQjrNSdCN4VeWV%2BDDn4VWpFyvo9quJKsMCGL1clKg%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1951 Chevrolet 3100 5-Window Custom Pickup ? Big Block Power, Show-Stopping Opens in a new window or tab" [level=3] [ref=e2010]:
+                        - text: 1951 Chevrolet 3100 5-Window Custom Pickup ? Big Block Power, Show-Stopping
+                        - generic [ref=e2011]: Opens in a new window or tab
+                    - generic [ref=e2013]: 3100 5-Window Custom Pickup ? Big Block Power,
+                    - generic [ref=e2015]: Pre-Owned
+                  - generic [ref=e2016]:
+                    - generic [ref=e2017]:
+                      - generic [ref=e2018]: $10,990.20
+                      - generic [ref=e2019]:
+                        - text: 1 bid ·
+                        - generic [ref=e2020]:
+                          - generic [ref=e2021]: Time left
+                          - generic [ref=e2022]: 1d 7h left
+                          - generic [ref=e2023]: (Sat, 06:31 AM)
+                      - generic [ref=e2024]: Shipping not specified
+                      - generic [ref=e2025]: Located in United States
+                    - generic [ref=e2026]:
+                      - generic [ref=e2027]: "Year: 1951"
+                      - generic [ref=e2028]: "Miles: 10,343"
+                      - generic [ref=e2029]: "Brand: Chevrolet"
+                      - generic [ref=e2030]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e2031]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2032]: Sponsored
+            - listitem [ref=e2033]:
+              - generic [ref=e2034]:
+                - generic [ref=e2036]:
+                  - link "2021 Chevrolet Camaro SS with Many Upgrades" [ref=e2040] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/227194386787?_skw=Chevrolet&itmmeta=01KG5RB1Z9H4FG4WKT9092DFTQ&hash=item34e5d73963:g:19cAAeSwWjto-5s6&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoF6q8b1O4%2BAZImy2%2BawIuUQ%2FtGaKfTWbzMzVfarqX%2FFgxfU5v%2F%2BFuAxegEWHOdAPZBGn4QG8rD6JSb9Rs2kjhHUtxdby1uqxl09Uql62BcWG91YgaNRQxbnY6qp2MRwAQ3gSTgeAAXVJi%2Fdfhp2hbrhnk0VFgzKFmpEJiAwjYWASe9kGnapkRXGrqMON7q6A1kpyXlfBSJB1%2BeipiBH%2BcUEq0QYVPbSTLwh0nnATPFHqyw51ZB7n%2FVawqUBu0cMkw%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2021 Chevrolet Camaro SS with Many Upgrades"
+                  - link "watch 2021 Chevrolet Camaro SS with Many Upgrades" [ref=e2042] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=227194386787&pt=null&srt=01000b00000050f8459c7a509ef9260ee975711ffe468500361fc7fa371727c71a8775b6f16801338bb4a0342cd7a84af2887f132fb011100226a50d067db1ddcfd5c5a86a841dec10a79767f272189ee74c90d65dd8be&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2043]:
+                      - img
+                - generic [ref=e2044]:
+                  - generic [ref=e2045]:
+                    - link "New Listing 2021 Chevrolet Camaro SS with Many Upgrades Opens in a new window or tab" [ref=e2046] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/227194386787?_skw=Chevrolet&itmmeta=01KG5RB1Z9H4FG4WKT9092DFTQ&hash=item34e5d73963:g:19cAAeSwWjto-5s6&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoF6q8b1O4%2BAZImy2%2BawIuUQ%2FtGaKfTWbzMzVfarqX%2FFgxfU5v%2F%2BFuAxegEWHOdAPZBGn4QG8rD6JSb9Rs2kjhHUtxdby1uqxl09Uql62BcWG91YgaNRQxbnY6qp2MRwAQ3gSTgeAAXVJi%2Fdfhp2hbrhnk0VFgzKFmpEJiAwjYWASe9kGnapkRXGrqMON7q6A1kpyXlfBSJB1%2BeipiBH%2BcUEq0QYVPbSTLwh0nnATPFHqyw51ZB7n%2FVawqUBu0cMkw%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 2021 Chevrolet Camaro SS with Many Upgrades Opens in a new window or tab" [level=3] [ref=e2047]:
+                        - generic [ref=e2048]: New Listing
+                        - text: 2021 Chevrolet Camaro SS with Many Upgrades
+                        - generic [ref=e2049]: Opens in a new window or tab
+                    - generic [ref=e2051]: RPM Garage Dallas WE FINANCE!!
+                    - generic [ref=e2053]: Pre-Owned
+                  - generic [ref=e2054]:
+                    - generic [ref=e2055]:
+                      - generic [ref=e2056]: $39,991.00
+                      - generic [ref=e2057]: or Best Offer
+                      - generic [ref=e2058]: Shipping not specified
+                      - generic [ref=e2059]: Located in United States
+                    - generic [ref=e2060]:
+                      - generic [ref=e2061]: "Year: 2021"
+                      - generic [ref=e2062]: "Miles: 70,166"
+                      - generic [ref=e2063]: "Brand: Chevrolet"
+                      - generic [ref=e2064]: rpmgaragedallas 100% positive (204)
+                  - generic [ref=e2065]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2066]: Sponsored
+            - listitem [ref=e2067]:
+              - generic [ref=e2068]:
+                - generic [ref=e2070]:
+                  - link "1972 CHEVROLET K10 FULL FRAME OFF RESTORATION-STROKED 383-" [ref=e2074] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287094952576?_skw=Chevrolet&itmmeta=01KG5RB1Z9TY4EBZGJQZJSVW4N&hash=item42d8315280:g:j1gAAeSw--VpeKsp&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp8b9PGoJ75xxQxTpLmom5oGwY7eQN0XwG4I6LvTnFhrttoJe3Tg4I1W0Qg%2BdjzGLKLhzx2KPtKR9TrZDMFbwdkUcf0%2B2Pqv%2BozPvrQbbNA3bpTKWQZBewsWbY5AhqPvwZXnPvvUOm7%2FLEiuKy1ZnIA7ai3NJGEX9VgN6fdCfBxETLpGX5bDqlxZhvaHmKINlcoZMkI5DBAj37bCS7V1Ymq9LS25en2OdbVq%2BTD4UMo05l5Sn0m0XZlP7uA%2FekluJbMVBaLrVPnpT3Paod6EKwzTJRLW3%2BGGVOuB%2BPWLIY5Iw%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1972 CHEVROLET K10 FULL FRAME OFF RESTORATION-STROKED 383-"
+                  - link "watch 1972 CHEVROLET K10 FULL FRAME OFF RESTORATION-STROKED 383-" [ref=e2076] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287094952576&pt=null&srt=01000b000000504f1a7e6db5a570350ac9e0132f02ce4e6fa81f3befa9af6dcc973df1d292e9e72698e80206384b18dc4de784fc56754673aaca7063689cb5b88fe45710b789f39f1dcf47c592d043ad8c635b57a873ec&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2077]:
+                      - img
+                - generic [ref=e2078]:
+                  - generic [ref=e2079]:
+                    - link "1972 CHEVROLET K10 FULL FRAME OFF RESTORATION-STROKED 383- Opens in a new window or tab" [ref=e2080] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287094952576?_skw=Chevrolet&itmmeta=01KG5RB1Z9TY4EBZGJQZJSVW4N&hash=item42d8315280:g:j1gAAeSw--VpeKsp&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fp8b9PGoJ75xxQxTpLmom5oGwY7eQN0XwG4I6LvTnFhrttoJe3Tg4I1W0Qg%2BdjzGLKLhzx2KPtKR9TrZDMFbwdkUcf0%2B2Pqv%2BozPvrQbbNA3bpTKWQZBewsWbY5AhqPvwZXnPvvUOm7%2FLEiuKy1ZnIA7ai3NJGEX9VgN6fdCfBxETLpGX5bDqlxZhvaHmKINlcoZMkI5DBAj37bCS7V1Ymq9LS25en2OdbVq%2BTD4UMo05l5Sn0m0XZlP7uA%2FekluJbMVBaLrVPnpT3Paod6EKwzTJRLW3%2BGGVOuB%2BPWLIY5Iw%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1972 CHEVROLET K10 FULL FRAME OFF RESTORATION-STROKED 383- Opens in a new window or tab" [level=3] [ref=e2081]:
+                        - text: 1972 CHEVROLET K10 FULL FRAME OFF RESTORATION-STROKED 383-
+                        - generic [ref=e2082]: Opens in a new window or tab
+                    - generic [ref=e2084]: Pre-Owned
+                  - generic [ref=e2085]:
+                    - generic [ref=e2086]:
+                      - generic [ref=e2087]: $76,900.00
+                      - generic [ref=e2088]: or Best Offer
+                      - generic [ref=e2089]: Shipping not specified
+                      - generic [ref=e2090]: Located in United States
+                      - generic [ref=e2091]: 11 watchers
+                    - generic [ref=e2092]:
+                      - generic [ref=e2093]: "Year: 1972"
+                      - generic [ref=e2094]: "Miles: 0"
+                      - generic [ref=e2095]: "Brand: Chevrolet"
+                      - generic [ref=e2096]: northshoreclassics149 100% positive (274)
+                  - generic [ref=e2097]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2098]: Sponsored
+            - listitem [ref=e2099]:
+              - generic [ref=e2100]:
+                - generic [ref=e2102]:
+                  - link "1966 Chevrolet Caprice" [ref=e2106] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/389550991306?_skw=Chevrolet&itmmeta=01KG5RB1Z9C503ANENDSTBHSCE&hash=item5ab30c67ca:g:SBoAAeSw419o9V4K&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoBFU%2FTw2Hq28bJW4WBMrl1m2VNCdQcKDW6DaVYkHvAehoac9nLi4v65R7sdMv9zVIWJcpBVfESeLR0kpE33F4EeCwjzVwDLy3rD5s9%2BxxgNWajx7ixWXk6%2BVH0xFEw89LjWMsEXkbqgv4XtWKvQG4udN2cGiv0x2yfAsfvlau3u3rzhA2DApkh6ckp2yxQwGYfus1L8Ho33VjAJhjkRJ%2Fgjiw6ThCUkihnaFL7z%2FJ8vs2D87AiUZ3usD6SDg6cPUCQ3UL8dtWNH%2FSPA0rxUVt0RAu%2BPWcgUQsYCCGJa73leA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1966 Chevrolet Caprice"
+                  - link "watch 1966 Chevrolet Caprice" [ref=e2108] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=389550991306&pt=null&srt=01000b000000503c076415a64d9b9a9c34c2c3e6f7facbab90616c71dafe3b833f1971061c03522a561f018a67e86022db9e1adc65abbb93e678ea9f81f8c1cac11a3922fbc0928388361af0e3ffc9e699445950d31e12&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2109]:
+                      - img
+                - generic [ref=e2110]:
+                  - generic [ref=e2111]:
+                    - link "New Listing 1966 Chevrolet Caprice Opens in a new window or tab" [ref=e2112] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/389550991306?_skw=Chevrolet&itmmeta=01KG5RB1Z9C503ANENDSTBHSCE&hash=item5ab30c67ca:g:SBoAAeSw419o9V4K&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoBFU%2FTw2Hq28bJW4WBMrl1m2VNCdQcKDW6DaVYkHvAehoac9nLi4v65R7sdMv9zVIWJcpBVfESeLR0kpE33F4EeCwjzVwDLy3rD5s9%2BxxgNWajx7ixWXk6%2BVH0xFEw89LjWMsEXkbqgv4XtWKvQG4udN2cGiv0x2yfAsfvlau3u3rzhA2DApkh6ckp2yxQwGYfus1L8Ho33VjAJhjkRJ%2Fgjiw6ThCUkihnaFL7z%2FJ8vs2D87AiUZ3usD6SDg6cPUCQ3UL8dtWNH%2FSPA0rxUVt0RAu%2BPWcgUQsYCCGJa73leA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 1966 Chevrolet Caprice Opens in a new window or tab" [level=3] [ref=e2113]:
+                        - generic [ref=e2114]: New Listing
+                        - text: 1966 Chevrolet Caprice
+                        - generic [ref=e2115]: Opens in a new window or tab
+                    - generic [ref=e2117]: Pre-Owned
+                  - generic [ref=e2118]:
+                    - generic [ref=e2119]:
+                      - generic [ref=e2120]: $15,000.00
+                      - generic [ref=e2121]:
+                        - text: 0 bids ·
+                        - generic [ref=e2122]:
+                          - generic [ref=e2123]: Time left
+                          - generic [ref=e2124]: 6d left
+                          - generic [ref=e2125]: (Wed, 11:03 PM)
+                      - generic [ref=e2126]: $49,900.00
+                      - generic [ref=e2127]: Buy It Now
+                      - generic [ref=e2128]: Shipping not specified
+                      - generic [ref=e2129]: Located in United States
+                    - generic [ref=e2130]:
+                      - generic [ref=e2131]: "Year: 1966"
+                      - generic [ref=e2132]: "Miles: 99,000"
+                      - generic [ref=e2133]: "Brand: Chevrolet"
+                      - generic [ref=e2134]: stomp632 100% positive (585)
+                  - generic [ref=e2135]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2136]: Sponsored
+            - listitem [ref=e2137]:
+              - generic [ref=e2138]:
+                - generic [ref=e2140]:
+                  - link "1970 Chevrolet K10 CST" [ref=e2144] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/267550829787?_skw=Chevrolet&itmmeta=01KG5RB1Z9ZR88F92E22B3HXEB&hash=item3e4b45acdb:g:WrAAAeSweCBo8l-v&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fowzp38SydF7gC6qyAdY8J3G3%2BvGOg1JbUrbKSHi6S4c6DymmVL%2FMZRCL5MAKCQMwgvP2e3QG3cAWK7FDEnW29cRMfJRFhzZUgyHATXLF%2BwpjuusXeQuZaQiQyMu8%2BfZZWBPJei4plL4V1M0hjEeYRF8H5IXhLAhuwxwQDEGOuydP0XPYg0z0pD9FpcOTbPmuRXzf1IhQCUXdUwiTlLeHgW1gXMR3S2mTE1mnh%2FHSxuNkFvRJFw0jqq7o3u5kFX4bA%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1970 Chevrolet K10 CST"
+                  - link "watch 1970 Chevrolet K10 CST" [ref=e2146] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=267550829787&pt=null&srt=01000b000000505fd5ae810bb430950da0adb709f709d16073988ad42be3bd3ec599276dfe817a4eddb456cead4c1030915e8dfc493f5523fb4e49a974ac649a2bf47489cba424996ecab4228934d970927e3c40fad5b2&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2147]:
+                      - img
+                - generic [ref=e2148]:
+                  - generic [ref=e2149]:
+                    - link "1970 Chevrolet K10 CST Opens in a new window or tab" [ref=e2150] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/267550829787?_skw=Chevrolet&itmmeta=01KG5RB1Z9ZR88F92E22B3HXEB&hash=item3e4b45acdb:g:WrAAAeSweCBo8l-v&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fowzp38SydF7gC6qyAdY8J3G3%2BvGOg1JbUrbKSHi6S4c6DymmVL%2FMZRCL5MAKCQMwgvP2e3QG3cAWK7FDEnW29cRMfJRFhzZUgyHATXLF%2BwpjuusXeQuZaQiQyMu8%2BfZZWBPJei4plL4V1M0hjEeYRF8H5IXhLAhuwxwQDEGOuydP0XPYg0z0pD9FpcOTbPmuRXzf1IhQCUXdUwiTlLeHgW1gXMR3S2mTE1mnh%2FHSxuNkFvRJFw0jqq7o3u5kFX4bA%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1970 Chevrolet K10 CST Opens in a new window or tab" [level=3] [ref=e2151]:
+                        - text: 1970 Chevrolet K10 CST
+                        - generic [ref=e2152]: Opens in a new window or tab
+                    - generic [ref=e2154]: S & S Classic Cars Bee Spring
+                    - generic [ref=e2156]: Pre-Owned
+                  - generic [ref=e2157]:
+                    - generic [ref=e2158]:
+                      - generic [ref=e2159]: $60,000.00
+                      - generic [ref=e2160]: or Best Offer
+                      - generic [ref=e2161]: Shipping not specified
+                      - generic [ref=e2162]: Located in United States
+                      - generic [ref=e2163]: 17 watchers
+                    - generic [ref=e2164]:
+                      - generic [ref=e2165]: "Year: 1970"
+                      - generic [ref=e2166]: "Miles: 39,046"
+                      - generic [ref=e2167]: "Brand: Chevrolet"
+                      - generic [ref=e2168]: 1958stevea 100% positive (632)
+                  - generic [ref=e2169]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2170]: Sponsored
+            - listitem [ref=e2171]:
+              - generic [ref=e2172]:
+                - generic [ref=e2174]:
+                  - link "1978 Chevrolet Blazer" [ref=e2178] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/206031266080?_skw=Chevrolet&itmmeta=01KG5RB1Z97Q0F7545W3NDJVPF&hash=item2ff86ba120:g:4z8AAeSwAF9pbDcu&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrMAoRorTSJRi2bDRdt%2FnJA9klvFLe3lXFFzEGrGc2gsxfzmO0Ot4%2Bnwj7bUSBUUbTpnimQGUwSa6%2FbfUGJIUvm5bu9denS02wAkHHLGBwDfctoh2u2UqZRB2ZTazFbYvt8OGfmoT9mY2Faq2RSCsg7AkadTv6zsjlNYI3%2Fn7%2FMPA2J--8gW1biFfdC2M2kPBLvIVawH38JWHkTOgi6RIqJOTH23hIf3g6%2FheCDL3wzLFwt1LYZmZWzvvx4Q21K%2F1g%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1978 Chevrolet Blazer"
+                  - link "watch 1978 Chevrolet Blazer" [ref=e2180] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=206031266080&pt=null&srt=01000b00000050a270fcd4c3f6e750650792f887c3682a5894a9878424700b441b00518169f5060e3bece3ff763e74a038e2f2036dd484d8af977619af9ebf7b7c75d8354a6dacf31c257af4f7c05affb6c7a7b3f9474b&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2181]:
+                      - img
+                - generic [ref=e2182]:
+                  - generic [ref=e2183]:
+                    - link "1978 Chevrolet Blazer Opens in a new window or tab" [ref=e2184] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/206031266080?_skw=Chevrolet&itmmeta=01KG5RB1Z97Q0F7545W3NDJVPF&hash=item2ff86ba120:g:4z8AAeSwAF9pbDcu&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrMAoRorTSJRi2bDRdt%2FnJA9klvFLe3lXFFzEGrGc2gsxfzmO0Ot4%2Bnwj7bUSBUUbTpnimQGUwSa6%2FbfUGJIUvm5bu9denS02wAkHHLGBwDfctoh2u2UqZRB2ZTazFbYvt8OGfmoT9mY2Faq2RSCsg7AkadTv6zsjlNYI3%2Fn7%2FMPA2J--8gW1biFfdC2M2kPBLvIVawH38JWHkTOgi6RIqJOTH23hIf3g6%2FheCDL3wzLFwt1LYZmZWzvvx4Q21K%2F1g%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1978 Chevrolet Blazer Opens in a new window or tab" [level=3] [ref=e2185]:
+                        - text: 1978 Chevrolet Blazer
+                        - generic [ref=e2186]: Opens in a new window or tab
+                    - generic [ref=e2188]: Collectible Motorcar of Atlanta Marietta
+                    - generic [ref=e2190]: Pre-Owned
+                  - generic [ref=e2191]:
+                    - generic [ref=e2192]:
+                      - generic [ref=e2193]: $59,900.00
+                      - generic [ref=e2194]: or Best Offer
+                      - generic [ref=e2195]: Shipping not specified
+                      - generic [ref=e2196]: Located in United States
+                    - generic [ref=e2197]:
+                      - generic [ref=e2198]: "Year: 1978"
+                      - generic [ref=e2199]: "Miles: 6,437"
+                      - generic [ref=e2200]: "Brand: Chevrolet"
+                      - generic [ref=e2201]: collectiblemotorcarofatlanta 100% positive (6)
+                  - generic [ref=e2202]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2203]: Sponsored
+            - listitem [ref=e2204]:
+              - generic [ref=e2205]:
+                - generic [ref=e2207]:
+                  - link "2015 Chevrolet Sonic LT Auto 4dr Hatchback" [ref=e2211] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/168116126944?_skw=Chevrolet&itmmeta=01KG5RB1Z9S2WR2PZMGZVQJ4GQ&hash=item27248084e0:g:eZIAAeSwfaBpZqh9&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrhUJYSaMuiT2CWqPa4ZlxO7A0M33o4f9qleKbamfaeTGIkb%2FDCYhpMsDkBtcahGvIeGp53nX1LCaZLeBCxP7RnIrmE4lBvQngeQvpU7dkdvhpI9V4Z9OostJa8l9fem1g1JJrfAwCh9M5P%2BCQRoQouYMzFtYYZkOrNB0cx2QaF4rSQouIkZf6jhkuR8bE%2BKU4EpEe6cMg9AxRVzqmva3I%2BCwlzPWbv3znvo0TiVaGN2Of52QsLQlVYFbtS3lvcpJg%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2015 Chevrolet Sonic LT Auto 4dr Hatchback"
+                  - link "watch 2015 Chevrolet Sonic LT Auto 4dr Hatchback" [ref=e2213] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=168116126944&pt=null&srt=01000b00000050dc83d8d5185dfd8bd435de88cdf47e8948cf3f7fbdd6d2a8099c060b470f46ad93ee786d247f9e24d0c6dce6c18c8351872f6b48bec73741563402ae3fc5fec7cfe8782ebc3f753a194e475321cab337&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2214]:
+                      - img
+                - generic [ref=e2215]:
+                  - generic [ref=e2216]:
+                    - link "2015 Chevrolet Sonic LT Auto 4dr Hatchback Opens in a new window or tab" [ref=e2217] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/168116126944?_skw=Chevrolet&itmmeta=01KG5RB1Z9S2WR2PZMGZVQJ4GQ&hash=item27248084e0:g:eZIAAeSwfaBpZqh9&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrhUJYSaMuiT2CWqPa4ZlxO7A0M33o4f9qleKbamfaeTGIkb%2FDCYhpMsDkBtcahGvIeGp53nX1LCaZLeBCxP7RnIrmE4lBvQngeQvpU7dkdvhpI9V4Z9OostJa8l9fem1g1JJrfAwCh9M5P%2BCQRoQouYMzFtYYZkOrNB0cx2QaF4rSQouIkZf6jhkuR8bE%2BKU4EpEe6cMg9AxRVzqmva3I%2BCwlzPWbv3znvo0TiVaGN2Of52QsLQlVYFbtS3lvcpJg%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "2015 Chevrolet Sonic LT Auto 4dr Hatchback Opens in a new window or tab" [level=3] [ref=e2218]:
+                        - text: 2015 Chevrolet Sonic LT Auto 4dr Hatchback
+                        - generic [ref=e2219]: Opens in a new window or tab
+                    - generic [ref=e2221]: Florida! Fly In Drive Home Or We Can Ship To Your Door!
+                    - generic [ref=e2223]: Pre-Owned
+                  - generic [ref=e2224]:
+                    - generic [ref=e2225]:
+                      - generic [ref=e2226]: $4,495.00
+                      - generic [ref=e2227]: or Best Offer
+                      - generic [ref=e2228]: Shipping not specified
+                      - generic [ref=e2229]: Located in United States
+                    - generic [ref=e2230]:
+                      - generic [ref=e2231]: "Year: 2015"
+                      - generic [ref=e2232]: "Miles: 188,651"
+                      - generic [ref=e2233]: "Brand: Chevrolet"
+                      - generic [ref=e2234]: kds*auto*florida* 100% positive (987)
+                  - generic [ref=e2235]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2236]: Sponsored
+            - listitem [ref=e2237]:
+              - generic [ref=e2238]:
+                - generic [ref=e2240]:
+                  - link "1960 Chevrolet Impala Sport Coupe" [ref=e2244] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/366158455396?_skw=Chevrolet&itmmeta=01KG5RB1Z9QAYPABVAVNBETJGB&hash=item5540bea264:g:3wQAAeSwvShpKzAN&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrCNWXbxon%2BBwNjGisHDfkUfejJKfHva9nAFaTPsvjZhmldZWETXYEApSvWBCFUyTo6NDARqMVynPC1WRgkfeLhvGu4Etbh4BNPsqi0UMqczRXemWI0iboaIMcPTTioqDeVm317EZh08h7rUNuaDlY0T71A9WfT8gprUyWpjuaX7Aijc9xcwImBCYCjaz66o2IqWmRciiBi6L2mIsudJVxWSG0qwgc%2FwLrNEhHyMdcqShWmd2u3%2FV3SjxAWc4AUXgc%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1960 Chevrolet Impala Sport Coupe"
+                  - link "watch 1960 Chevrolet Impala Sport Coupe" [ref=e2246] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=366158455396&pt=null&srt=01000b00000050678af3b47e08d1f00b866c114af8c5c41d70f9393bfcf439157e433c2ff9eb8e3954b75a72e7afc4b27ec1167c628857e817402a7fbd60936d9a8ff33e62fc52b6332cedab2da7d55458f27c31f78056&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2247]:
+                      - img
+                - generic [ref=e2248]:
+                  - generic [ref=e2249]:
+                    - link "New Listing 1960 Chevrolet Impala Sport Coupe Opens in a new window or tab" [ref=e2250] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/366158455396?_skw=Chevrolet&itmmeta=01KG5RB1Z9QAYPABVAVNBETJGB&hash=item5540bea264:g:3wQAAeSwvShpKzAN&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrCNWXbxon%2BBwNjGisHDfkUfejJKfHva9nAFaTPsvjZhmldZWETXYEApSvWBCFUyTo6NDARqMVynPC1WRgkfeLhvGu4Etbh4BNPsqi0UMqczRXemWI0iboaIMcPTTioqDeVm317EZh08h7rUNuaDlY0T71A9WfT8gprUyWpjuaX7Aijc9xcwImBCYCjaz66o2IqWmRciiBi6L2mIsudJVxWSG0qwgc%2FwLrNEhHyMdcqShWmd2u3%2FV3SjxAWc4AUXgc%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 1960 Chevrolet Impala Sport Coupe Opens in a new window or tab" [level=3] [ref=e2251]:
+                        - generic [ref=e2252]: New Listing
+                        - text: 1960 Chevrolet Impala Sport Coupe
+                        - generic [ref=e2253]: Opens in a new window or tab
+                    - generic [ref=e2255]: Pre-Owned
+                  - generic [ref=e2256]:
+                    - generic [ref=e2257]:
+                      - generic [ref=e2258]: $79,900.00
+                      - generic [ref=e2259]: or Best Offer
+                      - generic [ref=e2260]: Shipping not specified
+                      - generic [ref=e2261]: Located in United States
+                    - generic [ref=e2262]:
+                      - generic [ref=e2263]: "Year: 1960"
+                      - generic [ref=e2264]: "Miles: 66,604"
+                      - generic [ref=e2265]: "Brand: Chevrolet"
+                      - generic [ref=e2266]: harwoodmotors 100% positive (2)
+                  - generic [ref=e2267]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2268]: Sponsored
+            - listitem [ref=e2269]:
+              - generic [ref=e2270]:
+                - generic [ref=e2272]:
+                  - link "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO" [ref=e2276] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287104306559?_skw=Chevrolet&itmmeta=01KG5RB1Z9Q3HNPVYKDF3QMYTK&hash=item42d8c00d7f:g:RcwAAeSws6tpSsoU&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FokwS0zBM16%2FnXoFU3KlaUCaDJuCIoNCfvnWHEo5ll1oHqypvbkFlCcslSC%2B6ZY7SAPOkEAVDkSZa63wHMObcb2vatb2P8x1HgApt3nh6WnOojHSiUmETzO8vU2Lc1Y2zZxRgwokR3vFA881ftsxHweLeyizEGaNb3k128f00ssZtZ7Dmef5RpJ4R4UzCE5EeqyeZgzPiJz78WqfDyx8XbXAeU3FiBW3%2F%2B42tOCqpHNnIJjiGvys9OWnTOBLkall2pUlEclPJFdZ4EgY2%2B89Nv1mRuXoNAbYRMgN%2B%2Fi%2Fx5nhQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO"
+                  - link "watch 1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO" [ref=e2278] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287104306559&pt=null&srt=01000b00000050ea9042cdab0c94fa4138096a2f93f265a5466892189cc8f7d37c2b210b3a270455740ad5005935cce4c25317da3f662a15267dfae8b162c49075f7a8d6d827675c41188a183fc8fd913604e975e26192&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2279]:
+                      - img
+                - generic [ref=e2280]:
+                  - generic [ref=e2281]:
+                    - link "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO Opens in a new window or tab" [ref=e2282] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287104306559?_skw=Chevrolet&itmmeta=01KG5RB1Z9Q3HNPVYKDF3QMYTK&hash=item42d8c00d7f:g:RcwAAeSws6tpSsoU&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FokwS0zBM16%2FnXoFU3KlaUCaDJuCIoNCfvnWHEo5ll1oHqypvbkFlCcslSC%2B6ZY7SAPOkEAVDkSZa63wHMObcb2vatb2P8x1HgApt3nh6WnOojHSiUmETzO8vU2Lc1Y2zZxRgwokR3vFA881ftsxHweLeyizEGaNb3k128f00ssZtZ7Dmef5RpJ4R4UzCE5EeqyeZgzPiJz78WqfDyx8XbXAeU3FiBW3%2F%2B42tOCqpHNnIJjiGvys9OWnTOBLkall2pUlEclPJFdZ4EgY2%2B89Nv1mRuXoNAbYRMgN%2B%2Fi%2Fx5nhQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO Opens in a new window or tab" [level=3] [ref=e2283]:
+                        - text: 1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO
+                        - generic [ref=e2284]: Opens in a new window or tab
+                    - generic [ref=e2286]: Pre-Owned
+                  - generic [ref=e2287]:
+                    - generic [ref=e2288]:
+                      - generic [ref=e2289]: $29,900.00
+                      - generic [ref=e2290]: or Best Offer
+                      - generic [ref=e2291]: Shipping not specified
+                      - generic [ref=e2292]: Located in United States
+                    - generic [ref=e2293]:
+                      - generic [ref=e2294]: "Year: 1939"
+                      - generic [ref=e2295]: "Miles: 7,493"
+                      - generic [ref=e2296]: "Brand: Chevrolet"
+                      - generic [ref=e2297]: northshoreclassics149 100% positive (274)
+                  - generic [ref=e2298]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2299]: Sponsored
+            - listitem [ref=e2300]:
+              - generic [ref=e2301]:
+                - generic [ref=e2303]:
+                  - link "1961 Chevrolet Impala" [ref=e2307] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/317809731502?_skw=Chevrolet&itmmeta=01KG5RB1Z9YM7VZBY8HCVBXJBA&hash=item49feefa7ae:g:CF0AAeSwEgNpO3UO&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoIHf6SlqA%2Fs8H%2BFkrh6zxGQNQd0mEjPknM9AzgkYzYXi55uc99VmIE18xlcYrB584rVxuDXBUmZgOs2WAxf9HZoNJCt8Pe0dPNSrM2pMWxf0hTgwOas5Uo4uzKLQNu2JQtnUdbskwZ0gZt0Ic19IYZVS0mHeycreS0Kgo3IRv3RpVHaeqNC3j9k89qrefU3hjmi1s0GdAmj0MZNOKBm0QFH6LpX32KztkCPIn5aeuk7qkKuz4M500KfVeswjJAVj4%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1961 Chevrolet Impala"
+                  - link "watch 1961 Chevrolet Impala" [ref=e2309] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=317809731502&pt=null&srt=01000b0000005063dd4f97b89b32416ff6b6050e8cd9d33aa7f859b5e5bf8b52e62d5d535e3a73dc96bcc2f73cb06728eb932cad01c57b849eb068c78e6bc91c35bbe85439b9eedf941974ca4b661ca7a957539e5f84a3&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2310]:
+                      - img
+                - generic [ref=e2311]:
+                  - generic [ref=e2312]:
+                    - link "1961 Chevrolet Impala Opens in a new window or tab" [ref=e2313] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/317809731502?_skw=Chevrolet&itmmeta=01KG5RB1Z9YM7VZBY8HCVBXJBA&hash=item49feefa7ae:g:CF0AAeSwEgNpO3UO&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoIHf6SlqA%2Fs8H%2BFkrh6zxGQNQd0mEjPknM9AzgkYzYXi55uc99VmIE18xlcYrB584rVxuDXBUmZgOs2WAxf9HZoNJCt8Pe0dPNSrM2pMWxf0hTgwOas5Uo4uzKLQNu2JQtnUdbskwZ0gZt0Ic19IYZVS0mHeycreS0Kgo3IRv3RpVHaeqNC3j9k89qrefU3hjmi1s0GdAmj0MZNOKBm0QFH6LpX32KztkCPIn5aeuk7qkKuz4M500KfVeswjJAVj4%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1961 Chevrolet Impala Opens in a new window or tab" [level=3] [ref=e2314]:
+                        - text: 1961 Chevrolet Impala
+                        - generic [ref=e2315]: Opens in a new window or tab
+                    - generic [ref=e2317]: American Steel Classics Celeste
+                    - generic [ref=e2319]: Pre-Owned
+                  - generic [ref=e2320]:
+                    - generic [ref=e2321]:
+                      - generic [ref=e2322]: $22,500.00
+                      - generic [ref=e2323]: or Best Offer
+                      - generic [ref=e2324]: Shipping not specified
+                      - generic [ref=e2325]: Located in United States
+                    - generic [ref=e2326]:
+                      - generic [ref=e2327]: "Year: 1961"
+                      - generic [ref=e2328]: "Miles: 0"
+                      - generic [ref=e2329]: "Brand: Chevrolet"
+                      - generic [ref=e2330]: americansteelclassics5867 100% positive (16)
+                  - generic [ref=e2331]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2332]: Sponsored
+            - listitem [ref=e2333]:
+              - generic [ref=e2334]:
+                - generic [ref=e2336]:
+                  - link "1968 CHEVROLET CAMARO CAMARO SS 396 4SPD 9\" 4-LINK COIL OVERS PS PDB TMI SEATS" [ref=e2340] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198062218277?_skw=Chevrolet&itmmeta=01KG5RB1Z956PQSFVY44MZWYNA&hash=item2e1d6d9c25:g:6QUAAeSwLKtpbqf8&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fon8IDZHuQULFrrEz0XxRKsdgMI6jbkTpbHwkPFrmaIWX5sLuxsIk%2BPxumzaKGTGbaTG61Ytu44q%2BIqMqGq7lajByo4A%2FaOnZUoGkemZUSVA1KqGq8xahu7ZpFHUveIyFn6iBgEonZ%2F9LY339HXJAsVfFUADvZE52YEXIdqJW2b%2BN9i3NYL2ZypVHHEZMmtdDMRdGpGn94mPLrimi08yazGtQVlt4%2BZsZCFb3Hz5%2FnI8Q%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1968 CHEVROLET CAMARO CAMARO SS 396 4SPD 9\" 4-LINK COIL OVERS PS PDB TMI SEATS"
+                  - link "watch 1968 CHEVROLET CAMARO CAMARO SS 396 4SPD 9\" 4-LINK COIL OVERS PS PDB TMI SEATS" [ref=e2342] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198062218277&pt=null&srt=01000b0000005075234b89293474b62fae9e29375f68914e3571cbbecd22badf32cd3b89a746db738ef3fe5b8d424b9a3c53fcb8f3c2e4be1990261f31a34df67dbd004fedba5ff9254474c1b706b64668224938935b58&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2343]:
+                      - img
+                - generic [ref=e2344]:
+                  - generic [ref=e2345]:
+                    - link "New Listing 1968 CHEVROLET CAMARO CAMARO SS 396 4SPD 9\" 4-LINK COIL OVERS PS PDB TMI SEATS Opens in a new window or tab" [ref=e2346] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198062218277?_skw=Chevrolet&itmmeta=01KG5RB1Z956PQSFVY44MZWYNA&hash=item2e1d6d9c25:g:6QUAAeSwLKtpbqf8&itmprp=enc%3AAQALAAAAwO7PUuNWmJ%2B%2BUShgI9tQz%2Fon8IDZHuQULFrrEz0XxRKsdgMI6jbkTpbHwkPFrmaIWX5sLuxsIk%2BPxumzaKGTGbaTG61Ytu44q%2BIqMqGq7lajByo4A%2FaOnZUoGkemZUSVA1KqGq8xahu7ZpFHUveIyFn6iBgEonZ%2F9LY339HXJAsVfFUADvZE52YEXIdqJW2b%2BN9i3NYL2ZypVHHEZMmtdDMRdGpGn94mPLrimi08yazGtQVlt4%2BZsZCFb3Hz5%2FnI8Q%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 1968 CHEVROLET CAMARO CAMARO SS 396 4SPD 9\" 4-LINK COIL OVERS PS PDB TMI SEATS Opens in a new window or tab" [level=3] [ref=e2347]:
+                        - generic [ref=e2348]: New Listing
+                        - text: 1968 CHEVROLET CAMARO CAMARO SS 396 4SPD 9" 4-LINK COIL OVERS PS PDB TMI SEATS
+                        - generic [ref=e2349]: Opens in a new window or tab
+                    - generic [ref=e2351]: "{year} {model} {engine} {trans} {SUBMODEL}"
+                    - generic [ref=e2353]: Pre-Owned
+                  - generic [ref=e2354]:
+                    - generic [ref=e2355]:
+                      - generic [ref=e2356]: $9,100.00
+                      - generic [ref=e2357]:
+                        - text: 2 bids ·
+                        - generic [ref=e2358]:
+                          - generic [ref=e2359]: Time left
+                          - generic [ref=e2360]: 2d 2h left
+                          - generic [ref=e2361]: (Sun, 01:47 AM)
+                      - generic [ref=e2362]: Shipping not specified
+                      - generic [ref=e2363]: Located in United States
+                    - generic [ref=e2364]:
+                      - generic [ref=e2365]: "Year: 1968"
+                      - generic [ref=e2366]: "Miles: 73,169"
+                      - generic [ref=e2367]: "Brand: Chevrolet"
+                      - generic [ref=e2368]: dpfaff400 100% positive (1.2K)
+                  - generic [ref=e2369]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2370]: Sponsored
+            - listitem [ref=e2371]:
+              - generic [ref=e2372]:
+                - generic [ref=e2374]:
+                  - link "1997 Chevy Camaro" [ref=e2378] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/389554455357?_skw=Chevrolet&itmmeta=01KG5RB1Z96G74EQVE1CTV932G&hash=item5ab341433d:g:vjEAAeSw4TxpVAZv&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrlDIAcUPt7H2%2ByOulvm%2BZ7KyXVsi88EFJlV3eBIPZaVdQyKoqT8P%2BezeJy3NinGKc5oc6PUPX897acqO13uRnka4ty7%2FyX4AILBM0PW31UvUHUwJUwUXKUspbtGLWE2xZJJymDDTn0vR%2BuGIxVC%2FPj73YMaQ94aniCSG9EIYzETziyzgO1wUBQsXBostupYqfRN707AI4MEXM0hPLD0iHa%2BCEdOPiec3Fo8RMzux%2Fa%2BxOiRnWsnLorumCWR2xrcWM%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1997 Chevy Camaro"
+                  - link "watch 1997 Chevy Camaro" [ref=e2380] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=389554455357&pt=null&srt=01000b0000005009afba3c4d8f1bd64610c9c5e011dd5e15af52e0ecd7cbe541c65b96df61707eedb7370d327aab42e44e16cff03ac9a04cb04ddac0583fb696ee3181905d147011e42016807bced010b04075df0c6c28&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2381]:
+                      - img
+                - generic [ref=e2382]:
+                  - generic [ref=e2383]:
+                    - link "New Listing 1997 Chevy Camaro Opens in a new window or tab" [ref=e2384] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/389554455357?_skw=Chevrolet&itmmeta=01KG5RB1Z96G74EQVE1CTV932G&hash=item5ab341433d:g:vjEAAeSw4TxpVAZv&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrlDIAcUPt7H2%2ByOulvm%2BZ7KyXVsi88EFJlV3eBIPZaVdQyKoqT8P%2BezeJy3NinGKc5oc6PUPX897acqO13uRnka4ty7%2FyX4AILBM0PW31UvUHUwJUwUXKUspbtGLWE2xZJJymDDTn0vR%2BuGIxVC%2FPj73YMaQ94aniCSG9EIYzETziyzgO1wUBQsXBostupYqfRN707AI4MEXM0hPLD0iHa%2BCEdOPiec3Fo8RMzux%2Fa%2BxOiRnWsnLorumCWR2xrcWM%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 1997 Chevy Camaro Opens in a new window or tab" [level=3] [ref=e2385]:
+                        - generic [ref=e2386]: New Listing
+                        - text: 1997 Chevy Camaro
+                        - generic [ref=e2387]: Opens in a new window or tab
+                    - generic [ref=e2389]: Dave Brown Classic Rides
+                    - generic [ref=e2391]: Pre-Owned
+                  - generic [ref=e2392]:
+                    - generic [ref=e2393]:
+                      - generic [ref=e2394]: $23,500.00
+                      - generic [ref=e2395]: or Best Offer
+                      - generic [ref=e2396]: Shipping not specified
+                      - generic [ref=e2397]: Located in United States
+                    - generic [ref=e2398]:
+                      - generic [ref=e2399]: "Year: 1997"
+                      - generic [ref=e2400]: "Miles: 21,000"
+                      - generic [ref=e2401]: "Brand: Chevrolet"
+                      - generic [ref=e2402]: brownie428 100% positive (969)
+                  - generic [ref=e2403]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2404]: Sponsored
+            - listitem [ref=e2405]:
+              - generic [ref=e2406]:
+                - generic [ref=e2408]:
+                  - link "1962 Chevrolet Corvette" [ref=e2412] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/147122850397?_skw=Chevrolet&itmmeta=01KG5RB1Z9AN5YG33BP9Y6SPGT&hash=item2241348a5d:g:ZqkAAeSwYHZpUdnY&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpYvaTmQvE7XfmPkEl3HdCxPHZOW0GOACKwM20iYqfPNcWvHgODADuUGtn%2B3CNy8qvDKKqtNcTpZR1rYFfTi7FAT6HM5%2B%2FCU4Kz85BXjfRHp2bBzxnN9cM8eHKwKuy3xWzc9L1Zx6ed2EwXurP5FF46acLqKjZnY4C3%2FK2J2Hm%2FrokcCFkdqnWUzDIyv%2FNzUTINlVFy468QvIbeNPq%2FMpxbvbZI%2FbkmPjKFrp5xhk3%2BfBk%2FJCmDpo5mYLAkt%2Bk4PUw%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1962 Chevrolet Corvette"
+                  - link "watch 1962 Chevrolet Corvette" [ref=e2414] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=147122850397&pt=null&srt=01000b000000500616ff9583d28b8f07717ead2018a7d8678a1ba255bfbc5c7bfe3566fd9b62849388138186a4b5c0ba84490c3c113b19cab36eac4b4c8e389294c5dd70c13817a44cc9725ccf45b5cc338588e09dbe38&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2415]:
+                      - img
+                - generic [ref=e2416]:
+                  - generic [ref=e2417]:
+                    - link "1962 Chevrolet Corvette Opens in a new window or tab" [ref=e2418] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/147122850397?_skw=Chevrolet&itmmeta=01KG5RB1Z9AN5YG33BP9Y6SPGT&hash=item2241348a5d:g:ZqkAAeSwYHZpUdnY&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpYvaTmQvE7XfmPkEl3HdCxPHZOW0GOACKwM20iYqfPNcWvHgODADuUGtn%2B3CNy8qvDKKqtNcTpZR1rYFfTi7FAT6HM5%2B%2FCU4Kz85BXjfRHp2bBzxnN9cM8eHKwKuy3xWzc9L1Zx6ed2EwXurP5FF46acLqKjZnY4C3%2FK2J2Hm%2FrokcCFkdqnWUzDIyv%2FNzUTINlVFy468QvIbeNPq%2FMpxbvbZI%2FbkmPjKFrp5xhk3%2BfBk%2FJCmDpo5mYLAkt%2Bk4PUw%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1962 Chevrolet Corvette Opens in a new window or tab" [level=3] [ref=e2419]:
+                        - text: 1962 Chevrolet Corvette
+                        - generic [ref=e2420]: Opens in a new window or tab
+                    - generic [ref=e2422]: Classic Auto Showplace, Troy
+                    - generic [ref=e2424]: Pre-Owned
+                  - generic [ref=e2425]:
+                    - generic [ref=e2426]:
+                      - generic [ref=e2427]: $75,000.00
+                      - generic [ref=e2428]: or Best Offer
+                      - generic [ref=e2429]: Shipping not specified
+                      - generic [ref=e2430]: Located in United States
+                    - generic [ref=e2431]:
+                      - generic [ref=e2432]: "Year: 1962"
+                      - generic [ref=e2433]: "Miles: 1,000"
+                      - generic [ref=e2434]: "Brand: Chevrolet"
+                      - generic [ref=e2435]: classicautoshowplace 0% positive (166)
+                  - generic [ref=e2436]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2437]: Sponsored
+            - listitem [ref=e2438]:
+              - generic [ref=e2439]:
+                - generic [ref=e2441]:
+                  - link "2015 Chevrolet Corvette Z06 2LZ SUPER RARE SHARK GRAY!" [ref=e2445] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/147124492639?_skw=Chevrolet&itmmeta=01KG5RB1Z9GCDSSD88D7FPWAEB&hash=item22414d995f:g:qOAAAeSwE6dpOXhF&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrGyoascBATKVNnPDyRTdOEuBGzmCGB4WmHMoBwoNWCZ0Yl7bWQv5qf8ksAeClEz4XxLBHpPbrne3Y7b1faC4E%2Be9MnnX4uOV4doSQn5%2FxHSR4cdvDmHPUTeUTLi1nsnL6GueLBYPd%2BvIlGbVD6cXMycnqZb7f7mp42zA3ajn08HT55qvBrfoEnmQT%2Br6tPrM06kBMxW5TN0blsmvE5xMJn%2FcDtB0g2s9g1T8w3G9ilvxzMa8rfWRRWBNuW36n8ixXhqEaWiAyb5pPl7TG2f1bo8XDbUUwNESzIOEXFmoFwaw%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2015 Chevrolet Corvette Z06 2LZ SUPER RARE SHARK GRAY!"
+                  - link "watch 2015 Chevrolet Corvette Z06 2LZ SUPER RARE SHARK GRAY!" [ref=e2447] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=147124492639&pt=null&srt=01000b0000005028989acc948f9acaca60434757feb4203c18c56dcda968056fa53541d2d83b0df221f401f35f30e99d9b773202e662e107598884f2c042253cd185341f0eb8dbeabe8d70665fae3109111c36d869c190&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2448]:
+                      - img
+                - generic [ref=e2449]:
+                  - generic [ref=e2450]:
+                    - link "New Listing 2015 Chevrolet Corvette Z06 2LZ SUPER RARE SHARK GRAY! Opens in a new window or tab" [ref=e2451] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/147124492639?_skw=Chevrolet&itmmeta=01KG5RB1Z9GCDSSD88D7FPWAEB&hash=item22414d995f:g:qOAAAeSwE6dpOXhF&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrGyoascBATKVNnPDyRTdOEuBGzmCGB4WmHMoBwoNWCZ0Yl7bWQv5qf8ksAeClEz4XxLBHpPbrne3Y7b1faC4E%2Be9MnnX4uOV4doSQn5%2FxHSR4cdvDmHPUTeUTLi1nsnL6GueLBYPd%2BvIlGbVD6cXMycnqZb7f7mp42zA3ajn08HT55qvBrfoEnmQT%2Br6tPrM06kBMxW5TN0blsmvE5xMJn%2FcDtB0g2s9g1T8w3G9ilvxzMa8rfWRRWBNuW36n8ixXhqEaWiAyb5pPl7TG2f1bo8XDbUUwNESzIOEXFmoFwaw%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 2015 Chevrolet Corvette Z06 2LZ SUPER RARE SHARK GRAY! Opens in a new window or tab" [level=3] [ref=e2452]:
+                        - generic [ref=e2453]: New Listing
+                        - text: 2015 Chevrolet Corvette Z06 2LZ SUPER RARE SHARK GRAY!
+                        - generic [ref=e2454]: Opens in a new window or tab
+                    - generic [ref=e2456]: PERFECT 5 STAR REVIEWS! WE STOCK THE NICEST VEHICLES!!!
+                    - generic [ref=e2458]: Pre-Owned
+                  - generic [ref=e2459]:
+                    - generic [ref=e2460]:
+                      - generic [ref=e2461]: $69,989.00
+                      - generic [ref=e2462]: or Best Offer
+                      - generic [ref=e2463]: Shipping not specified
+                      - generic [ref=e2464]: Located in United States
+                    - generic [ref=e2465]:
+                      - generic [ref=e2466]: "Year: 2015"
+                      - generic [ref=e2467]: "Miles: 4,273"
+                      - generic [ref=e2468]: "Brand: Chevrolet"
+                      - generic [ref=e2469]: r3motorcars 100% positive (320)
+                  - generic [ref=e2470]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2471]: Sponsored
+            - listitem [ref=e2472]:
+              - generic [ref=e2473]:
+                - generic [ref=e2475]:
+                  - link "2016 Chevrolet Corvette Z06 Convertible 2LZ, 7Spd, 10K Miles, New Tires, 1" [ref=e2479] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/188005742625?_skw=Chevrolet&itmmeta=01KG5RB1Z9F1DV5CB3558MV3CE&hash=item2bc603f821:g:2sgAAeSwiwppe3jV&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpNwIYPrSXLmlpFbd%2FRWXj%2BecKOJEAXba6VI90KYa1Dh4b9R1DzWGRPxW6WVNImCa0NugRkcnZ3f1cCQtdDL%2BKZHmwzsq28LzlvoWEKg0P1bDR0WvyG8Wjd0%2F3Ao21RYoXurfKHEMJ8zScDkl5av5rGcX5PW%2FE9GDK8779mISgUz0wSPwGrwGTiCv13EmPRm%2BItNAgWKCIOeST6ESWr0b4KlFTFWCEqkWp2hegZGqrV7RioBlLBCO0q4LgRrX4jsA8%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2016 Chevrolet Corvette Z06 Convertible 2LZ, 7Spd, 10K Miles, New Tires, 1"
+                  - link "watch 2016 Chevrolet Corvette Z06 Convertible 2LZ, 7Spd, 10K Miles, New Tires, 1" [ref=e2481] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=188005742625&pt=null&srt=01000b00000050c9e22e68409f5bf91fddb96e7121ecc045866eb715cde02baa5be432e3db3c14e33380f79760e0d1d9f61beed365939e5e6000d8d5ca8e490fee6c1b6a0e9f761e998864eb45df9ccf62ab6b5ee63bec&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2482]:
+                      - img
+                - generic [ref=e2483]:
+                  - generic [ref=e2484]:
+                    - link "New Listing 2016 Chevrolet Corvette Z06 Convertible 2LZ, 7Spd, 10K Miles, New Tires, 1 Opens in a new window or tab" [ref=e2485] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/188005742625?_skw=Chevrolet&itmmeta=01KG5RB1Z9F1DV5CB3558MV3CE&hash=item2bc603f821:g:2sgAAeSwiwppe3jV&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpNwIYPrSXLmlpFbd%2FRWXj%2BecKOJEAXba6VI90KYa1Dh4b9R1DzWGRPxW6WVNImCa0NugRkcnZ3f1cCQtdDL%2BKZHmwzsq28LzlvoWEKg0P1bDR0WvyG8Wjd0%2F3Ao21RYoXurfKHEMJ8zScDkl5av5rGcX5PW%2FE9GDK8779mISgUz0wSPwGrwGTiCv13EmPRm%2BItNAgWKCIOeST6ESWr0b4KlFTFWCEqkWp2hegZGqrV7RioBlLBCO0q4LgRrX4jsA8%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 2016 Chevrolet Corvette Z06 Convertible 2LZ, 7Spd, 10K Miles, New Tires, 1 Opens in a new window or tab" [level=3] [ref=e2486]:
+                        - generic [ref=e2487]: New Listing
+                        - text: 2016 Chevrolet Corvette Z06 Convertible 2LZ, 7Spd, 10K Miles, New Tires, 1
+                        - generic [ref=e2488]: Opens in a new window or tab
+                    - generic [ref=e2490]: JLD Auto Group LLC Stuart
+                    - generic [ref=e2492]: Pre-Owned
+                  - generic [ref=e2493]:
+                    - generic [ref=e2494]:
+                      - generic [ref=e2495]: $79,900.00
+                      - generic [ref=e2496]: or Best Offer
+                      - generic [ref=e2497]: Shipping not specified
+                      - generic [ref=e2498]: Located in United States
+                    - generic [ref=e2499]:
+                      - generic [ref=e2500]: "Year: 2016"
+                      - generic [ref=e2501]: "Miles: 10,963"
+                      - generic [ref=e2502]: "Brand: Chevrolet"
+                      - generic [ref=e2503]: jldautogroup 100% positive (29)
+                  - generic [ref=e2504]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2505]: Sponsored
+            - listitem [ref=e2506]:
+              - generic [ref=e2507]:
+                - generic [ref=e2509]:
+                  - link "1973 Chevrolet Camaro" [ref=e2513] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198060074736?_skw=Chevrolet&itmmeta=01KG5RB1Z9P7VKXYF7GVZD5BER&hash=item2e1d4ce6f0:g:i3AAAeSw4GxpQgbT&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqDw%2BT6SHnM2qMjwrtE7UgsTPFasaLIbmQyFXmaRPcNCME6UbNAZHGscSnEZt%2FqJBkBYr5wfNPsPBCjjqaWv57FrLh07XhuenHH8W%2BkUCH9TVrD293jl8CjgC628nIRnszievZcVArKW9taBoFHEnYYxGtPo8yIf0ApctxN2W%2FiC77PyumWg93NgBVGnBZPkek97VbNDBycDDMvLWQ3JmjnExLHB9AO%2BYI6nuz2NfF0HxXB9VvW7CiGoR2z662HcH4WGI9qjEeKRCV38uWIKDLJXFh2wgV9loh2az%2F1LRe2Qg%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1973 Chevrolet Camaro"
+                  - link "watch 1973 Chevrolet Camaro" [ref=e2515] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198060074736&pt=null&srt=01000b00000050ecf3b170f1112efbfe45dc7c3b9e8b5d0992c4b8f4a9e1d6a544fedba77a21445068a9911aa514536a624111992224af52b3e0fb30bd199f2d5c1552cb91420e1e9df4903d45fc5542b0965810e939f2&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2516]:
+                      - img
+                - generic [ref=e2517]:
+                  - generic [ref=e2518]:
+                    - link "1973 Chevrolet Camaro Opens in a new window or tab" [ref=e2519] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198060074736?_skw=Chevrolet&itmmeta=01KG5RB1Z9P7VKXYF7GVZD5BER&hash=item2e1d4ce6f0:g:i3AAAeSw4GxpQgbT&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FqDw%2BT6SHnM2qMjwrtE7UgsTPFasaLIbmQyFXmaRPcNCME6UbNAZHGscSnEZt%2FqJBkBYr5wfNPsPBCjjqaWv57FrLh07XhuenHH8W%2BkUCH9TVrD293jl8CjgC628nIRnszievZcVArKW9taBoFHEnYYxGtPo8yIf0ApctxN2W%2FiC77PyumWg93NgBVGnBZPkek97VbNDBycDDMvLWQ3JmjnExLHB9AO%2BYI6nuz2NfF0HxXB9VvW7CiGoR2z662HcH4WGI9qjEeKRCV38uWIKDLJXFh2wgV9loh2az%2F1LRe2Qg%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1973 Chevrolet Camaro Opens in a new window or tab" [level=3] [ref=e2520]:
+                        - text: 1973 Chevrolet Camaro
+                        - generic [ref=e2521]: Opens in a new window or tab
+                    - generic [ref=e2523]: We Can Arrange Shipping Right to Your Front Door!
+                    - generic [ref=e2525]: Pre-Owned
+                  - generic [ref=e2526]:
+                    - generic [ref=e2527]:
+                      - generic [ref=e2528]: $39,900.00
+                      - generic [ref=e2529]: Buy It Now
+                      - generic [ref=e2530]: Shipping not specified
+                      - generic [ref=e2531]: Located in United States
+                    - generic [ref=e2532]:
+                      - generic [ref=e2533]: "Year: 1973"
+                      - generic [ref=e2534]: "Miles: 0"
+                      - generic [ref=e2535]: "Brand: Chevrolet"
+                      - generic [ref=e2536]: supersport_classics 100% positive (143)
+                  - generic [ref=e2537]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2538]: Sponsored
+            - listitem [ref=e2539]:
+              - generic [ref=e2540]:
+                - generic [ref=e2542]:
+                  - link "1963 Chevrolet Impala Convertible" [ref=e2546] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/267554069789?_skw=Chevrolet&itmmeta=01KG5RB1Z9QV0A48G36D5RM5JQ&hash=item3e4b771d1d:g:zJgAAeSwOxZoydCW&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrmHg5IjqDNGDCgJIlSXCE5Vs0ykuM%2FGnwTjzUG9IHb97qsiLhoYKqkce5RnVMx7SZPd%2BjT2ghDpq1jOFNei3W7rovEzs4GMmwAO0lpBR36hETgmVbCpnip5V296VjNhpzEtOjDL1xDLpUO%2FfKeLzJb6oXidnjbGvz1X7tqVyM39ZB5182zDI5lci7TDWNsCfHgczHbhoSsHPMjJK4thUQd268jeUlBOAtI%2BaFhifabWTQuS5J5aKDlf%2BtTIqRy9YFgEljVwRuy8ITrSZmL1HHxwlgZOKAqPhQ9zARjj9tgiA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1963 Chevrolet Impala Convertible"
+                  - link "watch 1963 Chevrolet Impala Convertible" [ref=e2548] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=267554069789&pt=null&srt=01000b00000050aea062b53fe18b80bf445dd89132dc0a595d6dafddfda06dccc5b38976aa7637e7be176493a0027cadd6584d82fa94ddca5881143465f144b7be0408d5547a2adc17342ae91dfb7b9e681a9efe9fef57&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2549]:
+                      - img
+                - generic [ref=e2550]:
+                  - generic [ref=e2551]:
+                    - link "1963 Chevrolet Impala Convertible Opens in a new window or tab" [ref=e2552] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/267554069789?_skw=Chevrolet&itmmeta=01KG5RB1Z9QV0A48G36D5RM5JQ&hash=item3e4b771d1d:g:zJgAAeSwOxZoydCW&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FrmHg5IjqDNGDCgJIlSXCE5Vs0ykuM%2FGnwTjzUG9IHb97qsiLhoYKqkce5RnVMx7SZPd%2BjT2ghDpq1jOFNei3W7rovEzs4GMmwAO0lpBR36hETgmVbCpnip5V296VjNhpzEtOjDL1xDLpUO%2FfKeLzJb6oXidnjbGvz1X7tqVyM39ZB5182zDI5lci7TDWNsCfHgczHbhoSsHPMjJK4thUQd268jeUlBOAtI%2BaFhifabWTQuS5J5aKDlf%2BtTIqRy9YFgEljVwRuy8ITrSZmL1HHxwlgZOKAqPhQ9zARjj9tgiA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1963 Chevrolet Impala Convertible Opens in a new window or tab" [level=3] [ref=e2553]:
+                        - text: 1963 Chevrolet Impala Convertible
+                        - generic [ref=e2554]: Opens in a new window or tab
+                    - generic [ref=e2556]: S & S Classic Cars Bee Spring
+                    - generic [ref=e2558]: Pre-Owned
+                  - generic [ref=e2559]:
+                    - generic [ref=e2560]:
+                      - generic [ref=e2561]: $125,000.00
+                      - generic [ref=e2562]: or Best Offer
+                      - generic [ref=e2563]: Shipping not specified
+                      - generic [ref=e2564]: Located in United States
+                      - generic [ref=e2565]: 12 watchers
+                    - generic [ref=e2566]:
+                      - generic [ref=e2567]: "Year: 1963"
+                      - generic [ref=e2568]: "Miles: 54,532"
+                      - generic [ref=e2569]: "Brand: Chevrolet"
+                      - generic [ref=e2570]: 1958stevea 100% positive (632)
+                  - generic [ref=e2571]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2572]: Sponsored
+            - listitem [ref=e2573]:
+              - generic [ref=e2574]:
+                - generic [ref=e2576]:
+                  - link "1965 Chevrolet Impala SS Restored, 396 Big Block" [ref=e2580] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397533298355?_skw=Chevrolet&itmmeta=01KG5RB1Z93MT1H2537R79BPPG&hash=item5c8ed4beb3:g:Gc4AAeSweMVpZUQK&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqCR5A2z2DlpZM%2FVz%2FhWH3zp9oRUq9obDVVMwQqEXYFhZ27UOvsjW7AGujmbSYRsTlm11EN1lkOD9TsW5LQWjSPm5BUhJrZMHFudx85PNKW8f0xlIibuv%2BYXnitaMrp35Q0dZgPJVxAbmSukBUtlDIwahiS57GiLtvUmszlU4lwk%2FinX8DvJGClGm4LGLpMVpoAi4NoTNbq98SZ%2BybF5J%2FdqV0mgGVTELHV%2FDFzKqzEK5yS6tPl1vTQ%2ByKUKO4zSzU%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1965 Chevrolet Impala SS Restored, 396 Big Block"
+                  - link "watch 1965 Chevrolet Impala SS Restored, 396 Big Block" [ref=e2582] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397533298355&pt=null&srt=01000b000000508ff7b3f6b34830757265c3d24365d5ce6d2238be8d0029fc0e1eddb3b2da0bbe6cf20dcd8d7620d732a3f816a5c6c4456f424cce1feda81a70d6093d509f542f1f94f747108317caf570dd15a502d1c0&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2583]:
+                      - img
+                - generic [ref=e2584]:
+                  - generic [ref=e2585]:
+                    - link "1965 Chevrolet Impala SS Restored, 396 Big Block Opens in a new window or tab" [ref=e2586] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397533298355?_skw=Chevrolet&itmmeta=01KG5RB1Z93MT1H2537R79BPPG&hash=item5c8ed4beb3:g:Gc4AAeSweMVpZUQK&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqCR5A2z2DlpZM%2FVz%2FhWH3zp9oRUq9obDVVMwQqEXYFhZ27UOvsjW7AGujmbSYRsTlm11EN1lkOD9TsW5LQWjSPm5BUhJrZMHFudx85PNKW8f0xlIibuv%2BYXnitaMrp35Q0dZgPJVxAbmSukBUtlDIwahiS57GiLtvUmszlU4lwk%2FinX8DvJGClGm4LGLpMVpoAi4NoTNbq98SZ%2BybF5J%2FdqV0mgGVTELHV%2FDFzKqzEK5yS6tPl1vTQ%2ByKUKO4zSzU%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1965 Chevrolet Impala SS Restored, 396 Big Block Opens in a new window or tab" [level=3] [ref=e2587]:
+                        - text: 1965 Chevrolet Impala SS Restored, 396 Big Block
+                        - generic [ref=e2588]: Opens in a new window or tab
+                    - generic [ref=e2590]: Impala SS Restored, 396 Big Block Black Automatic
+                    - generic [ref=e2592]: Pre-Owned
+                  - generic [ref=e2593]:
+                    - generic [ref=e2594]:
+                      - generic [ref=e2595]: $54,965.00
+                      - generic [ref=e2596]: or Best Offer
+                      - generic [ref=e2597]: Shipping not specified
+                      - generic [ref=e2598]: Located in United States
+                      - generic [ref=e2599]: 23 watchers
+                    - generic [ref=e2600]:
+                      - generic [ref=e2601]: "Year: 1965"
+                      - generic [ref=e2602]: "Miles: 0"
+                      - generic [ref=e2603]: "Brand: Chevrolet"
+                      - generic [ref=e2604]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e2605]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2606]: Sponsored
+            - listitem [ref=e2607]:
+              - generic [ref=e2608]:
+                - generic [ref=e2610]:
+                  - link "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO" [ref=e2614] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287104300350?_skw=Chevrolet&itmmeta=01KG5RB1Z94CBS176NZ96CHDG2&hash=item42d8bff53e:g:RcwAAeSws6tpSsoU&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FruXpn8%2Bf3aFscRvySCtKn2IcRLtjkI00FcMNyiOq%2B%2BquFsN2JV4BU338pXFi%2BhgAog1%2F3O%2FPf40I0fBfZimony6cKb3RgchDjbrgEmRYmFGViJMXDzPChhHfYvTY2PHnI8ZWnHsyOOXUjFi3RbUMNOLZTj%2BBIzw2skBynNFz8ht2OzMFPSka0jTjjTpxaKBcf8uHLJKGzdkglP4EdK%2B%2FHaPABWjhiosiFiQng8mWijqWs5a7kX81zgr0A9uHSd47o%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO"
+                  - link "watch 1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO" [ref=e2616] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287104300350&pt=null&srt=01000b00000050c71b77aeeee5e67cc0c4378fbbef86642a26b2cc153cd7de169cc5b1aa894d3898a7e88151c400043e8c3f22a3fd4dd19decab5bf25669ffeef206b93ce49c77c88b594bda61a72efcd44c890e960abd&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2617]:
+                      - img
+                - generic [ref=e2618]:
+                  - generic [ref=e2619]:
+                    - link "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO Opens in a new window or tab" [ref=e2620] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287104300350?_skw=Chevrolet&itmmeta=01KG5RB1Z94CBS176NZ96CHDG2&hash=item42d8bff53e:g:RcwAAeSws6tpSsoU&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FruXpn8%2Bf3aFscRvySCtKn2IcRLtjkI00FcMNyiOq%2B%2BquFsN2JV4BU338pXFi%2BhgAog1%2F3O%2FPf40I0fBfZimony6cKb3RgchDjbrgEmRYmFGViJMXDzPChhHfYvTY2PHnI8ZWnHsyOOXUjFi3RbUMNOLZTj%2BBIzw2skBynNFz8ht2OzMFPSka0jTjjTpxaKBcf8uHLJKGzdkglP4EdK%2B%2FHaPABWjhiosiFiQng8mWijqWs5a7kX81zgr0A9uHSd47o%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO Opens in a new window or tab" [level=3] [ref=e2621]:
+                        - text: 1939 Chevrolet Hot Rod / Street Rod - SEDAN DELUXE - STREETROD -SEE VIDEO
+                        - generic [ref=e2622]: Opens in a new window or tab
+                    - generic [ref=e2624]: Pre-Owned
+                  - generic [ref=e2625]:
+                    - generic [ref=e2626]:
+                      - generic [ref=e2627]: $29,900.00
+                      - generic [ref=e2628]: or Best Offer
+                      - generic [ref=e2629]: Shipping not specified
+                      - generic [ref=e2630]: Located in United States
+                    - generic [ref=e2631]:
+                      - generic [ref=e2632]: "Year: 1939"
+                      - generic [ref=e2633]: "Miles: 7,493"
+                      - generic [ref=e2634]: "Brand: Chevrolet"
+                      - generic [ref=e2635]: northshoreclassics149 100% positive (274)
+                  - generic [ref=e2636]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2637]: Sponsored
+            - listitem [ref=e2638]:
+              - generic [ref=e2639]:
+                - generic [ref=e2641]:
+                  - link "1970 Chevrolet Chevelle" [ref=e2645] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198059427516?_skw=Chevrolet&itmmeta=01KG5RB1Z9MVGPMRB5WTXDGZCP&hash=item2e1d4306bc:g:0MwAAeSwtItpKhGP&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpG3ordakFDNxLh40QDlodSqf19fAGjXRNMAnMchig6To5%2Fhbm0l%2BkfwNIwtfrwFaUAzxFE1BvgbthdsjEkW69V1qx5E7d--nNchac7VmZsWcmhj7PZE3l%2BTbn8VyWodgQrGGF6TlJgN91mNAEQaEVhyLkyTyRES0sbKAUepHlbm82UPUlp%2B4K05IFSStEAZrEZy5wlk7e6t3HlWA4hL3Hp5dQXQAMfS3ytd0%2Bwn2oLJpxuEfHI8qSZmI1ex4xfyfA%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1970 Chevrolet Chevelle"
+                  - link "watch 1970 Chevrolet Chevelle" [ref=e2647] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198059427516&pt=null&srt=01000b00000050e6640ea43ac4a22ed22f86e72f5a56b0f64192664a2871dbe32f99e7d0635421c2e05d199c9f0d8d3ce48daa5744f3423eed7eb22a9c1633df59144caf9eea70925defff4eb50396f920155d5aeca8c4&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2648]:
+                      - img
+                - generic [ref=e2649]:
+                  - generic [ref=e2650]:
+                    - link "1970 Chevrolet Chevelle Opens in a new window or tab" [ref=e2651] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198059427516?_skw=Chevrolet&itmmeta=01KG5RB1Z9MVGPMRB5WTXDGZCP&hash=item2e1d4306bc:g:0MwAAeSwtItpKhGP&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FpG3ordakFDNxLh40QDlodSqf19fAGjXRNMAnMchig6To5%2Fhbm0l%2BkfwNIwtfrwFaUAzxFE1BvgbthdsjEkW69V1qx5E7d--nNchac7VmZsWcmhj7PZE3l%2BTbn8VyWodgQrGGF6TlJgN91mNAEQaEVhyLkyTyRES0sbKAUepHlbm82UPUlp%2B4K05IFSStEAZrEZy5wlk7e6t3HlWA4hL3Hp5dQXQAMfS3ytd0%2Bwn2oLJpxuEfHI8qSZmI1ex4xfyfA%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1970 Chevrolet Chevelle Opens in a new window or tab" [level=3] [ref=e2652]:
+                        - text: 1970 Chevrolet Chevelle
+                        - generic [ref=e2653]: Opens in a new window or tab
+                    - generic [ref=e2655]: "{year} {model} {engine} {trans} {SUBMODEL}"
+                    - generic [ref=e2657]: Pre-Owned
+                  - generic [ref=e2658]:
+                    - generic [ref=e2659]:
+                      - generic [ref=e2660]: $21,569.00
+                      - generic [ref=e2661]:
+                        - text: 28 bids ·
+                        - generic [ref=e2662]:
+                          - generic [ref=e2663]: Time left
+                          - generic [ref=e2664]: 22h 53m left
+                          - generic [ref=e2665]: (Fri, 09:44 PM)
+                      - generic [ref=e2666]: Shipping not specified
+                      - generic [ref=e2667]: Located in United States
+                    - generic [ref=e2668]:
+                      - generic [ref=e2669]: "Year: 1970"
+                      - generic [ref=e2670]: "Miles: 41,249"
+                      - generic [ref=e2671]: "Brand: Chevrolet"
+                      - generic [ref=e2672]: dpfaff400 100% positive (1.2K)
+                  - generic [ref=e2673]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2674]: Sponsored
+            - listitem [ref=e2675]:
+              - generic [ref=e2676]:
+                - generic [ref=e2678]:
+                  - link "1968 Chevrolet Camaro" [ref=e2682] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198042339148?_skw=Chevrolet&itmmeta=01KG5RB1Z91SHKWTGQVK7C44GE&hash=item2e1c3e474c:g:OmEAAeSwPPJo6ZD7&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpG7yJKjuBb%2BEGkO%2FHZ6pMt85AGQl2l%2FcLPkxR3JjNMFzWI5u5h%2FbtmnuRWTZt4CHvkMmQwUVgSl2suC8pEAaptph8lKhHJAo3HBC2XOUTRfs4sMBs0xnq7p0%2B6DNickCSdX1yEAgbYy0vsmt7gsRgcIWP0ma0583BU32UkBDfPcxNX0s01gDP1hzCBl%2B%2BvGA7kuaLBfRH9AeDiWB18T6I6GPFf5DFsn8lFZGMW4%2BTwUzLYZQa8W5rSS6G454gyeeWwNLKye9nasHE48h%2BVpgfuUkPC%2BCeXJ9Dn4e17SERaxg%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1968 Chevrolet Camaro"
+                  - link "watch 1968 Chevrolet Camaro" [ref=e2684] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198042339148&pt=null&srt=01000b0000005013c3b9660560f2c1865c7f20cc71358f602f51e3a36f348afde470dcacb27641571d115fcaff0f2ee942c20b8e5695fa42256dd06399dd75b85d06f3fd8e778082395c3c847c2e9adc5a2442f5bb74a5&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2685]:
+                      - img
+                - generic [ref=e2686]:
+                  - generic [ref=e2687]:
+                    - link "1968 Chevrolet Camaro Opens in a new window or tab" [ref=e2688] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198042339148?_skw=Chevrolet&itmmeta=01KG5RB1Z91SHKWTGQVK7C44GE&hash=item2e1c3e474c:g:OmEAAeSwPPJo6ZD7&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpG7yJKjuBb%2BEGkO%2FHZ6pMt85AGQl2l%2FcLPkxR3JjNMFzWI5u5h%2FbtmnuRWTZt4CHvkMmQwUVgSl2suC8pEAaptph8lKhHJAo3HBC2XOUTRfs4sMBs0xnq7p0%2B6DNickCSdX1yEAgbYy0vsmt7gsRgcIWP0ma0583BU32UkBDfPcxNX0s01gDP1hzCBl%2B%2BvGA7kuaLBfRH9AeDiWB18T6I6GPFf5DFsn8lFZGMW4%2BTwUzLYZQa8W5rSS6G454gyeeWwNLKye9nasHE48h%2BVpgfuUkPC%2BCeXJ9Dn4e17SERaxg%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1968 Chevrolet Camaro Opens in a new window or tab" [level=3] [ref=e2689]:
+                        - text: 1968 Chevrolet Camaro
+                        - generic [ref=e2690]: Opens in a new window or tab
+                    - generic [ref=e2692]: X2 Builders Granite City
+                    - generic [ref=e2694]: Pre-Owned
+                  - generic [ref=e2695]:
+                    - generic [ref=e2696]:
+                      - generic [ref=e2697]: $23,900.00
+                      - generic [ref=e2698]: or Best Offer
+                      - generic [ref=e2699]: Shipping not specified
+                      - generic [ref=e2700]: Located in United States
+                      - generic [ref=e2701]: 27 watchers
+                    - generic [ref=e2702]:
+                      - generic [ref=e2703]: "Year: 1968"
+                      - generic [ref=e2704]: "Miles: 60,267"
+                      - generic [ref=e2705]: "Brand: Chevrolet"
+                      - generic [ref=e2706]: x2builders 98.9% positive (3.1K)
+                  - generic [ref=e2707]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2708]: Sponsored
+            - listitem [ref=e2709]:
+              - generic [ref=e2710]:
+                - generic [ref=e2712]:
+                  - link "1977 Chevrolet Blazer LS Engine" [ref=e2716] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397528655319?_skw=Chevrolet&itmmeta=01KG5RB1Z9GJ9ZW07VQTZDWWY8&hash=item5c8e8de5d7:g:nisAAeSwEfZpc-9H&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqAdtLFJ3omt1V74RhrC%2BmMZHucUVDozo3T%2BCn0EWfYNVpPhPCxYeY1uMQOHl0ZzooHk2RN5zCv5prkl2HYCFZwGpHhS0kWi%2Bjinw%2Bgklqi8xZehfMlep0JnA5md5hNjPrbRh1bI0HaIt9O1PHVXsKMFe29uzARJgWn%2Bho68fQXINhOi%2FhO1wi%2FMuADnepQ15%2FYcF%2FxrN0MvG9%2BrS0ww4kxwTF3ODZqapvo%2BgKlvpth5gELO3Fhmj4MU%2BJC6WzVp1w%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1977 Chevrolet Blazer LS Engine"
+                  - link "watch 1977 Chevrolet Blazer LS Engine" [ref=e2718] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397528655319&pt=null&srt=01000b00000050712b8aab2f1942db94789644d48e429ffe34dddc31e5643ad1d05e2216ab79a66a273763b248efc511a8b5021fe0afccbaca82f7b82e026f707b314118ff5174299fc7d1a464ad9c35268a4811f4c021&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2719]:
+                      - img
+                - generic [ref=e2720]:
+                  - generic [ref=e2721]:
+                    - link "1977 Chevrolet Blazer LS Engine Opens in a new window or tab" [ref=e2722] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397528655319?_skw=Chevrolet&itmmeta=01KG5RB1Z9GJ9ZW07VQTZDWWY8&hash=item5c8e8de5d7:g:nisAAeSwEfZpc-9H&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqAdtLFJ3omt1V74RhrC%2BmMZHucUVDozo3T%2BCn0EWfYNVpPhPCxYeY1uMQOHl0ZzooHk2RN5zCv5prkl2HYCFZwGpHhS0kWi%2Bjinw%2Bgklqi8xZehfMlep0JnA5md5hNjPrbRh1bI0HaIt9O1PHVXsKMFe29uzARJgWn%2Bho68fQXINhOi%2FhO1wi%2FMuADnepQ15%2FYcF%2FxrN0MvG9%2BrS0ww4kxwTF3ODZqapvo%2BgKlvpth5gELO3Fhmj4MU%2BJC6WzVp1w%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1977 Chevrolet Blazer LS Engine Opens in a new window or tab" [level=3] [ref=e2723]:
+                        - text: 1977 Chevrolet Blazer LS Engine
+                        - generic [ref=e2724]: Opens in a new window or tab
+                    - generic [ref=e2726]: Blazer LS Engine Tan Automatic
+                    - generic [ref=e2728]: Pre-Owned
+                  - generic [ref=e2729]:
+                    - generic [ref=e2730]:
+                      - generic [ref=e2731]: $7,877.77
+                      - generic [ref=e2732]:
+                        - text: 5 bids ·
+                        - generic [ref=e2733]:
+                          - generic [ref=e2734]: Time left
+                          - generic [ref=e2735]: 1d 1h left
+                          - generic [ref=e2736]: (Sat, 12:16 AM)
+                      - generic [ref=e2737]: Shipping not specified
+                      - generic [ref=e2738]: Located in United States
+                    - generic [ref=e2739]:
+                      - generic [ref=e2740]: "Year: 1977"
+                      - generic [ref=e2741]: "Miles: 44,905"
+                      - generic [ref=e2742]: "Brand: Chevrolet"
+                      - generic [ref=e2743]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e2744]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2745]: Sponsored
+            - listitem [ref=e2746]:
+              - generic [ref=e2747]:
+                - generic [ref=e2749]:
+                  - link "2023 Chevrolet Silverado 1500 Custom Pickup 4D 5 3/4 ft" [ref=e2753] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/177817992412?_skw=Chevrolet&itmmeta=01KG5RB1Z9P2QCSSVBJK9ZJ9JQ&hash=item2966c73cdc:g:Y-EAAeSwFnVpaymo&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrMw37ElJ5bLjPDlTrJk9q2%2FCprCg%2FhCJ%2Bz36GJ7g1uqF0cp55jRQPSzoteMHLXsSxmy4b2diqqA4fA37Gv4spklHeVotR6%2B3%2BrxXxpSioKEaUFoP1i2aAooHEmJkywYXmd%2B%2F7hIxfOqyAqTXi3lpWY6nrUUyUP23Fz4dt6myD1iru1PZ0Xhu3RtHcoqALF6DaC1DLphNNS0ay603jsbNwg%2FmbxRAphj1gQOLgIekEy%2BO26hTpBn%2Fc3OUXWZxuHrkg%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2023 Chevrolet Silverado 1500 Custom Pickup 4D 5 3/4 ft"
+                  - link "watch 2023 Chevrolet Silverado 1500 Custom Pickup 4D 5 3/4 ft" [ref=e2755] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=177817992412&pt=null&srt=01000b000000504dbec06da9907b06c807ad4b422447f757c8c29c29a612627cb0fa5376db1b8e6504b373b0393fb577e1055826ee8e06d013bc3563450bc06df20a4dbda8c5b613b20c93332ec3f2872628982532910a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2756]:
+                      - img
+                - generic [ref=e2757]:
+                  - generic [ref=e2758]:
+                    - link "New Listing 2023 Chevrolet Silverado 1500 Custom Pickup 4D 5 3/4 ft Opens in a new window or tab" [ref=e2759] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/177817992412?_skw=Chevrolet&itmmeta=01KG5RB1Z9P2QCSSVBJK9ZJ9JQ&hash=item2966c73cdc:g:Y-EAAeSwFnVpaymo&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrMw37ElJ5bLjPDlTrJk9q2%2FCprCg%2FhCJ%2Bz36GJ7g1uqF0cp55jRQPSzoteMHLXsSxmy4b2diqqA4fA37Gv4spklHeVotR6%2B3%2BrxXxpSioKEaUFoP1i2aAooHEmJkywYXmd%2B%2F7hIxfOqyAqTXi3lpWY6nrUUyUP23Fz4dt6myD1iru1PZ0Xhu3RtHcoqALF6DaC1DLphNNS0ay603jsbNwg%2FmbxRAphj1gQOLgIekEy%2BO26hTpBn%2Fc3OUXWZxuHrkg%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 2023 Chevrolet Silverado 1500 Custom Pickup 4D 5 3/4 ft Opens in a new window or tab" [level=3] [ref=e2760]:
+                        - generic [ref=e2761]: New Listing
+                        - text: 2023 Chevrolet Silverado 1500 Custom Pickup 4D 5 3/4 ft
+                        - generic [ref=e2762]: Opens in a new window or tab
+                    - generic [ref=e2764]: Repairable, Rebuidable, Low price, We Export worldwide!
+                    - generic [ref=e2766]: Pre-Owned
+                  - generic [ref=e2767]:
+                    - generic [ref=e2768]:
+                      - generic [ref=e2769]: $13,480.00
+                      - generic [ref=e2770]: or Best Offer
+                      - generic [ref=e2771]: Shipping not specified
+                      - generic [ref=e2772]: Located in United States
+                    - generic [ref=e2773]:
+                      - generic [ref=e2774]: "Year: 2023"
+                      - generic [ref=e2775]: "Miles: 94,213"
+                      - generic [ref=e2776]: "Brand: Chevrolet"
+                      - generic [ref=e2777]: aeofmiami 100% positive (2.1K)
+                  - generic [ref=e2778]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2779]: Sponsored
+            - listitem [ref=e2780]:
+              - generic [ref=e2781]:
+                - generic [ref=e2783]:
+                  - link "1967 Chevrolet Convertible" [ref=e2787] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287104250340?_skw=Chevrolet&itmmeta=01KG5RB1Z928AA9H0QAWMWS807&hash=item42d8bf31e4:g:3JcAAeSwA~xobsqo&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpH3SWQ4jo6n6uemN6R2LFpKAfH5l0qVF%2B5sTDVKzZKfnjpZi7l14UkBwJmyBcoxRqqNvnaUUM3vIvkCeAP3ODGNiqSXA%2BPyT6KSBll%2BS8mFtsC6SoxvZRweoWQ%2BAZj8mj1IRBXdqdV8JwEc9qdkjbPDOvc%2ByBlwkSqGAIs51Dwic4yif8i0UUlfXIe0wI5RofAc08JtMcm2p7yDMiYZRMAR1%2BSs5bflbkYyngsFZ4ZuJKJOTiMCzBMj%2F6WjNLFRtx6%2BI9iBIcEF5Z%2FMQJIa9c9b0wzMb3gwJXlBsOckmsrPQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1967 Chevrolet Convertible"
+                  - link "watch 1967 Chevrolet Convertible" [ref=e2789] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287104250340&pt=null&srt=01000b00000050a8350e8ebe2e84e8631146f58e23516b3045ec626875eff405d6ccc28ab4596fb523ac3d9f08a836ad6ad2be9fce8dd74b9cc8807ac8734ea27aa5126ce60e30e585d521bb600ebb228a4292fe5a5402&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2790]:
+                      - img
+                - generic [ref=e2791]:
+                  - generic [ref=e2792]:
+                    - link "1967 Chevrolet Convertible Opens in a new window or tab" [ref=e2793] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287104250340?_skw=Chevrolet&itmmeta=01KG5RB1Z928AA9H0QAWMWS807&hash=item42d8bf31e4:g:3JcAAeSwA~xobsqo&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpH3SWQ4jo6n6uemN6R2LFpKAfH5l0qVF%2B5sTDVKzZKfnjpZi7l14UkBwJmyBcoxRqqNvnaUUM3vIvkCeAP3ODGNiqSXA%2BPyT6KSBll%2BS8mFtsC6SoxvZRweoWQ%2BAZj8mj1IRBXdqdV8JwEc9qdkjbPDOvc%2ByBlwkSqGAIs51Dwic4yif8i0UUlfXIe0wI5RofAc08JtMcm2p7yDMiYZRMAR1%2BSs5bflbkYyngsFZ4ZuJKJOTiMCzBMj%2F6WjNLFRtx6%2BI9iBIcEF5Z%2FMQJIa9c9b0wzMb3gwJXlBsOckmsrPQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1967 Chevrolet Convertible Opens in a new window or tab" [level=3] [ref=e2794]:
+                        - text: 1967 Chevrolet Convertible
+                        - generic [ref=e2795]: Opens in a new window or tab
+                    - generic [ref=e2797]: DT Auto Brokers Salt Lake City844-747-7587
+                    - generic [ref=e2799]: Pre-Owned
+                  - generic [ref=e2800]:
+                    - generic [ref=e2801]:
+                      - generic [ref=e2802]: $55,100.00
+                      - generic [ref=e2803]:
+                        - text: 18 bids ·
+                        - generic [ref=e2804]:
+                          - generic [ref=e2805]: Time left
+                          - generic [ref=e2806]: 4d 21h left
+                          - generic [ref=e2807]: (Tue, 08:30 PM)
+                      - generic [ref=e2808]: Shipping not specified
+                      - generic [ref=e2809]: Located in United States
+                    - generic [ref=e2810]:
+                      - generic [ref=e2811]: "Year: 1967"
+                      - generic [ref=e2812]: "Miles: 79,366"
+                      - generic [ref=e2813]: "Brand: Chevrolet"
+                      - generic [ref=e2814]: dtautobrokers 100% positive (247)
+                  - generic [ref=e2815]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2816]: Sponsored
+            - listitem [ref=e2817]:
+              - generic [ref=e2818]:
+                - generic [ref=e2820]:
+                  - link "1967 Chevrolet El Camino V8, Automatic, AC" [ref=e2824] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397530214667?_skw=Chevrolet&itmmeta=01KG5RB1Z9KDK2PKB1MC637G4W&hash=item5c8ea5b10b:g:BSQAAeSw1q5pZUPx&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fpb5I4QVEXQShrfxAFiWQPcOLEQKX7fq7Nx2EzoUlEALg8vpx5PtkbtY6ol%2BRDciCkF68t7ewdhDRz4ckMgfHPb1JUX%2BNoVBdysxifvFgrUpJOue%2BXtjVSIEVb3W2xmeMxMRHa7zs%2FW3tQU52Nuj4p%2FJHbNlnI3JUdhpf2H%2BxY11jt4bnOn0X0WAZ7i1CjGic%2BgzkLBdyxZwoVgZ1%2FiOwSaaAkvIBK6uMv%2BBC2V5dbgCkQky6GyrcyHIKEgBYnalYI%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1967 Chevrolet El Camino V8, Automatic, AC"
+                  - link "watch 1967 Chevrolet El Camino V8, Automatic, AC" [ref=e2826] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397530214667&pt=null&srt=01000b00000050a03b3a1f36e9b31cd52b06277626e5c4a216d2363cb6bd46b7de4f96bd56cefbcfe12b6b382b1e49a077f213a5147f1352cc6acb10177aa4d1c1043253091c54a9eb8781d8661c699243cb7e7011b525&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2827]:
+                      - img
+                - generic [ref=e2828]:
+                  - generic [ref=e2829]:
+                    - link "1967 Chevrolet El Camino V8, Automatic, AC Opens in a new window or tab" [ref=e2830] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397530214667?_skw=Chevrolet&itmmeta=01KG5RB1Z9KDK2PKB1MC637G4W&hash=item5c8ea5b10b:g:BSQAAeSw1q5pZUPx&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2Fpb5I4QVEXQShrfxAFiWQPcOLEQKX7fq7Nx2EzoUlEALg8vpx5PtkbtY6ol%2BRDciCkF68t7ewdhDRz4ckMgfHPb1JUX%2BNoVBdysxifvFgrUpJOue%2BXtjVSIEVb3W2xmeMxMRHa7zs%2FW3tQU52Nuj4p%2FJHbNlnI3JUdhpf2H%2BxY11jt4bnOn0X0WAZ7i1CjGic%2BgzkLBdyxZwoVgZ1%2FiOwSaaAkvIBK6uMv%2BBC2V5dbgCkQky6GyrcyHIKEgBYnalYI%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1967 Chevrolet El Camino V8, Automatic, AC Opens in a new window or tab" [level=3] [ref=e2831]:
+                        - text: 1967 Chevrolet El Camino V8, Automatic, AC
+                        - generic [ref=e2832]: Opens in a new window or tab
+                    - generic [ref=e2834]: El Camino V8, Automatic, AC Nantucket Blue Automatic
+                    - generic [ref=e2836]: Pre-Owned
+                  - generic [ref=e2837]:
+                    - generic [ref=e2838]:
+                      - generic [ref=e2839]: $8,794.00
+                      - generic [ref=e2840]:
+                        - text: 3 bids ·
+                        - generic [ref=e2841]:
+                          - generic [ref=e2842]: Time left
+                          - generic [ref=e2843]: 1d 10h left
+                          - generic [ref=e2844]: (Sat, 09:39 AM)
+                      - generic [ref=e2845]: Shipping not specified
+                      - generic [ref=e2846]: Located in United States
+                    - generic [ref=e2847]:
+                      - generic [ref=e2848]: "Year: 1967"
+                      - generic [ref=e2849]: "Miles: 41,613"
+                      - generic [ref=e2850]: "Brand: Chevrolet"
+                      - generic [ref=e2851]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e2852]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2853]: Sponsored
+            - listitem [ref=e2854]:
+              - generic [ref=e2855]:
+                - generic [ref=e2857]:
+                  - link "2004 Chevrolet Tahoe LS Sport Utility 4D" [ref=e2861] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397524803908?_skw=Chevrolet&itmmeta=01KG5RB1Z9J8DX5GTY91ENEHYM&hash=item5c8e532144:g:oMQAAeSwma5pWjTx&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fonqx%2Bqny698%2Bzb3Ra1X4lDUhl7YsVEEBqBVrTp1C4MGFkqwVWbGdwwhl11Ni5T0oNyabg5CtDJldfl6I3%2F4tTvLK%2FrlUVPNq0XOfEJegGPajTcfOdtOGTVe091Qg5wYUl3Cc4zhlADbih1YQ0wT0E8dawZMmxV7X3I65ukitqnvWrPYPHxRws%2FvvFKUby6Gt2wtiOD4yQyYd8RwlIcRK%2BDBCEdHVOEPYMef193BWDtY3oZwONuYCmya2Tu%2BgKQf%2Bgc%2BB0MQYShv31WIelSVkLn1oPOKH6FRcjzZUTgRL99hw%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2004 Chevrolet Tahoe LS Sport Utility 4D"
+                  - link "watch 2004 Chevrolet Tahoe LS Sport Utility 4D" [ref=e2863] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397524803908&pt=null&srt=01000b0000005030a3dd40accfef440eea004db56bc21a1fd97acb8ffee7a5cbcc1aae39eb94b6eae4601efbbbd5d49f8b2cba024e30720658b5b87af894562d1a246bd75de7354faf9ae19b53f7d43b7151b62271921a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2864]:
+                      - img
+                - generic [ref=e2865]:
+                  - generic [ref=e2866]:
+                    - link "2004 Chevrolet Tahoe LS Sport Utility 4D Opens in a new window or tab" [ref=e2867] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397524803908?_skw=Chevrolet&itmmeta=01KG5RB1Z9J8DX5GTY91ENEHYM&hash=item5c8e532144:g:oMQAAeSwma5pWjTx&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fonqx%2Bqny698%2Bzb3Ra1X4lDUhl7YsVEEBqBVrTp1C4MGFkqwVWbGdwwhl11Ni5T0oNyabg5CtDJldfl6I3%2F4tTvLK%2FrlUVPNq0XOfEJegGPajTcfOdtOGTVe091Qg5wYUl3Cc4zhlADbih1YQ0wT0E8dawZMmxV7X3I65ukitqnvWrPYPHxRws%2FvvFKUby6Gt2wtiOD4yQyYd8RwlIcRK%2BDBCEdHVOEPYMef193BWDtY3oZwONuYCmya2Tu%2BgKQf%2Bgc%2BB0MQYShv31WIelSVkLn1oPOKH6FRcjzZUTgRL99hw%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "2004 Chevrolet Tahoe LS Sport Utility 4D Opens in a new window or tab" [level=3] [ref=e2868]:
+                        - text: 2004 Chevrolet Tahoe LS Sport Utility 4D
+                        - generic [ref=e2869]: Opens in a new window or tab
+                    - generic [ref=e2871]: XCARS Salida
+                    - generic [ref=e2873]: Pre-Owned
+                  - generic [ref=e2874]:
+                    - generic [ref=e2875]:
+                      - generic [ref=e2876]: $3,700.00
+                      - generic [ref=e2877]: or Best Offer
+                      - generic [ref=e2878]: Shipping not specified
+                      - generic [ref=e2879]: Located in United States
+                      - generic [ref=e2880]: 13 watchers
+                    - generic [ref=e2881]:
+                      - generic [ref=e2882]: "Year: 2004"
+                      - generic [ref=e2883]: "Miles: 153,600"
+                      - generic [ref=e2884]: "Brand: Chevrolet"
+                      - generic [ref=e2885]: caxcars 100% positive (52)
+                  - generic [ref=e2886]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2887]: Sponsored
+            - listitem [ref=e2888]:
+              - generic [ref=e2889]:
+                - generic [ref=e2891]:
+                  - link "1969 Chevrolet Camaro" [ref=e2895] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198057601141?_skw=Chevrolet&itmmeta=01KG5RB1Z939K54NW5SG76A91K&hash=item2e1d272875:g:2xoAAeSwg1ppbDda&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fop3CMIIpzWr4XG7X8tdlgwhAVVOQF%2BFrzubFEuam96ds%2FYxVX0DuQ3vEiUYZ1A%2BhzE2Q%2FyMgN9%2Bjq25vWdbiA5u6sdhXi7IxQK%2Bomkh%2ByN%2BxbbDPSV4y99CZJEx8xeV%2BN1%2Fk%2BMGs%2Fg9Y3JJ4tDHwqjd6ahOVyD2nyOjRblEfxzqGuxhF%2Bsdtz754T4Dye%2FgUYCKSc2LFpTlbLCpYB7ciJUBdoEcPty35Pkpvcp%2BEIdnekKuAo46zMBa7URrjwRH6Wk2rtSTzUyek6kCe1RSg9cQ9FvF7O5sUPFnXGG02GcdQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1969 Chevrolet Camaro"
+                  - link "watch 1969 Chevrolet Camaro" [ref=e2897] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198057601141&pt=null&srt=01000b000000505ed460c686c25de5496eee1ae272088fc241ba6b273d239c1a8c90b9e04c0a06b8795a4acd4745aeb81970303893032c382793b662dc841f0b54ce45ea7d7ca1a0ca6ffa45c160342571761cddd74c52&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2898]:
+                      - img
+                - generic [ref=e2899]:
+                  - generic [ref=e2900]:
+                    - link "1969 Chevrolet Camaro Opens in a new window or tab" [ref=e2901] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198057601141?_skw=Chevrolet&itmmeta=01KG5RB1Z939K54NW5SG76A91K&hash=item2e1d272875:g:2xoAAeSwg1ppbDda&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fop3CMIIpzWr4XG7X8tdlgwhAVVOQF%2BFrzubFEuam96ds%2FYxVX0DuQ3vEiUYZ1A%2BhzE2Q%2FyMgN9%2Bjq25vWdbiA5u6sdhXi7IxQK%2Bomkh%2ByN%2BxbbDPSV4y99CZJEx8xeV%2BN1%2Fk%2BMGs%2Fg9Y3JJ4tDHwqjd6ahOVyD2nyOjRblEfxzqGuxhF%2Bsdtz754T4Dye%2FgUYCKSc2LFpTlbLCpYB7ciJUBdoEcPty35Pkpvcp%2BEIdnekKuAo46zMBa7URrjwRH6Wk2rtSTzUyek6kCe1RSg9cQ9FvF7O5sUPFnXGG02GcdQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1969 Chevrolet Camaro Opens in a new window or tab" [level=3] [ref=e2902]:
+                        - text: 1969 Chevrolet Camaro
+                        - generic [ref=e2903]: Opens in a new window or tab
+                    - generic [ref=e2905]: We Can Arrange Shipping Right to Your Front Door!
+                    - generic [ref=e2907]: Pre-Owned
+                  - generic [ref=e2908]:
+                    - generic [ref=e2909]:
+                      - generic [ref=e2910]: $50,900.00
+                      - generic [ref=e2911]: Buy It Now
+                      - generic [ref=e2912]: Shipping not specified
+                      - generic [ref=e2913]: Located in United States
+                      - generic [ref=e2914]: 18 watchers
+                    - generic [ref=e2915]:
+                      - generic [ref=e2916]: "Year: 1969"
+                      - generic [ref=e2917]: "Miles: 0"
+                      - generic [ref=e2918]: "Brand: Chevrolet"
+                      - generic [ref=e2919]: supersport_classics 100% positive (143)
+                  - generic [ref=e2920]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2921]: Sponsored
+            - listitem [ref=e2922]:
+              - generic [ref=e2923]:
+                - generic [ref=e2925]:
+                  - link "1993 Chevrolet Caprice Base" [ref=e2929] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/297975208804?_skw=Chevrolet&itmmeta=01KG5RB1Z917ZMKYQNMSVVTD4T&hash=item4560b4db64:g:EWEAAeSwh5ZpOH2e&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FokJ3tRG2WZcOKo%2FdEAzt1Gh2N4IjMc1yljyLgFdLezCb67%2FjXbchuhA2TDsUrE5h4riBhuTEE4e6yozZ8Cb4MzEjqDbo3nzVbjsiLG08SS1wlliL2oNIN2OCg0RWnykdIOlInUfqDe8B7HOT70H2754XNRP74%2BBybisybpLhiXIV7jZVYb1jszIxddB5c6tH%2By3j8Ms0e82bC6QipaDTF6eSBiLBSltxbVrvPBlOBECo%2BiMkGpyqPFgDfSLaOCZRXXyXP6g2nRdZqb8xcTSpVU%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1993 Chevrolet Caprice Base"
+                  - link "watch 1993 Chevrolet Caprice Base" [ref=e2931] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=297975208804&pt=null&srt=01000b000000509494a678da1c09c5ab7ee13e20e679b860c049f69c793f9c521e47bb29a552dd19c8a27365f028e355454923c9d21ec31d3938fb1f21280a041161a67c6be7d8a8ca69632cc559188f8ed7a60c6a4b72&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2932]:
+                      - img
+                - generic [ref=e2933]:
+                  - generic [ref=e2934]:
+                    - link "1993 Chevrolet Caprice Base Opens in a new window or tab" [ref=e2935] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/297975208804?_skw=Chevrolet&itmmeta=01KG5RB1Z917ZMKYQNMSVVTD4T&hash=item4560b4db64:g:EWEAAeSwh5ZpOH2e&itmprp=enc%3AAQALAAAA4O7PUuNWmJ%2B%2BUShgI9tQz%2FokJ3tRG2WZcOKo%2FdEAzt1Gh2N4IjMc1yljyLgFdLezCb67%2FjXbchuhA2TDsUrE5h4riBhuTEE4e6yozZ8Cb4MzEjqDbo3nzVbjsiLG08SS1wlliL2oNIN2OCg0RWnykdIOlInUfqDe8B7HOT70H2754XNRP74%2BBybisybpLhiXIV7jZVYb1jszIxddB5c6tH%2By3j8Ms0e82bC6QipaDTF6eSBiLBSltxbVrvPBlOBECo%2BiMkGpyqPFgDfSLaOCZRXXyXP6g2nRdZqb8xcTSpVU%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1993 Chevrolet Caprice Base Opens in a new window or tab" [level=3] [ref=e2936]:
+                        - text: 1993 Chevrolet Caprice Base
+                        - generic [ref=e2937]: Opens in a new window or tab
+                    - generic [ref=e2939]: Pre-Owned
+                  - generic [ref=e2940]:
+                    - generic [ref=e2941]:
+                      - generic [ref=e2942]: $8,995.00
+                      - generic [ref=e2943]: or Best Offer
+                      - generic [ref=e2944]: Shipping not specified
+                      - generic [ref=e2945]: Located in United States
+                    - generic [ref=e2946]:
+                      - generic [ref=e2947]: "Year: 1993"
+                      - generic [ref=e2948]: "Miles: 148,000"
+                      - generic [ref=e2949]: "Brand: Chevrolet"
+                      - generic [ref=e2950]: e-wayal 100% positive (740)
+                  - generic [ref=e2951]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2952]: Sponsored
+            - listitem [ref=e2953]:
+              - generic [ref=e2954]:
+                - generic [ref=e2956]:
+                  - link "1999 Chevrolet Gmt-400" [ref=e2960] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/198062442284?_skw=Chevrolet&itmmeta=01KG5RB1Z9X9A0FMZ30QD814YE&hash=item2e1d71072c:g:4NkAAeSwrphpcX4i&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoSh1PVnfBa5g25MxMm5Bf4htF5QVdefXk5Yz6GjtkG4lsMFVspMQLOBOX0SH5%2BxecRHrd5EKfpm0cEg6AAhMgX3sBxMEmdwq4X4iKo8AMK2epofQRkpuYwuWr3Z3NHIwIllcVwgi9QBkV7sN9Xl8VnlVACxxwEaArqrSIWQ0tXzqCBAxyiDHUqeHJq%2FUChkFLiyB3xSTj1Hm9AgLE5djYiPB0sHuO7ArIUWQPtEdRuoKdXPIqwyRQ0x%2BPBvoWEl9pQ5REvGnBZUOsNzQEAeBAG9%2BZrqV1wI%2Bylqfiv7okzPA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1999 Chevrolet Gmt-400"
+                  - link "watch 1999 Chevrolet Gmt-400" [ref=e2962] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=198062442284&pt=null&srt=01000b000000505bdfe0c59066c43dd8e03e345f914b94cc592c1ab21166d8d3621e3e3fc4314273a5749401891d1d80e27b9f4181e386277925b2fe9cc2d19ad5f1cbebe6213dfcffe64f1bb4011a64211c29d54f9fa0&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2963]:
+                      - img
+                - generic [ref=e2964]:
+                  - generic [ref=e2965]:
+                    - link "New Listing 1999 Chevrolet Gmt-400 Opens in a new window or tab" [ref=e2966] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/198062442284?_skw=Chevrolet&itmmeta=01KG5RB1Z9X9A0FMZ30QD814YE&hash=item2e1d71072c:g:4NkAAeSwrphpcX4i&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FoSh1PVnfBa5g25MxMm5Bf4htF5QVdefXk5Yz6GjtkG4lsMFVspMQLOBOX0SH5%2BxecRHrd5EKfpm0cEg6AAhMgX3sBxMEmdwq4X4iKo8AMK2epofQRkpuYwuWr3Z3NHIwIllcVwgi9QBkV7sN9Xl8VnlVACxxwEaArqrSIWQ0tXzqCBAxyiDHUqeHJq%2FUChkFLiyB3xSTj1Hm9AgLE5djYiPB0sHuO7ArIUWQPtEdRuoKdXPIqwyRQ0x%2BPBvoWEl9pQ5REvGnBZUOsNzQEAeBAG9%2BZrqV1wI%2Bylqfiv7okzPA%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 1999 Chevrolet Gmt-400 Opens in a new window or tab" [level=3] [ref=e2967]:
+                        - generic [ref=e2968]: New Listing
+                        - text: 1999 Chevrolet Gmt-400
+                        - generic [ref=e2969]: Opens in a new window or tab
+                    - generic [ref=e2971]: We Can Arrange Shipping Right to Your Front Door!
+                    - generic [ref=e2973]: Pre-Owned
+                  - generic [ref=e2974]:
+                    - generic [ref=e2975]:
+                      - generic [ref=e2976]: $23,900.00
+                      - generic [ref=e2977]: Buy It Now
+                      - generic [ref=e2978]: Shipping not specified
+                      - generic [ref=e2979]: Located in United States
+                    - generic [ref=e2980]:
+                      - generic [ref=e2981]: "Year: 1999"
+                      - generic [ref=e2982]: "Miles: 0"
+                      - generic [ref=e2983]: "Brand: Chevrolet"
+                      - generic [ref=e2984]: supersport_classics 100% positive (143)
+                  - generic [ref=e2985]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e2986]: Sponsored
+            - listitem [ref=e2987]:
+              - generic [ref=e2988]:
+                - generic [ref=e2990]:
+                  - link "1964 Chevrolet Impala SS Matching Numbers 327, Tuxedo Black" [ref=e2994] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/397537092489?_skw=Chevrolet&itmmeta=01KG5RB1ZABGWR3RY5JJE21HYJ&hash=item5c8f0ea389:g:BF8AAeSw7nRpZUPV&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrlJQ7LLNAIF2lPCyCLxRXCaOk%2B0Zw0OZ9oDh9uxuGLOTtgZMb3JYKGeCjedwLMpgSzQ3Dm6k4t2kjuaxvMEdAwtuHe51qZpFSsKjt%2FjdsOqpgPU39yYc1AaRmnVfWz4ye9fuufyjTeuQ0qpH5KS9H50qWFRGZW57FLXq1hkgF93c3NpSh8agpTxk3tXEEmUFc9sXVgZ%2Buw2psEXi6r4ItFyc0wHIq2cJNdozkw7DT04%2BB%2FWnlJhum3Agm3WiRsUWc%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1964 Chevrolet Impala SS Matching Numbers 327, Tuxedo Black"
+                  - link "watch 1964 Chevrolet Impala SS Matching Numbers 327, Tuxedo Black" [ref=e2996] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=397537092489&pt=null&srt=01000b00000050ef5f6f1b04a581cb9f28fd43fe0562bea72b54b3416b08c049837477fcab36bf0e94d33dc10db91372539a26603dee78bdb39c9289287d7900a7554f01ab9c1c6dc93d7a861e1aa6b46f0d2e5744eedb&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e2997]:
+                      - img
+                - generic [ref=e2998]:
+                  - generic [ref=e2999]:
+                    - link "1964 Chevrolet Impala SS Matching Numbers 327, Tuxedo Black Opens in a new window or tab" [ref=e3000] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/397537092489?_skw=Chevrolet&itmmeta=01KG5RB1ZABGWR3RY5JJE21HYJ&hash=item5c8f0ea389:g:BF8AAeSw7nRpZUPV&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrlJQ7LLNAIF2lPCyCLxRXCaOk%2B0Zw0OZ9oDh9uxuGLOTtgZMb3JYKGeCjedwLMpgSzQ3Dm6k4t2kjuaxvMEdAwtuHe51qZpFSsKjt%2FjdsOqpgPU39yYc1AaRmnVfWz4ye9fuufyjTeuQ0qpH5KS9H50qWFRGZW57FLXq1hkgF93c3NpSh8agpTxk3tXEEmUFc9sXVgZ%2Buw2psEXi6r4ItFyc0wHIq2cJNdozkw7DT04%2BB%2FWnlJhum3Agm3WiRsUWc%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1964 Chevrolet Impala SS Matching Numbers 327, Tuxedo Black Opens in a new window or tab" [level=3] [ref=e3001]:
+                        - text: 1964 Chevrolet Impala SS Matching Numbers 327, Tuxedo Black
+                        - generic [ref=e3002]: Opens in a new window or tab
+                    - generic [ref=e3004]: Impala SS Matching Numbers 327, Tuxedo Black Tuxedo
+                    - generic [ref=e3006]: Pre-Owned
+                  - generic [ref=e3007]:
+                    - generic [ref=e3008]:
+                      - generic [ref=e3009]: $10,992.80
+                      - generic [ref=e3010]:
+                        - text: 1 bid ·
+                        - generic [ref=e3011]:
+                          - generic [ref=e3012]: Time left
+                          - generic [ref=e3013]: 3d 9h left
+                          - generic [ref=e3014]: (Mon, 08:19 AM)
+                      - generic [ref=e3015]: Shipping not specified
+                      - generic [ref=e3016]: Located in United States
+                    - generic [ref=e3017]:
+                      - generic [ref=e3018]: "Year: 1964"
+                      - generic [ref=e3019]: "Miles: 35,523"
+                      - generic [ref=e3020]: "Brand: Chevrolet"
+                      - generic [ref=e3021]: pastandpresentmotor 100% positive (126)
+                  - generic [ref=e3022]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3023]: Sponsored
+            - listitem [ref=e3024]:
+              - generic [ref=e3025]:
+                - generic [ref=e3027]:
+                  - link "2023 Chevrolet Camaro 2SS 1LE" [ref=e3031] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/227189859983?_skw=Chevrolet&itmmeta=01KG5RB1ZA2XQAS96NGBG2CK6X&hash=item34e592268f:g:x14AAeSw40tpXntq&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrCKDWgO1j%2BUS6LDQPY9Q9Yf0B5JgB40hPK3tynoERo7vXP35UaDaOw%2FBYPnCC4FoEl8uU%2Bq2KL3ISr2%2BU6jCkH7xUknp7sgaOUmjy4dc3MHO00C9V8%2FQH8tRtA4qg6rQu2g%2FMu3S38xKjUJIMytTC2bI0MwdQXL2oUKwlbhJJhEsSULzbaH6iknM0FMimea75bhDduSTOHEfXUPI%2F7veSau7bw2CVWxt4iArkgy%2B2Sx6IaEyXGSDW%2BxgK34L9USNc%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2023 Chevrolet Camaro 2SS 1LE"
+                  - link "watch 2023 Chevrolet Camaro 2SS 1LE" [ref=e3033] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=227189859983&pt=null&srt=01000b0000005082f8df97a678bee48f18287ebaa65acbb717fd3b50c81fab518d0e449b27485d44808517370f8eeb0e47beaa4aecec881585e1bbc00db4f2bc7103781f769e063a395f3b1106e74966e6331028806583&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3034]:
+                      - img
+                - generic [ref=e3035]:
+                  - generic [ref=e3036]:
+                    - link "2023 Chevrolet Camaro 2SS 1LE Opens in a new window or tab" [ref=e3037] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/227189859983?_skw=Chevrolet&itmmeta=01KG5RB1ZA2XQAS96NGBG2CK6X&hash=item34e592268f:g:x14AAeSw40tpXntq&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FrCKDWgO1j%2BUS6LDQPY9Q9Yf0B5JgB40hPK3tynoERo7vXP35UaDaOw%2FBYPnCC4FoEl8uU%2Bq2KL3ISr2%2BU6jCkH7xUknp7sgaOUmjy4dc3MHO00C9V8%2FQH8tRtA4qg6rQu2g%2FMu3S38xKjUJIMytTC2bI0MwdQXL2oUKwlbhJJhEsSULzbaH6iknM0FMimea75bhDduSTOHEfXUPI%2F7veSau7bw2CVWxt4iArkgy%2B2Sx6IaEyXGSDW%2BxgK34L9USNc%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "2023 Chevrolet Camaro 2SS 1LE Opens in a new window or tab" [level=3] [ref=e3038]:
+                        - text: 2023 Chevrolet Camaro 2SS 1LE
+                        - generic [ref=e3039]: Opens in a new window or tab
+                    - generic [ref=e3041]: Force Customs Tampa
+                    - generic [ref=e3043]: Pre-Owned
+                  - generic [ref=e3044]:
+                    - generic [ref=e3045]:
+                      - generic [ref=e3046]: $52,980.00
+                      - generic [ref=e3047]: Buy It Now
+                      - generic [ref=e3048]: Shipping not specified
+                      - generic [ref=e3049]: Located in United States
+                    - generic [ref=e3050]:
+                      - generic [ref=e3051]: "Year: 2023"
+                      - generic [ref=e3052]: "Miles: 12,692"
+                      - generic [ref=e3053]: "Brand: Chevrolet"
+                      - generic [ref=e3054]: force_customs 100% positive (854)
+                  - generic [ref=e3055]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3056]: Sponsored
+            - listitem [ref=e3057]:
+              - generic [ref=e3058]:
+                - generic [ref=e3060]:
+                  - link "1967 Chevrolet Camaro RS/SS" [ref=e3064] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/157643998112?_skw=Chevrolet&itmmeta=01KG5RB1ZAYJ3TJ4W9FH7J39T2&hash=item24b45083a0:g:nMcAAeSwL95pemvV&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fo4c4ycLR0mThoHQQw9ezGiAoJBbvjNXKgPMyrHPbdTGhMrObIDaKTqmvdGq%2BAjla14V4zEtyG%2BNF3yUkylXKwmxfSnlQgpgwiLs2gHumvHFsyGh4poCbOeymNSRIQ429tGr%2FcEdzIE%2BA6aOesLcmwGkDBycDVCQMeZFbwMiziB45xX0M04TD6nghox40J%2Fo9g7Yzd3Bwlq%2F9nsriBSJX8yn2SIwmcYbD%2Fn%2B1Vp9Kv%2BcALfoqcwUf4EAl6sVMe48swrBzBLPx2mUgrttxsGA1O36TVoejmAFRcBPdKUqpRTrQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1967 Chevrolet Camaro RS/SS"
+                  - link "watch 1967 Chevrolet Camaro RS/SS" [ref=e3066] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=157643998112&pt=null&srt=01000b00000050e9ea930644d784cf38850ba04082c597c3a85cc3d1a19d3e24f818621288ffa9edf0e39077581fff361bdadd1f477b64052914a4cab5c25aada2b946a99840485f1d60dc5cb315e0ee7527b016a9d93a&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3067]:
+                      - img
+                - generic [ref=e3068]:
+                  - generic [ref=e3069]:
+                    - link "1967 Chevrolet Camaro RS/SS Opens in a new window or tab" [ref=e3070] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/157643998112?_skw=Chevrolet&itmmeta=01KG5RB1ZAYJ3TJ4W9FH7J39T2&hash=item24b45083a0:g:nMcAAeSwL95pemvV&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2Fo4c4ycLR0mThoHQQw9ezGiAoJBbvjNXKgPMyrHPbdTGhMrObIDaKTqmvdGq%2BAjla14V4zEtyG%2BNF3yUkylXKwmxfSnlQgpgwiLs2gHumvHFsyGh4poCbOeymNSRIQ429tGr%2FcEdzIE%2BA6aOesLcmwGkDBycDVCQMeZFbwMiziB45xX0M04TD6nghox40J%2Fo9g7Yzd3Bwlq%2F9nsriBSJX8yn2SIwmcYbD%2Fn%2B1Vp9Kv%2BcALfoqcwUf4EAl6sVMe48swrBzBLPx2mUgrttxsGA1O36TVoejmAFRcBPdKUqpRTrQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1967 Chevrolet Camaro RS/SS Opens in a new window or tab" [level=3] [ref=e3071]:
+                        - text: 1967 Chevrolet Camaro RS/SS
+                        - generic [ref=e3072]: Opens in a new window or tab
+                    - generic [ref=e3074]: Pre-Owned
+                  - generic [ref=e3075]:
+                    - generic [ref=e3076]:
+                      - generic [ref=e3077]: $44,995.00
+                      - generic [ref=e3078]: or Best Offer
+                      - generic [ref=e3079]: Shipping not specified
+                      - generic [ref=e3080]: Located in United States
+                    - generic [ref=e3081]:
+                      - generic [ref=e3082]: "Year: 1967"
+                      - generic [ref=e3083]: "Miles: 85,450"
+                      - generic [ref=e3084]: "Brand: Chevrolet"
+                      - generic [ref=e3085]: velocitypg 100% positive (723)
+                  - generic [ref=e3086]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3087]: Sponsored
+            - listitem [ref=e3088]:
+              - generic [ref=e3089]:
+                - generic [ref=e3091]:
+                  - link "1985 Chevrolet C10 C10 Scottsdale-SEE VIDEO" [ref=e3095] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/287104300353?_skw=Chevrolet&itmmeta=01KG5RB1ZAW3K8HSM75GP5PDRE&hash=item42d8bff541:g:vC0AAeSwsdxpSsnZ&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqVGASS8skktG4Aga5syuvZC6j2c9tclJ9fN9g3W181U9pcoiW8h%2BfQ1atEUXVKVwtIwSt4zUvifz7zTNNAOcgDu1zrwM6lJSOEGPsdD50KfYkpZ7edYxnIA8Cd7Txvdf3wBpv1Cf%2BvTHzzJIctT0Wv6GWbc66i8gVnnGrnMfAQqdjYvcfHSaWSAhxlWfy%2F%2BC5Yz6LSmiiuX1ThLD7gv14z9oRfXPxH6twKgMRqMpvmlYPf25tQNSMJ%2BY23n3lYIrY%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1985 Chevrolet C10 C10 Scottsdale-SEE VIDEO"
+                  - link "watch 1985 Chevrolet C10 C10 Scottsdale-SEE VIDEO" [ref=e3097] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=287104300353&pt=null&srt=01000b00000050bb3e14a7295ed772abef50146f4b8d071bb1cde6ce2f1f5bf12b9d6ed1e13a650fda49ece0dea55e6c1d2b6249c0b201aa16f06946baf52105499b6e0bfe48d83a173d332c3f64921962220b2937be43&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3098]:
+                      - img
+                - generic [ref=e3099]:
+                  - generic [ref=e3100]:
+                    - link "1985 Chevrolet C10 C10 Scottsdale-SEE VIDEO Opens in a new window or tab" [ref=e3101] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/287104300353?_skw=Chevrolet&itmmeta=01KG5RB1ZAW3K8HSM75GP5PDRE&hash=item42d8bff541:g:vC0AAeSwsdxpSsnZ&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FqVGASS8skktG4Aga5syuvZC6j2c9tclJ9fN9g3W181U9pcoiW8h%2BfQ1atEUXVKVwtIwSt4zUvifz7zTNNAOcgDu1zrwM6lJSOEGPsdD50KfYkpZ7edYxnIA8Cd7Txvdf3wBpv1Cf%2BvTHzzJIctT0Wv6GWbc66i8gVnnGrnMfAQqdjYvcfHSaWSAhxlWfy%2F%2BC5Yz6LSmiiuX1ThLD7gv14z9oRfXPxH6twKgMRqMpvmlYPf25tQNSMJ%2BY23n3lYIrY%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1985 Chevrolet C10 C10 Scottsdale-SEE VIDEO Opens in a new window or tab" [level=3] [ref=e3102]:
+                        - text: 1985 Chevrolet C10 C10 Scottsdale-SEE VIDEO
+                        - generic [ref=e3103]: Opens in a new window or tab
+                    - generic [ref=e3105]: Pre-Owned
+                  - generic [ref=e3106]:
+                    - generic [ref=e3107]:
+                      - generic [ref=e3108]: $24,900.00
+                      - generic [ref=e3109]: or Best Offer
+                      - generic [ref=e3110]: Shipping not specified
+                      - generic [ref=e3111]: Located in United States
+                      - generic [ref=e3112]: 12 watchers
+                    - generic [ref=e3113]:
+                      - generic [ref=e3114]: "Year: 1985"
+                      - generic [ref=e3115]: "Miles: 93,764"
+                      - generic [ref=e3116]: "Brand: Chevrolet"
+                      - generic [ref=e3117]: northshoreclassics149 100% positive (274)
+                  - generic [ref=e3118]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3119]: Sponsored
+            - listitem [ref=e3120]:
+              - generic [ref=e3121]:
+                - generic [ref=e3123]:
+                  - link "1957 CHEVROLET 210 STATION WAGON" [ref=e3127] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/177808383521?_skw=Chevrolet&itmmeta=01KG5RB1ZAX3YT54EFW3QNDCSK&hash=item2966349e21:g:LxEAAeSw20VpQgx4&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpdFijwXB%2BotnVEqe4Sp2xbbpmUmvQt9Ymmu3hH2iOdoHfNRrVC7r5p0ezhWNl2pHQmVvMjfsjnsV6EOsRqKzZSRvQIP4lB7b%2FTx0feoiUh1SBWn32iBRteljHnRaqxjEQmqEwuGwm31yF7FkV%2FQz%2FZcnafCMJTzmcNLP1NA2CpWz5iDQAe8Ku76SOWg54ogCzS4HqSELuon31kHSD3T2HnPiycZ8k0scVCA%2B9gSpaT1jf5oR3%2BJQg65jVv3D%2BUa5h0uOPxyxXisbLFPMuOTaEDeJh1x4nU1BPcw2Z%2BLX2V9w%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1957 CHEVROLET 210 STATION WAGON"
+                  - link "watch 1957 CHEVROLET 210 STATION WAGON" [ref=e3129] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=177808383521&pt=null&srt=01000b000000502aef0452ef2fa3b9128950baf1a9adfee6e17fbacf14d4cf7823fd13d831062c1b953bafd87bc1193e470f5af74b946c55a731b55f141a1272e69c3d599d69a945bddcb084bc32080ba1414edd4a7328&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3130]:
+                      - img
+                - generic [ref=e3131]:
+                  - generic [ref=e3132]:
+                    - link "1957 CHEVROLET 210 STATION WAGON Opens in a new window or tab" [ref=e3133] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/177808383521?_skw=Chevrolet&itmmeta=01KG5RB1ZAX3YT54EFW3QNDCSK&hash=item2966349e21:g:LxEAAeSw20VpQgx4&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpdFijwXB%2BotnVEqe4Sp2xbbpmUmvQt9Ymmu3hH2iOdoHfNRrVC7r5p0ezhWNl2pHQmVvMjfsjnsV6EOsRqKzZSRvQIP4lB7b%2FTx0feoiUh1SBWn32iBRteljHnRaqxjEQmqEwuGwm31yF7FkV%2FQz%2FZcnafCMJTzmcNLP1NA2CpWz5iDQAe8Ku76SOWg54ogCzS4HqSELuon31kHSD3T2HnPiycZ8k0scVCA%2B9gSpaT1jf5oR3%2BJQg65jVv3D%2BUa5h0uOPxyxXisbLFPMuOTaEDeJh1x4nU1BPcw2Z%2BLX2V9w%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1957 CHEVROLET 210 STATION WAGON Opens in a new window or tab" [level=3] [ref=e3134]:
+                        - text: 1957 CHEVROLET 210 STATION WAGON
+                        - generic [ref=e3135]: Opens in a new window or tab
+                    - generic [ref=e3137]: Autowerks Tea, SD
+                    - generic [ref=e3139]: Pre-Owned
+                  - generic [ref=e3140]:
+                    - generic [ref=e3141]:
+                      - generic [ref=e3142]: $44,900.00
+                      - generic [ref=e3143]: or Best Offer
+                      - generic [ref=e3144]: Shipping not specified
+                      - generic [ref=e3145]: Located in United States
+                    - generic [ref=e3146]:
+                      - generic [ref=e3147]: "Year: 1957"
+                      - generic [ref=e3148]: "Miles: 13,361"
+                      - generic [ref=e3149]: "Brand: Chevrolet"
+                      - generic [ref=e3150]: absoluteclassic 100% positive (1K)
+                  - generic [ref=e3151]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3152]: Sponsored
+            - listitem [ref=e3153]:
+              - generic [ref=e3154]:
+                - generic [ref=e3156]:
+                  - link "2023 Chevrolet Corvette Stingray Coupe 2D" [ref=e3160] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/177819206814?_skw=Chevrolet&itmmeta=01KG5RB1ZA3Y7FXMC8E5GGPQGM&hash=item2966d9c49e:g:uloAAeSw0dlpe6EQ&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpvPusYVaNToIcLzEsCHCZmagGyyxDKbAdZLBhl8rSmeDCOelD0vubHn9rnWtbfPXtC1DN10zqIKlt%2F%2BnUnhlhEOR1voHkhnURyRolRLcqFZL55td5ed%2FZnxf1sDPf4XhrrsgOFMKbqoIiEG8UcmqB%2B57ADCrkjiwBnCLlbGYSgvvXh0YzDpOuizLgfHLTsK9pZ8dnyzhGduWLQDS%2BM1Yq0p4%2B3%2BLUNQm7oJtFrjX%2Bp3E4vRx985zjksF3%2FRkUlnaPrXfwhnoXmyPdsCyT95qhgU%2F%2BQHBEb6MPEYbaD42r%2FaQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "2023 Chevrolet Corvette Stingray Coupe 2D"
+                  - link "watch 2023 Chevrolet Corvette Stingray Coupe 2D" [ref=e3162] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=177819206814&pt=null&srt=01000b00000050ea43a57de55312cddf3b67a3c4cb3250533cee659ec0fa15e010c345ce9aa93519988088d45c1de4b43374e68253bf025287aa61a693927f6bd1c6e644cbc53afaa459d4409fca6be6993b33e06b172f&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3163]:
+                      - img
+                - generic [ref=e3164]:
+                  - generic [ref=e3165]:
+                    - link "New Listing 2023 Chevrolet Corvette Stingray Coupe 2D Opens in a new window or tab" [ref=e3166] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/177819206814?_skw=Chevrolet&itmmeta=01KG5RB1ZA3Y7FXMC8E5GGPQGM&hash=item2966d9c49e:g:uloAAeSw0dlpe6EQ&itmprp=enc%3AAQALAAAA8O7PUuNWmJ%2B%2BUShgI9tQz%2FpvPusYVaNToIcLzEsCHCZmagGyyxDKbAdZLBhl8rSmeDCOelD0vubHn9rnWtbfPXtC1DN10zqIKlt%2F%2BnUnhlhEOR1voHkhnURyRolRLcqFZL55td5ed%2FZnxf1sDPf4XhrrsgOFMKbqoIiEG8UcmqB%2B57ADCrkjiwBnCLlbGYSgvvXh0YzDpOuizLgfHLTsK9pZ8dnyzhGduWLQDS%2BM1Yq0p4%2B3%2BLUNQm7oJtFrjX%2Bp3E4vRx985zjksF3%2FRkUlnaPrXfwhnoXmyPdsCyT95qhgU%2F%2BQHBEb6MPEYbaD42r%2FaQ%3D%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 2023 Chevrolet Corvette Stingray Coupe 2D Opens in a new window or tab" [level=3] [ref=e3167]:
+                        - generic [ref=e3168]: New Listing
+                        - text: 2023 Chevrolet Corvette Stingray Coupe 2D
+                        - generic [ref=e3169]: Opens in a new window or tab
+                    - generic [ref=e3171]: Repairable, Rebuidable, Low price, We Export worldwide!
+                    - generic [ref=e3173]: Pre-Owned
+                  - generic [ref=e3174]:
+                    - generic [ref=e3175]:
+                      - generic [ref=e3176]: $35,980.00
+                      - generic [ref=e3177]: or Best Offer
+                      - generic [ref=e3178]: Shipping not specified
+                      - generic [ref=e3179]: Located in United States
+                    - generic [ref=e3180]:
+                      - generic [ref=e3181]: "Year: 2023"
+                      - generic [ref=e3182]: "Miles: 1,384"
+                      - generic [ref=e3183]: "Brand: Chevrolet"
+                      - generic [ref=e3184]: aeofmiami 100% positive (2.1K)
+                  - generic [ref=e3185]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3186]: Sponsored
+            - listitem [ref=e3187]:
+              - generic [ref=e3188]:
+                - generic [ref=e3190]:
+                  - link "1998 Chevrolet Camaro Z28 2dr Hatchback" [ref=e3194] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/227193743856?_skw=Chevrolet&itmmeta=01KG5RB1ZARZTS4N0REQ5ZH4YF&hash=item34e5cd69f0:g:vEsAAeSwee1paKxt&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FreFlNIpD%2FRFfCGcr%2FiUjC45lYeP61L4hdnKGA5Qj5noDFUfGX%2F2zxThtBYWv3ocGReIGwbIfQnUAlEBPek%2BTlc1Bsb%2BM5Wax9Ph0Du1shxPLnMzE1MitIqp2fTp1qg9p66cYI0gQ7Z2jumH2OCjNSKPVVCebVLuBc7Y1hKBWx5pkp0qKHVcfe3X8FK7fgkko58aIWQeOCgwMmcK5nP4aS%2FChWv1y7KuRtkfChQkt6pj%2FjTK7RnM1%2BpAqJr%2F%2Be%2BNxU%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1998 Chevrolet Camaro Z28 2dr Hatchback"
+                  - link "watch 1998 Chevrolet Camaro Z28 2dr Hatchback" [ref=e3196] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=227193743856&pt=null&srt=01000b0000005090e2479fbc4e39eed70099f3f8abc3a9813431a9fb6057a269cbdedbb30d6fc7ae1303fb66bf99b4e68a2f61c1d9e28b61d14cab3ef98685697efedd203b809c2d75bd0f5285377c7dd009409e0972cd&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3197]:
+                      - img
+                - generic [ref=e3198]:
+                  - generic [ref=e3199]:
+                    - link "New Listing 1998 Chevrolet Camaro Z28 2dr Hatchback Opens in a new window or tab" [ref=e3200] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/227193743856?_skw=Chevrolet&itmmeta=01KG5RB1ZARZTS4N0REQ5ZH4YF&hash=item34e5cd69f0:g:vEsAAeSwee1paKxt&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FreFlNIpD%2FRFfCGcr%2FiUjC45lYeP61L4hdnKGA5Qj5noDFUfGX%2F2zxThtBYWv3ocGReIGwbIfQnUAlEBPek%2BTlc1Bsb%2BM5Wax9Ph0Du1shxPLnMzE1MitIqp2fTp1qg9p66cYI0gQ7Z2jumH2OCjNSKPVVCebVLuBc7Y1hKBWx5pkp0qKHVcfe3X8FK7fgkko58aIWQeOCgwMmcK5nP4aS%2FChWv1y7KuRtkfChQkt6pj%2FjTK7RnM1%2BpAqJr%2F%2Be%2BNxU%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "New Listing 1998 Chevrolet Camaro Z28 2dr Hatchback Opens in a new window or tab" [level=3] [ref=e3201]:
+                        - generic [ref=e3202]: New Listing
+                        - text: 1998 Chevrolet Camaro Z28 2dr Hatchback
+                        - generic [ref=e3203]: Opens in a new window or tab
+                    - generic [ref=e3205]: DRIVEWAY DELIVERY-100% FINANCING-MGMCLASSICCARS.COM
+                    - generic [ref=e3207]: Pre-Owned
+                  - generic [ref=e3208]:
+                    - generic [ref=e3209]:
+                      - generic [ref=e3210]: $29,995.00
+                      - generic [ref=e3211]: Buy It Now
+                      - generic [ref=e3212]: Shipping not specified
+                      - generic [ref=e3213]: Located in United States
+                    - generic [ref=e3214]:
+                      - generic [ref=e3215]: "Year: 1998"
+                      - generic [ref=e3216]: "Miles: 2,510"
+                      - generic [ref=e3217]: "Brand: Chevrolet"
+                      - generic [ref=e3218]: mgmclassic 100% positive (101)
+                  - generic [ref=e3219]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3220]: Sponsored
+            - listitem [ref=e3221]:
+              - generic [ref=e3222]:
+                - generic [ref=e3224]:
+                  - link "1964 Malibu SS" [ref=e3228] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/297962789686?_skw=Chevrolet&itmmeta=01KG5RB1ZA79JB7PFADH35CP8X&hash=item455ff75b36:g:WY0AAeSwmJRpc~xc&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoV2w2BtQFMxj8hwKJoKweVXJIoQELr1UEc0xu6Xrz4Y0gs8yPeTw%2BZCNpN6MkavX5v3SaBUfC7z%2Fx0yWHFUlCFScCC2%2BstAD4Gjz3mIpy01wywhKgUaEdXYYT6tnTDrf1a7cD94Y11nnmd4kG76zvIXgIzmfBJ6SyGPimjIPh3f%2FRMzUbiSF6IpISB8yCVR4o09xzyCDQmtMtTho3kEQHEp%2Fkh3I58Y%2BkvK3rOlslszLqYNyO45c7q322d%2BrLlezo%3D%7Ctkp%3ABk9SR96grLiBZw
+                    - img "1964 Malibu SS"
+                  - link "watch 1964 Malibu SS" [ref=e3230] [cursor=pointer]:
+                    - /url: https://www.ebay.com/myb/WatchListAdd?item=297962789686&pt=null&srt=01000b00000050b1eb5b46b3326c9625fc32cd6df8107ddbea2939974e9935c2d69179a78da4f5f252d982c87c6abaff16309838afe517094cf4221b74f1b340f134cd3fcb616bbe1a217554d2fc96b7af30779e441149&ru=https%3A%2F%2Fwww.ebay.com%2Fsch%2Fi.html%3F_nkw%3DChevrolet%26_sacat%3D0%26_from%3DR40
+                    - generic [ref=e3231]:
+                      - img
+                - generic [ref=e3232]:
+                  - generic [ref=e3233]:
+                    - link "1964 Malibu SS Opens in a new window or tab" [ref=e3234] [cursor=pointer]:
+                      - /url: https://www.ebay.com/itm/297962789686?_skw=Chevrolet&itmmeta=01KG5RB1ZA79JB7PFADH35CP8X&hash=item455ff75b36:g:WY0AAeSwmJRpc~xc&itmprp=enc%3AAQALAAAA0O7PUuNWmJ%2B%2BUShgI9tQz%2FoV2w2BtQFMxj8hwKJoKweVXJIoQELr1UEc0xu6Xrz4Y0gs8yPeTw%2BZCNpN6MkavX5v3SaBUfC7z%2Fx0yWHFUlCFScCC2%2BstAD4Gjz3mIpy01wywhKgUaEdXYYT6tnTDrf1a7cD94Y11nnmd4kG76zvIXgIzmfBJ6SyGPimjIPh3f%2FRMzUbiSF6IpISB8yCVR4o09xzyCDQmtMtTho3kEQHEp%2Fkh3I58Y%2BkvK3rOlslszLqYNyO45c7q322d%2BrLlezo%3D%7Ctkp%3ABk9SR96grLiBZw
+                      - heading "1964 Malibu SS Opens in a new window or tab" [level=3] [ref=e3235]:
+                        - text: 1964 Malibu SS
+                        - generic [ref=e3236]: Opens in a new window or tab
+                    - generic [ref=e3238]: Pre-Owned
+                  - generic [ref=e3239]:
+                    - generic [ref=e3240]:
+                      - generic [ref=e3241]: $49,900.00
+                      - generic [ref=e3242]: or Best Offer
+                      - generic [ref=e3243]: Shipping not specified
+                      - generic [ref=e3244]: Located in United States
+                    - generic [ref=e3245]:
+                      - generic [ref=e3246]: "Year: 1964"
+                      - generic [ref=e3247]: "Miles: 36,778"
+                      - generic [ref=e3248]: "Brand: Chevrolet"
+                      - generic [ref=e3249]: mershons 100% positive (378)
+                  - generic [ref=e3250]:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - heading [level=6]:
+                            - generic [ref=e3251]: Sponsored
+            - listitem [ref=e3252]:
+              - group "Multi-Aspect Guidance" [ref=e3256]:
+                - generic [ref=e3257]:
+                  - button "Go to previous slide - Multi-Aspect Guidance Carousel" [disabled] [ref=e3258]:
+                    - img
+                  - list [ref=e3260]:
+                    - listitem [ref=e3261]:
+                      - generic [ref=e3262]:
+                        - heading "Shop by Model Year" [level=2] [ref=e3263]
+                        - link "1955 - apply Shop by Model Year filter" [ref=e3264] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1955&_dcat=5346
+                          - generic [ref=e3265]:
+                            - text: "1955"
+                            - generic [ref=e3266]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3267]:
+                      - link "1956 - apply Shop by Model Year filter" [ref=e3269] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1956&_dcat=5346
+                        - generic [ref=e3270]:
+                          - text: "1956"
+                          - generic [ref=e3271]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3272]:
+                      - link "1957 - apply Shop by Model Year filter" [ref=e3274] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1957&_dcat=5346
+                        - generic [ref=e3275]:
+                          - text: "1957"
+                          - generic [ref=e3276]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3277]:
+                      - link "1969 - apply Shop by Model Year filter" [ref=e3279] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1969&_dcat=5346
+                        - generic [ref=e3280]:
+                          - text: "1969"
+                          - generic [ref=e3281]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3282]:
+                      - link "1970 - apply Shop by Model Year filter" [ref=e3284] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1970&_dcat=5346
+                        - generic [ref=e3285]:
+                          - text: "1970"
+                          - generic [ref=e3286]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3287]:
+                      - link "1972 - apply Shop by Model Year filter" [ref=e3289] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=1972&_dcat=5346
+                        - generic [ref=e3290]:
+                          - text: "1972"
+                          - generic [ref=e3291]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3292]:
+                      - link "2022 - apply Shop by Model Year filter" [ref=e3294] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Model%2520Year=2022&_dcat=5346
+                        - generic [ref=e3295]:
+                          - text: "2022"
+                          - generic [ref=e3296]: "- apply Shop by Model Year filter"
+                    - listitem [ref=e3297]:
+                      - generic [ref=e3298]:
+                        - heading "Shop by Body Type" [level=2] [ref=e3299]
+                        - link "Convertible - apply Shop by Body Type filter" [ref=e3300] [cursor=pointer]:
+                          - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Convertible&_dcat=5346
+                          - generic [ref=e3301]:
+                            - text: Convertible
+                            - generic [ref=e3302]: "- apply Shop by Body Type filter"
+                    - listitem [ref=e3303]:
+                      - link "Coupe - apply Shop by Body Type filter" [ref=e3305] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Coupe&_dcat=5346
+                        - generic [ref=e3306]:
+                          - text: Coupe
+                          - generic [ref=e3307]: "- apply Shop by Body Type filter"
+                    - listitem [ref=e3308]:
+                      - link [ref=e3310] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Crew%2520Cab%2520Pickup&_dcat=5346
+                        - generic [ref=e3311]:
+                          - text: Crew Cab Pickup
+                          - generic [ref=e3312]: "- apply Shop by Body Type filter"
+                    - listitem [ref=e3313]:
+                      - link [ref=e3315] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Sedan&_dcat=5346
+                        - generic [ref=e3316]:
+                          - text: Sedan
+                          - generic [ref=e3317]: "- apply Shop by Body Type filter"
+                    - listitem [ref=e3318]:
+                      - link [ref=e3320] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Standard%2520Cab%2520Pickup&_dcat=5346
+                        - generic [ref=e3321]:
+                          - text: Standard Cab Pickup
+                          - generic [ref=e3322]: "- apply Shop by Body Type filter"
+                    - listitem [ref=e3323]:
+                      - link [ref=e3325] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=SUV&_dcat=5346
+                        - generic [ref=e3326]:
+                          - text: SUV
+                          - generic [ref=e3327]: "- apply Shop by Body Type filter"
+                    - listitem [ref=e3328]:
+                      - link [ref=e3330] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&Body%2520Type=Wagon&_dcat=5346
+                        - generic [ref=e3331]:
+                          - text: Wagon
+                          - generic [ref=e3332]: "- apply Shop by Body Type filter"
+                  - button "Go to next slide - Multi-Aspect Guidance Carousel" [ref=e3333]:
+                    - img
+            - listitem [ref=e3334]:
+              - generic [ref=e3335]:
+                - navigation "Results Pagination - Page 1" [ref=e3337]:
+                  - status:
+                    - heading "Results Pagination - Page 1" [level=2] [ref=e3338]
+                  - button "Go to previous search page" [disabled]:
+                    - img
+                  - list [ref=e3339]:
+                    - listitem [ref=e3340]:
+                      - link "1" [ref=e3341] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=1
+                    - listitem [ref=e3342]:
+                      - link "2" [ref=e3343] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=2
+                    - listitem [ref=e3344]:
+                      - link "3" [ref=e3345] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=3
+                    - listitem [ref=e3346]:
+                      - link "4" [ref=e3347] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=4
+                    - listitem [ref=e3348]:
+                      - link "5" [ref=e3349] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=5&rt=nc
+                    - listitem [ref=e3350]:
+                      - link "6" [ref=e3351] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=6&rt=nc
+                    - listitem [ref=e3352]:
+                      - link "7" [ref=e3353] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=7&rt=nc
+                    - listitem [ref=e3354]:
+                      - link "8" [ref=e3355] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=8&rt=nc
+                    - listitem [ref=e3356]:
+                      - link "9" [ref=e3357] [cursor=pointer]:
+                        - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=9&rt=nc
+                  - link "Go to next search page" [ref=e3358] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_nkw=Chevrolet&_sacat=0&_from=R40&_pgn=2
+                    - img
+                - generic [ref=e3359]:
+                  - generic [ref=e3360]: Items Per Page
+                  - group "Items Per Page" [ref=e3361]:
+                    - button "60" [ref=e3362]:
+                      - generic [ref=e3363]:
+                        - generic [ref=e3364]: "60"
+                        - img
+      - generic [ref=e3366]:
+        - generic [ref=e3367]:
+          - heading "Related Searches" [level=2] [ref=e3368]
+          - group "Related Searches" [ref=e3371]:
+            - generic [ref=e3372]:
+              - button "Go to previous slide - Related Searches" [disabled] [ref=e3373]:
+                - img
+              - list [ref=e3375]:
+                - listitem [ref=e3376]:
+                  - link "ford" [ref=e3378] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=ford
+                    - generic [ref=e3379]: ford
+                - listitem [ref=e3380]:
+                  - link "chevrolet corvette" [ref=e3382] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=chevrolet+corvette
+                    - generic [ref=e3383]: chevrolet corvette
+                - listitem [ref=e3384]:
+                  - link "gmc" [ref=e3386] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=gmc
+                    - generic [ref=e3387]: gmc
+                - listitem [ref=e3388]:
+                  - link "chevrolet camaro" [ref=e3390] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=chevrolet+camaro
+                    - generic [ref=e3391]: chevrolet camaro
+                - listitem [ref=e3392]:
+                  - link "dodge" [ref=e3394] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=dodge
+                    - generic [ref=e3395]: dodge
+                - listitem [ref=e3396]:
+                  - link "chevrolet impala" [ref=e3398] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=chevrolet+impala
+                    - generic [ref=e3399]: chevrolet impala
+                - listitem [ref=e3400]:
+                  - link "pontiac" [ref=e3402] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=pontiac
+                    - generic [ref=e3403]: pontiac
+                - listitem [ref=e3404]:
+                  - link [ref=e3406] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=chevrolet+chevelle
+                    - generic [ref=e3407]: chevrolet chevelle
+                - listitem [ref=e3408]:
+                  - link [ref=e3410] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=cadillac
+                    - generic [ref=e3411]: cadillac
+                - listitem [ref=e3412]:
+                  - link [ref=e3414] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=chevrolet+c10
+                    - generic [ref=e3415]: chevrolet c10
+                - listitem [ref=e3416]:
+                  - link [ref=e3418] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=chevrolet+bel+air
+                    - generic [ref=e3419]: chevrolet bel air
+                - listitem [ref=e3420]:
+                  - link [ref=e3422] [cursor=pointer]:
+                    - /url: https://www.ebay.com/sch/i.html?_sacat=0&_from=R40&_nkw=buick
+                    - generic [ref=e3423]: buick
+              - button "Go to next slide - Related Searches" [ref=e3424]:
+                - img
+        - img "Busy" [ref=e3427]:
+          - img
+      - img [ref=e3430]
+  - generic [ref=e3431]:
+    - contentinfo [ref=e3434]:
+      - list [ref=e3435]:
+        - listitem [ref=e3436]:
+          - link "About eBay" [ref=e3437] [cursor=pointer]:
+            - /url: https://www.ebayinc.com
+        - listitem [ref=e3438]:
+          - link "Announcements" [ref=e3439] [cursor=pointer]:
+            - /url: https://community.ebay.com/t5/Announcements/bg-p/Announcements
+        - listitem [ref=e3440]:
+          - link "Community" [ref=e3441] [cursor=pointer]:
+            - /url: https://community.ebay.com
+        - listitem [ref=e3442]:
+          - link "Security Center" [ref=e3443] [cursor=pointer]:
+            - /url: https://pages.ebay.com/securitycenter/index.html
+        - listitem [ref=e3444]:
+          - link "Seller Center" [ref=e3445] [cursor=pointer]:
+            - /url: https://www.ebay.com/sellercenter
+        - listitem [ref=e3446]:
+          - link "Policies" [ref=e3447] [cursor=pointer]:
+            - /url: https://www.ebay.com/help/policies/default/ebays-rules-policies?id=4205
+        - listitem [ref=e3448]:
+          - link "Affiliates" [ref=e3449] [cursor=pointer]:
+            - /url: https://partnernetwork.ebay.com/
+        - listitem [ref=e3450]:
+          - link "Help & Contact" [ref=e3451] [cursor=pointer]:
+            - /url: https://www.ebay.com/help/home
+        - listitem [ref=e3452]:
+          - link "Site Map" [ref=e3453] [cursor=pointer]:
+            - /url: https://pages.ebay.com/sitemap.html
+      - generic [ref=e3454]:
+        - text: Copyright © 1995-2026 eBay Inc. All Rights Reserved.
+        - link "Accessibility" [ref=e3455] [cursor=pointer]:
+          - /url: https://www.ebayinc.com/accessibility/
+        - text: ","
+        - link "User Agreement" [ref=e3456] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259
+        - text: ","
+        - link "Privacy" [ref=e3457] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260
+        - text: ","
+        - link "Consumer Health Data" [ref=e3458] [cursor=pointer]:
+          - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/consumer-health-data-privacy-policy/
+        - text: ","
+        - link "Payments Terms of Use" [ref=e3459] [cursor=pointer]:
+          - /url: https://pages.ebay.com/payment/2.0/terms.html
+        - text: ","
+        - link "Cookies" [ref=e3460] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/policies/member-behaviour-policies/ebay-cookie-notice?id=4267
+        - text: ","
+        - link "CA Privacy Notice" [ref=e3461] [cursor=pointer]:
+          - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/state-privacy-disclosures/#california
+        - text: ","
+        - link "Your Privacy Choices" [ref=e3462] [cursor=pointer]:
+          - /url: https://www.ebay.com/adchoice/ccpa
+        - text: and
+        - link "AdChoice" [ref=e3463] [cursor=pointer]:
+          - /url: https://www.ebay.com/adchoice
+          - text: AdChoice
+          - img
+    - generic [ref=e3465]:
+      - link "*Learn about pricing" [ref=e3467] [cursor=pointer]:
+        - /url: https://pages.ebay.com/buy/popup/pricing.html
+      - generic [ref=e3468]: "This page was last updated: Jan-29 13:50. Number of bids and bid amounts may be slightly out of date. See each listing for international shipping options and costs."
+  - img
+  - img [ref=e3469]
+```

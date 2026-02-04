@@ -1,0 +1,32 @@
+{
+  "name": "playwright_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "test": "npx playwright test",
+  "report:generate": "npx allure-commandline generate allure-results -o allure-report --clean",
+  "report:open": "npx allure-commandline open allure-report",
+  "test:allure": "cmd /c \"npm run test & npx allure-commandline serve allure-results\""
+
+
+
+
+
+
+
+
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.5.2",
+    "allure-playwright": "^3.4.5"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

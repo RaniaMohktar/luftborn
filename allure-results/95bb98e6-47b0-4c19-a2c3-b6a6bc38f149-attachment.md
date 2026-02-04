@@ -1,0 +1,692 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - img
+  - img
+  - banner [ref=e8]:
+    - link "Skip to main content" [ref=e10] [cursor=pointer]:
+      - /url: "#mainContent"
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e14]:
+          - text: Hi!
+          - link "Sign in" [ref=e15] [cursor=pointer]:
+            - /url: https://signin.ebay.com/ws/eBayISAPI.dll?SignIn&sgfl=gh&ru=https%3A%2F%2Fwww.ebay.com%2F
+          - generic [ref=e16]:
+            - text: or
+            - link "register" [ref=e17] [cursor=pointer]:
+              - /url: https://signup.ebay.com/pa/crte?ru=https%3A%2F%2Fwww.ebay.com%2F
+        - link "Daily Deals" [ref=e19] [cursor=pointer]:
+          - /url: https://www.ebay.com/deals
+        - link "Brand Outlet" [ref=e21] [cursor=pointer]:
+          - /url: https://www.ebay.com/b/Brand-Outlet/bn_7115532402
+        - link "Gift Cards" [ref=e23] [cursor=pointer]:
+          - /url: https://www.ebay.com/giftcards
+        - link "Help & Contact" [ref=e25] [cursor=pointer]:
+          - /url: https://www.ebay.com/help/home
+      - generic [ref=e26]:
+        - button "Ship to" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: Ship to
+        - link "Sell" [ref=e31] [cursor=pointer]:
+          - /url: https://www.ebay.com/sl/sell
+        - generic [ref=e32]:
+          - link "Watchlist" [ref=e33] [cursor=pointer]:
+            - /url: https://www.ebay.com/mye/myebay/watchlist
+            - generic [ref=e34]: Watchlist
+            - img
+          - button "Expand Watch List" [ref=e35]
+        - generic [ref=e36]:
+          - link "My eBay" [ref=e37] [cursor=pointer]:
+            - /url: https://www.ebay.com/mys/home?source=GBH
+            - generic [ref=e38]: My eBay
+            - img
+          - button "Expand My eBay" [ref=e39]
+        - button "Expand Notifications" [ref=e42] [cursor=pointer]:
+          - generic [ref=e43]: Expand Notifications
+          - img
+        - generic [ref=e45]:
+          - link "Your shopping cart contains 0 items" [ref=e46] [cursor=pointer]:
+            - /url: https://cart.ebay.com
+            - generic "Your shopping cart contains 0 items" [ref=e47]:
+              - img
+          - button "Expand Cart" [ref=e48]
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - link "eBay Home" [ref=e51] [cursor=pointer]:
+          - /url: https://www.ebay.com
+          - img "eBay Home" [ref=e52]
+        - button "Shop by category" [ref=e60] [cursor=pointer]:
+          - generic [ref=e61]: Shop by category
+          - img
+      - generic [ref=e62]:
+        - status [ref=e63]
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - combobox "Search for anything" [ref=e67]
+            - img
+          - combobox "Select a category for search" [ref=e68]:
+            - option "All Categories" [selected]
+            - option "Antiques"
+            - option "Art"
+            - option "Baby"
+            - option "Books"
+            - option "Business & Industrial"
+            - option "Cameras & Photo"
+            - option "Cell Phones & Accessories"
+            - option "Clothing, Shoes & Accessories"
+            - option "Coins & Paper Money"
+            - option "Collectibles"
+            - option "Computers/Tablets & Networking"
+            - option "Consumer Electronics"
+            - option "Crafts"
+            - option "Dolls & Bears"
+            - option "Movies & TV"
+            - option "eBay Motors"
+            - option "Entertainment Memorabilia"
+            - option "Gift Cards & Coupons"
+            - option "Health & Beauty"
+            - option "Home & Garden"
+            - option "Jewelry & Watches"
+            - option "Music"
+            - option "Musical Instruments & Gear"
+            - option "Pet Supplies"
+            - option "Pottery & Glass"
+            - option "Real Estate"
+            - option "Specialty Services"
+            - option "Sporting Goods"
+            - option "Sports Mem, Cards & Fan Shop"
+            - option "Stamps"
+            - option "Tickets & Experiences"
+            - option "Toys & Hobbies"
+            - option "Travel"
+            - option "Video Games & Consoles"
+            - option "Everything Else"
+        - generic [ref=e69]:
+          - button "Search" [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]: Search
+          - link "Advanced" [ref=e72] [cursor=pointer]:
+            - /url: https://www.ebay.com/sch/ebayadvsearch
+  - main [ref=e73]:
+    - generic [ref=e75]:
+      - list [ref=e77]:
+        - listitem [ref=e78]:
+          - link "Saved" [ref=e79] [cursor=pointer]:
+            - /url: https://www.ebay.com/mye/myebay/saved
+        - listitem [ref=e80]:
+          - link "Electronics" [ref=e81] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Electronics/bn_7000259124
+          - 'button "Expand: Electronics" [ref=e82]'
+        - listitem [ref=e83]:
+          - link "Motors" [ref=e84] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Auto-Parts-Accessories/6028/bn_569479
+          - 'button "Expand: Motors" [ref=e85]'
+        - listitem [ref=e86]:
+          - link "Fashion" [ref=e87] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Fashion/bn_7000259856
+          - 'button "Expand: Fashion" [ref=e88]'
+        - listitem [ref=e89]:
+          - link "Collectibles and Art" [ref=e90] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Collectibles-Art/bn_7000259855
+          - 'button "Expand: Collectibles and Art" [ref=e91]'
+        - listitem [ref=e92]:
+          - link "Sports" [ref=e93] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Sporting-Goods/888/bn_1865031
+          - 'button "Expand: Sports" [ref=e94]'
+        - listitem [ref=e95]:
+          - link "Health & Beauty" [ref=e96] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Health-Beauty/26395/bn_1865479
+          - 'button "Expand: Health & Beauty" [ref=e97]'
+        - listitem [ref=e98]:
+          - link "Industrial equipment" [ref=e99] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Business-Industrial/12576/bn_1853744
+          - 'button "Expand: Industrial equipment" [ref=e100]'
+        - listitem [ref=e101]:
+          - link "Home & Garden" [ref=e102] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Home-Garden/11700/bn_1853126
+          - 'button "Expand: Home & Garden" [ref=e103]'
+        - listitem [ref=e104]:
+          - link "Deals" [ref=e105] [cursor=pointer]:
+            - /url: https://www.ebay.com/globaldeals
+        - listitem [ref=e106]:
+          - link "Sell" [ref=e107] [cursor=pointer]:
+            - /url: https://export.ebay.com/en/
+          - 'button "Expand: Sell" [ref=e108]'
+      - generic [ref=e109]:
+        - generic [ref=e111]:
+          - group [ref=e112]:
+            - generic [ref=e113]:
+              - button "Go to previous banner" [ref=e114]:
+                - img
+              - list [ref=e116]:
+                - listitem [ref=e117]:
+                  - generic [ref=e121]:
+                    - generic [ref=e123]:
+                      - generic [ref=e124]:
+                        - generic [ref=e127]: All your faves are here
+                        - generic [ref=e129]: Refresh your space, elevate your style and power your work.
+                      - link [ref=e131] [cursor=pointer]:
+                        - /url: https://www.ebay.com/deals?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - generic [ref=e132]: Do your thing
+                    - generic [ref=e133]:
+                      - link [ref=e135] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Home-Garden/11700/bn_1853126?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - img [ref=e138]
+                      - link [ref=e139] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Home-Garden/11700/bn_1853126?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - text: Home and Garden
+                        - img
+                      - link [ref=e141] [cursor=pointer]:
+                        - /url: https://ebay.com/b/Fashion/bn_7000259856?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - img [ref=e144]
+                      - link [ref=e145] [cursor=pointer]:
+                        - /url: https://ebay.com/b/Fashion/bn_7000259856?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - text: Fashion
+                        - img
+                      - link [ref=e147] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Business-Industrial/12576/bn_1853744?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - img [ref=e150]
+                      - link [ref=e151] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Business-Industrial/12576/bn_1853744?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A2%7Cvlpname%3Avlp_homepage
+                        - text: Business & Industrial
+                        - img
+                - listitem [ref=e152]:
+                  - generic [ref=e156]:
+                    - generic [ref=e158]:
+                      - generic [ref=e159]:
+                        - generic "Build an elite collection" [ref=e161]:
+                          - generic [ref=e162]: Build an elite collection
+                        - generic [ref=e164]: Choose your next adventure from thousands of finds.
+                      - link "Start your journey" [ref=e166] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Collectibles/1/bn_1858810?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - generic [ref=e167]: Start your journey
+                    - generic [ref=e168]:
+                      - link "Trading cards" [ref=e170] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Collectible-Card-Games-Accessories/2536/bn_1852210?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - img "Trading cards" [ref=e173]
+                      - link "Trading cards" [ref=e174] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Collectible-Card-Games-Accessories/2536/bn_1852210?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - text: Trading cards
+                        - img
+                      - link "Toys" [ref=e176] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Toys-Hobbies/220/bn_1865497?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - img "Toys" [ref=e179]
+                      - link "Toys" [ref=e180] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Toys-Hobbies/220/bn_1865497?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - text: Toys
+                        - img
+                      - link "Sports cards" [ref=e182] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Sports-Trading-Cards-Accessories/212/bn_1859819?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - img "Sports cards" [ref=e185]
+                      - link "Sports cards" [ref=e186] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Sports-Trading-Cards-Accessories/212/bn_1859819?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A3%7Cvlpname%3Avlp_homepage
+                        - text: Sports cards
+                        - img
+                - listitem [ref=e187]:
+                  - generic [ref=e191]:
+                    - generic [ref=e193]:
+                      - generic [ref=e194]:
+                        - generic [ref=e197]: Top tech for your ride
+                        - generic [ref=e199]: Explore in-car entertainment, GPS, security devices, and more.
+                      - link [ref=e201] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/In-Car-Technology-GPS-Security-Devices/38635/bn_562662?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - generic [ref=e202]: Shop now
+                    - generic [ref=e203]:
+                      - link [ref=e205] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/In-Car-Entertainment-Equipment/171101/bn_566516?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - img [ref=e208]
+                      - link [ref=e209] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/In-Car-Entertainment-Equipment/171101/bn_566516?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - text: Entertainment
+                        - img
+                      - link [ref=e211] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Car-GPS-Satellite-Navigation-Systems/139835/bn_557866?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - img [ref=e214]
+                      - link [ref=e215] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Car-GPS-Satellite-Navigation-Systems/139835/bn_557866?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - text: GPS
+                        - img
+                      - link [ref=e217] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Car-Dash-Cams-Alarms-Security-Devices/169321/bn_557560?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - img [ref=e220]
+                      - link [ref=e221] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Car-Dash-Cams-Alarms-Security-Devices/169321/bn_557560?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A4%7Cvlpname%3Avlp_homepage
+                        - text: Security devices
+                        - img
+                - listitem [ref=e222]:
+                  - generic [ref=e226]:
+                    - generic [ref=e228]:
+                      - generic [ref=e229]:
+                        - generic [ref=e232]: Whatever you're into, it's here
+                        - generic [ref=e234]: Turn a wrench, get a tech upgrade, and find everything you love.
+                      - link [ref=e236] [cursor=pointer]:
+                        - /url: https://www.ebay.com/globaldeals?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - generic [ref=e237]: Do your thing
+                    - generic [ref=e238]:
+                      - link [ref=e240] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - img [ref=e243]
+                      - link [ref=e244] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Auto-Parts-and-Vehicles/6000/bn_1865334?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - text: Motors
+                        - img
+                      - link [ref=e246] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Electronics/bn_7000259124?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - img [ref=e249]
+                      - link [ref=e250] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Electronics/bn_7000259124?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - text: Electronics
+                        - img
+                      - link [ref=e252] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Collectibles-Art/bn_7000259855?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - img [ref=e255]
+                      - link [ref=e256] [cursor=pointer]:
+                        - /url: https://www.ebay.com/b/Collectibles-Art/bn_7000259855?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A5%7Cvlpname%3Avlp_homepage
+                        - text: Collectibles and Art
+                        - img
+              - button "Go to next banner" [ref=e257]:
+                - img
+              - button "Pause Banner Carousel" [ref=e258]:
+                - img
+          - list [ref=e260]:
+            - listitem [ref=e261]
+            - listitem [ref=e262]
+            - listitem [ref=e263]
+            - listitem [ref=e264]
+        - generic [ref=e265]:
+          - generic [ref=e267]:
+            - link "Shopping made easy" [ref=e269] [cursor=pointer]:
+              - /url: https://pages.ebay.com/international-shipping/?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A1
+              - heading "Shopping made easy" [level=2] [ref=e270]
+            - generic [ref=e271]: Enjoy reliability, secure deliveries and hassle-free returns.
+          - link "Start now" [ref=e274] [cursor=pointer]:
+            - /url: https://pages.ebay.com/international-shipping/?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A1
+            - generic [ref=e275]: Start now
+        - generic [ref=e276]:
+          - heading "The future in your hands" [level=2] [ref=e280]
+          - group [ref=e282]:
+            - list [ref=e285]:
+              - listitem [ref=e286]:
+                - link "Laptops" [ref=e287] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Laptops-Netbooks/175672/bn_1648276?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A1%7Ciid%3A5%7Cli%3A8874
+                  - heading "Laptops" [level=3] [ref=e290]
+              - listitem [ref=e291]:
+                - link "Computer parts" [ref=e292] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Computer-Components-Parts/175673/bn_1643095?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A2%7Ciid%3A5%7Cli%3A8874
+                  - heading "Computer parts" [level=3] [ref=e295]
+              - listitem [ref=e296]:
+                - link "Smartphones" [ref=e297] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Cell-Phones-Smartphones/9355/bn_320094?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A3%7Ciid%3A5%7Cli%3A8874
+                  - heading "Smartphones" [level=3] [ref=e300]
+              - listitem [ref=e301]:
+                - link "Enterprise networking" [ref=e302] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Enterprise-Networking-Servers/175698/bn_1309143?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A4%7Ciid%3A5%7Cli%3A8874
+                  - heading "Enterprise networking" [level=3] [ref=e305]
+              - listitem [ref=e306]:
+                - link "Tablets and eBooks" [ref=e307] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Tablets-eReaders/171485/bn_320042?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A5%7Ciid%3A5%7Cli%3A8874
+                  - heading "Tablets and eBooks" [level=3] [ref=e310]
+              - listitem [ref=e311]:
+                - link "Storage and blank media" [ref=e312] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Computer-Drives-Storage-Blank-Media/165/bn_738891?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A6%7Ciid%3A5%7Cli%3A8874
+                  - heading "Storage and blank media" [level=3] [ref=e315]
+              - listitem [ref=e316]:
+                - link "Lenses and filters" [ref=e317] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Camera-Lenses-Filters/78997/bn_152392?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A7%7Ciid%3A5%7Cli%3A8874
+                  - heading "Lenses and filters" [level=3] [ref=e320]
+        - generic [ref=e321]:
+          - heading "Trending on eBay" [level=2] [ref=e325]
+          - group [ref=e327]:
+            - list [ref=e330]:
+              - listitem [ref=e331]:
+                - link "Tech" [ref=e332] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Electronics/bn_7000259124?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A1%7Ciid%3A6%7Cli%3A8874
+                  - heading "Tech" [level=3] [ref=e335]
+              - listitem [ref=e336]:
+                - link "Motors" [ref=e337] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Auto-Parts-Accessories/6028/bn_569479?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A2%7Ciid%3A6%7Cli%3A8874
+                  - heading "Motors" [level=3] [ref=e340]
+              - listitem [ref=e341]:
+                - link "Luxury" [ref=e342] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Luxury-on-eBay/bn_7109710914?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A3%7Ciid%3A6%7Cli%3A8874
+                  - heading "Luxury" [level=3] [ref=e345]
+              - listitem [ref=e346]:
+                - link "Collectibles and art" [ref=e347] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Collectibles-Art/bn_7000259855?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A4%7Ciid%3A6%7Cli%3A8874
+                  - heading "Collectibles and art" [level=3] [ref=e350]
+              - listitem [ref=e351]:
+                - link "Home and garden" [ref=e352] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Home-Garden/11700/bn_1853126?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A5%7Ciid%3A6%7Cli%3A8874
+                  - heading "Home and garden" [level=3] [ref=e355]
+              - listitem [ref=e356]:
+                - link "Trading cards" [ref=e357] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Collectible-Card-Games-Accessories/2536/bn_1852210?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A6%7Ciid%3A6%7Cli%3A8874
+                  - heading "Trading cards" [level=3] [ref=e360]
+              - listitem [ref=e361]:
+                - link "Health and beauty" [ref=e362] [cursor=pointer]:
+                  - /url: https://www.ebay.com/b/Health-Beauty/26395/bn_1865479?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cc%3A7%7Ciid%3A6%7Cli%3A8874
+                  - heading "Health and beauty" [level=3] [ref=e365]
+        - group [ref=e368]:
+          - generic [ref=e369]:
+            - button "Go to the previous slide, Today's Deals" [disabled] [ref=e370]:
+              - img
+            - list [ref=e372]:
+              - listitem [ref=e373]:
+                - generic [ref=e374]:
+                  - heading "Today's Deals" [level=2] [ref=e375]:
+                    - link "Today's Deals" [ref=e376] [cursor=pointer]:
+                      - /url: https://www.ebay.com/deals?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                      - generic [ref=e377]: Today's Deals
+                  - generic "All With Free Shipping" [ref=e379]:
+                    - generic [ref=e380]: All With Free Shipping
+                  - link "Shop now" [ref=e382] [cursor=pointer]:
+                    - /url: https://www.ebay.com/deals?_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                    - generic [ref=e383]: Shop now
+              - listitem [ref=e384]:
+                - generic [ref=e385]:
+                  - link "BISSELL Crosswave Cordless Max BISSELL Crosswave Cordless Max $94.99 previous price $339.99" [ref=e386] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/326957435686?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D326957435686%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                    - generic [ref=e387]:
+                      - img "BISSELL Crosswave Cordless Max" [ref=e390]
+                      - generic [ref=e391]:
+                        - heading "BISSELL Crosswave Cordless Max" [level=3] [ref=e392]
+                        - generic [ref=e394]:
+                          - generic [ref=e395]: $94.99
+                          - generic [ref=e396]: $339.99
+                  - button "Add BISSELL Crosswave Cordless Max to your watch list" [ref=e398] [cursor=pointer]:
+                    - img
+              - listitem [ref=e399]:
+                - link "Samsung Galaxy S24 Ultra 256GB S928U Unlocked - Excellent Samsung Galaxy S24 Ultra 256GB S928U Unlocked - Excellent $545.99 previous price $1,299.99" [ref=e401] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/256601270287?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D256601270287%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                  - generic [ref=e402]:
+                    - img "Samsung Galaxy S24 Ultra 256GB S928U Unlocked - Excellent" [ref=e405]
+                    - generic [ref=e406]:
+                      - heading "Samsung Galaxy S24 Ultra 256GB S928U Unlocked - Excellent" [level=3] [ref=e407]
+                      - generic [ref=e409]:
+                        - generic [ref=e410]: $545.99
+                        - generic [ref=e411]: $1,299.99
+              - listitem [ref=e412]:
+                - link [ref=e414] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/356605660694?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D356605660694%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                  - generic [ref=e415]:
+                    - img [ref=e418]
+                    - generic [ref=e419]:
+                      - heading [level=3] [ref=e420]: Apple iPhone 16 Pro 128GB Unlocked Very Good Condition
+                      - generic [ref=e422]:
+                        - generic [ref=e423]: $589.99
+                        - generic [ref=e424]: $1,299.99
+              - listitem [ref=e425]:
+                - generic [ref=e426]:
+                  - link [ref=e427] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/187700000728?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D187700000728%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                    - generic [ref=e428]:
+                      - img [ref=e431]
+                      - generic [ref=e432]:
+                        - heading [level=3] [ref=e433]: Garmin dezl OTR720 Touchscreen 7" Trucking GPS Navigator 010-02924-00
+                        - generic [ref=e435]:
+                          - generic [ref=e436]: $319.99
+                          - generic [ref=e437]: $449.99
+                  - button [ref=e439] [cursor=pointer]:
+                    - img
+              - listitem [ref=e440]:
+                - generic [ref=e441]:
+                  - link [ref=e442] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/266740495328?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D266740495328%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                    - generic [ref=e443]:
+                      - img [ref=e446]
+                      - generic [ref=e447]:
+                        - heading [level=3] [ref=e448]: Skullcandy Crusher Evo XT Wireless Over-Ear Headset (Certified Refurb) - BLACK
+                        - generic [ref=e450]:
+                          - generic [ref=e451]: $75.99
+                          - generic [ref=e452]: $99.99
+                  - button [ref=e454] [cursor=pointer]:
+                    - img
+              - listitem [ref=e455]:
+                - generic [ref=e456]:
+                  - link [ref=e457] [cursor=pointer]:
+                    - /url: https://www.ebay.com/itm/317118562978?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D317118562978%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                    - generic [ref=e458]:
+                      - img [ref=e461]
+                      - generic [ref=e462]:
+                        - heading [level=3] [ref=e463]: FIRMAN W03386F 3650W Remote Start Inverter Generator - Refurbished
+                        - generic [ref=e465]:
+                          - generic [ref=e466]: $399.99
+                          - generic [ref=e467]: $499.99
+                  - button [ref=e469] [cursor=pointer]:
+                    - img
+              - listitem [ref=e470]:
+                - link [ref=e472] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/354301861262?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D354301861262%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                  - generic [ref=e473]:
+                    - img [ref=e476]
+                    - generic [ref=e477]:
+                      - heading [level=3] [ref=e478]: Mens The North Face TKA Glacier 100 Fleece 1/4 Zip Jacket Coat New
+                      - generic [ref=e480]:
+                        - generic [ref=e481]: $42.21
+                        - generic [ref=e482]: $80.00
+              - listitem [ref=e483]:
+                - link [ref=e485] [cursor=pointer]:
+                  - /url: https://www.ebay.com/itm/205748066393?_trkparms=amclksrc%3DITM%26aid%3D777008%26algo%3DPERSONAL.TOPIC%26ao%3D1%26asc%3D20231108131718%26meid%3D9279959d3aa84cd680d3f5f8dbecb901%26pid%3D101910%26rk%3D1%26rkt%3D1%26itm%3D205748066393%26pmt%3D0%26noa%3D1%26pg%3D4375194%26algv%3DFeaturedDealsV2&_trksid=p4375194.c101910.m150506&_trkparms=parentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Cpageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+                  - generic [ref=e486]:
+                    - img [ref=e489]
+                    - generic [ref=e490]:
+                      - heading [level=3] [ref=e491]: Box Stitch Faux Fur Comforter and Sham Set - Threshold
+                      - generic [ref=e493]:
+                        - generic [ref=e494]: $20.70
+                        - generic [ref=e495]: $69.00
+            - button "Go to the next slide, Today's Deals" [ref=e496]:
+              - img
+        - generic [ref=e498]:
+          - link "Explore now" [ref=e502] [cursor=pointer]:
+            - /url: https://www.ebay.com/globaldeals?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A6%7Cvlpname%3Avlp_homepage
+          - generic [ref=e505]:
+            - generic "There's a deal for you, too" [ref=e507]:
+              - generic [ref=e508]: There's a deal for you, too
+            - generic [ref=e510]: Don't miss a chance to save on items you've been looking for.
+            - link "Explore now" [ref=e512] [cursor=pointer]:
+              - /url: https://www.ebay.com/globaldeals?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A6%7Cvlpname%3Avlp_homepage%7Cii%3Acce4fb1b-b067-48ff-99d4-e052fe6c391e
+              - generic [ref=e513]: Explore now
+        - generic [ref=e516]:
+          - generic [ref=e518]:
+            - generic [ref=e519]:
+              - generic "Endless accessories. Epic prices." [ref=e521]:
+                - generic [ref=e522]: Endless accessories. Epic prices.
+              - generic [ref=e524]: Browse millions of upgrades for your ride.
+            - link "Shop now" [ref=e526] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Car-Truck-Parts-Accessories/6030/bn_562630?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A1%7Cvlpname%3Avlp_homepage%7Cii%3Af9e8f2f3-5824-4653-9b3b-d0fa2785b6bf
+              - generic [ref=e527]: Shop now
+          - link [ref=e528] [cursor=pointer]:
+            - /url: https://www.ebay.com/b/Car-Truck-Parts-Accessories/6030/bn_562630?_trkparms=pageci%3A3e531ae6-fd50-11f0-b2ff-5e68126bdc00%7Cparentrq%3A0b6bfff319c0ab131bc77591fff28df2%7Ciid%3A1%7Cvlpname%3Avlp_homepage
+    - button "Help, opens dialogs" [ref=e532] [cursor=pointer]:
+      - img [ref=e533]
+  - img [ref=e536]
+  - contentinfo [ref=e543]:
+    - generic [ref=e544]:
+      - generic [ref=e546]:
+        - heading "Buy" [level=3] [ref=e547]:
+          - link "Buy" [ref=e548] [cursor=pointer]:
+            - /url: https://www.ebay.com/n/all-categories
+        - list [ref=e549]:
+          - listitem [ref=e550]:
+            - link "Registration" [ref=e551] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/account/default/ebay-account?id=4188
+          - listitem [ref=e552]:
+            - link "Bidding & buying help" [ref=e553] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/buying
+          - listitem [ref=e554]:
+            - link "Stores" [ref=e555] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Stores-HUB/bn_7004224522
+          - listitem [ref=e556]:
+            - link "Creator Collections" [ref=e557] [cursor=pointer]:
+              - /url: https://storefronts.ebay.com/
+          - listitem [ref=e558]:
+            - link "eBay for Charity" [ref=e559] [cursor=pointer]:
+              - /url: https://www.charity.ebay.com/
+          - listitem [ref=e560]:
+            - link "Charity Shop" [ref=e561] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Charity/bn_7114598164
+          - listitem [ref=e562]:
+            - link "Seasonal Sales and events" [ref=e563] [cursor=pointer]:
+              - /url: https://www.ebay.com/b/Sales-Events/bn_7115049177
+          - listitem [ref=e564]:
+            - link "eBay Gift Cards" [ref=e565] [cursor=pointer]:
+              - /url: https://www.ebay.com/giftcards
+      - generic [ref=e566]:
+        - generic [ref=e567]:
+          - heading "Sell" [level=3] [ref=e568]:
+            - link "Sell" [ref=e569] [cursor=pointer]:
+              - /url: https://www.ebay.com/sl/sell
+          - list [ref=e570]:
+            - listitem [ref=e571]:
+              - link "Start selling" [ref=e572] [cursor=pointer]:
+                - /url: https://www.ebay.com/sl/sell
+            - listitem [ref=e573]:
+              - link "How to sell" [ref=e574] [cursor=pointer]:
+                - /url: https://pages.ebay.com/seller-center/get-started/selling-basics.html?utm_source=gf-learn-to-sell&utm_medium=onsite
+            - listitem [ref=e575]:
+              - link "Business sellers" [ref=e576] [cursor=pointer]:
+                - /url: https://pages.ebay.com/seller-center/listing-and-marketing/seller-hub.html
+            - listitem [ref=e577]:
+              - link "Affiliates" [ref=e578] [cursor=pointer]:
+                - /url: https://ambassador.ebay.com/
+        - generic [ref=e579]:
+          - heading "Tools & apps" [level=3] [ref=e580]
+          - list [ref=e581]:
+            - listitem [ref=e582]:
+              - link "Developers" [ref=e583] [cursor=pointer]:
+                - /url: https://developer.ebay.com/
+            - listitem [ref=e584]:
+              - link "Security center" [ref=e585] [cursor=pointer]:
+                - /url: https://pages.ebay.com/securitycenter/index.html
+            - listitem [ref=e586]:
+              - link "Site map" [ref=e587] [cursor=pointer]:
+                - /url: https://pages.ebay.com/sitemap.html
+      - generic [ref=e588]:
+        - generic [ref=e589]:
+          - heading "eBay companies" [level=3] [ref=e590]
+          - link "TCGplayer" [ref=e592] [cursor=pointer]:
+            - /url: https://www.tcgplayer.com/
+        - generic [ref=e593]:
+          - heading "Stay connected" [level=3] [ref=e594]
+          - list [ref=e595]:
+            - listitem [ref=e596]:
+              - img
+              - link "Facebook" [ref=e597] [cursor=pointer]:
+                - /url: https://www.facebook.com/ebay/
+            - listitem [ref=e598]:
+              - img
+              - link "X (Twitter)" [ref=e599] [cursor=pointer]:
+                - /url: https://twitter.com/eBay
+      - generic [ref=e601]:
+        - heading "About eBay" [level=3] [ref=e602]:
+          - link "About eBay" [ref=e603] [cursor=pointer]:
+            - /url: https://www.ebayinc.com/
+        - list [ref=e604]:
+          - listitem [ref=e605]:
+            - link "Company info" [ref=e606] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/company/
+          - listitem [ref=e607]:
+            - link "News" [ref=e608] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/stories/news/
+          - listitem [ref=e609]:
+            - link "Deferred Prosecution Agreement with District of Massachusetts" [ref=e610] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/stories/press-room/#assets-settlements
+          - listitem [ref=e611]:
+            - link "Investors" [ref=e612] [cursor=pointer]:
+              - /url: https://investors.ebayinc.com/overview/default.aspx
+          - listitem [ref=e613]:
+            - link "Careers" [ref=e614] [cursor=pointer]:
+              - /url: https://careers.ebayinc.com/
+          - listitem [ref=e615]:
+            - link "Diversity & Inclusion" [ref=e616] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/company/diversity-equity-inclusion/
+          - listitem [ref=e617]:
+            - link "Global Impact" [ref=e618] [cursor=pointer]:
+              - /url: https://www.ebayinc.com/impact/
+          - listitem [ref=e619]:
+            - link "Government relations" [ref=e620] [cursor=pointer]:
+              - /url: https://www.ebaymainstreet.com/
+          - listitem [ref=e621]:
+            - link "Advertise with us" [ref=e622] [cursor=pointer]:
+              - /url: https://www.ebay.com/sellercenter/growth/ebay-advertising
+          - listitem [ref=e623]:
+            - link "Policies" [ref=e624] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/policies/default/ebays-rules-policies?id=4205
+          - listitem [ref=e625]:
+            - link "Verified Rights Owner (VeRO) Program" [ref=e626] [cursor=pointer]:
+              - /url: https://pages.ebay.com/vero/
+          - listitem [ref=e627]:
+            - link "eCI Licenses" [ref=e628] [cursor=pointer]:
+              - /url: https://pages.ebay.com/ebayCommerce/mtl.html
+      - generic [ref=e629]:
+        - generic [ref=e630]:
+          - heading "Help & Contact" [level=3] [ref=e631]:
+            - link "Help & Contact" [ref=e632] [cursor=pointer]:
+              - /url: https://www.ebay.com/help/home
+          - list [ref=e633]:
+            - listitem [ref=e634]:
+              - link "Seller Center" [ref=e635] [cursor=pointer]:
+                - /url: https://pages.ebay.com/seller-center/index.html?utm_source=gf&utm_medium=onsite
+            - listitem [ref=e636]:
+              - link "Contact Us" [ref=e637] [cursor=pointer]:
+                - /url: https://www.ebay.com/help/home
+            - listitem [ref=e638]:
+              - link "eBay Returns" [ref=e639] [cursor=pointer]:
+                - /url: https://pages.ebay.com/returns/
+            - listitem [ref=e640]:
+              - link "eBay Money Back Guarantee" [ref=e641] [cursor=pointer]:
+                - /url: https://pages.ebay.com/ebay-money-back-guarantee/
+        - generic [ref=e642]:
+          - heading "Community" [level=3] [ref=e643]:
+            - link "Community" [ref=e644] [cursor=pointer]:
+              - /url: https://community.ebay.com/
+          - list [ref=e645]:
+            - listitem [ref=e646]:
+              - link "Announcements" [ref=e647] [cursor=pointer]:
+                - /url: https://community.ebay.com/t5/Announcements/bg-p/Announcements
+            - listitem [ref=e648]:
+              - link "eBay Community" [ref=e649] [cursor=pointer]:
+                - /url: https://community.ebay.com/
+            - listitem [ref=e650]:
+              - link "eBay for Business Podcast" [ref=e651] [cursor=pointer]:
+                - /url: https://community.ebay.com/t5/Podcasts/ct-p/Podcasts
+        - generic [ref=e652]:
+          - heading "eBay Sites" [level=3] [ref=e653]
+          - list [ref=e654]:
+            - listitem
+            - listitem [ref=e655]:
+              - button "eBay Sites - United States - change site" [ref=e657] [cursor=pointer]:
+                - generic [ref=e659]: United States
+                - img
+    - generic [ref=e660]:
+      - text: Copyright © 1995-2026 eBay Inc. All Rights Reserved.
+      - link "Accessibility" [ref=e661] [cursor=pointer]:
+        - /url: https://www.ebayinc.com/accessibility/
+      - text: ","
+      - link "User Agreement" [ref=e662] [cursor=pointer]:
+        - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-agreement?id=4259
+      - text: ","
+      - link "Privacy" [ref=e663] [cursor=pointer]:
+        - /url: https://www.ebay.com/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260
+      - text: ","
+      - link "Consumer Health Data" [ref=e664] [cursor=pointer]:
+        - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/consumer-health-data-privacy-policy/
+      - text: ","
+      - link "Payments Terms of Use" [ref=e665] [cursor=pointer]:
+        - /url: https://pages.ebay.com/payment/2.0/terms.html
+      - text: ","
+      - link "Cookies" [ref=e666] [cursor=pointer]:
+        - /url: https://www.ebay.com/help/policies/member-behaviour-policies/ebay-cookie-notice?id=4267
+      - text: ","
+      - link "CA Privacy Notice" [ref=e667] [cursor=pointer]:
+        - /url: https://www.ebayinc.com/company/privacy-center/privacy-notice/state-privacy-disclosures/#california
+      - text: ","
+      - link "Your Privacy Choices" [ref=e668] [cursor=pointer]:
+        - /url: https://www.ebay.com/adchoice/ccpa
+      - text: and
+      - link "AdChoice" [ref=e669] [cursor=pointer]:
+        - /url: https://www.ebay.com/adchoice
+        - text: AdChoice
+        - img
+  - img
+```
